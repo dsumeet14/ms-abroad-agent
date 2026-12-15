@@ -32,7 +32,7 @@ Do not search before this step is done.
 
 ### 2. Write the brief and the candidate list
 1. Fill `references/brief_template.md` and save it as `<run_dir>/BRIEF.md` (e.g. `admissions/BRIEF.md` in the working folder).
-2. Save `<run_dir>/profile.json` for the builder: `{"name", "intake", "home_currency", "budget_total_home", "gpa", "gpa_conversions": [...], "tests", "summary"}`. The How to Read tab and the budget check use it.
+2. Save `<run_dir>/profile.json` for the builder: `{"name", "intake", "home_currency", "budget_total_home", "budget_cap_home", "gpa", "gpa_conversions": [...], "tests", "summary"}`. The How to Read tab uses it; `budget_total_home` drives the "Within budget?" column, and the optional `budget_cap_home` (a hard limit) moves costlier programs to Not Eligible, using one set of exchange rates for every country.
 3. Draft 6–12 candidate programs per country: a spread of Ambitious, Target and Safer options that match the field, budget, program type and dealbreakers. Add any universities the user named. Put each country's list into the brief under "Assigned programs".
 
 ### 3. Launch parallel verification agents, one per country or region

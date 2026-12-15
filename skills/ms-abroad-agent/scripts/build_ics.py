@@ -31,6 +31,8 @@ ap.add_argument("--include-dropped", action="store_true", help="also write not-e
 ap.add_argument("--alarms", default="14,7,1", help="reminder days before each deadline, comma-separated ('' for none)")
 A = ap.parse_args()
 
+if hasattr(sys.stdout, "reconfigure"):  # Windows consoles can't print every character
+    sys.stdout.reconfigure(errors="replace")
 TODAY = dt.date.fromisoformat(A.today)
 ALARMS = [int(x) for x in A.alarms.split(",") if x.strip()]
 PRODID = "-//ms-abroad-agent//deadlines//EN"

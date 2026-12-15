@@ -38,10 +38,14 @@ ap.add_argument("--today", default=dt.date.today().isoformat(), help="date the l
 ap.add_argument("--name", default=None, help="applicant name for titles (default: profile.json or 'the applicant')")
 ap.add_argument("--fx", default=None, help="fx.json path (default: <dir>/fx.json if present)")
 ap.add_argument("--budget", type=float, default=None, help="total budget in home currency (default: profile.json)")
+ap.add_argument("--cap", type=float, default=None,
+                help="hard budget cap in home currency: costlier programs move to Not Eligible (default: profile.json budget_cap_home)")
 ap.add_argument("--home-currency", default=None, help="e.g. INR (default: profile.json, fx.json or none)")
 ap.add_argument("--sop-out", default=None, help="SOP notes path (default: next to --out)")
 A = ap.parse_args()
 
+if hasattr(sys.stdout, "reconfigure"):  # Windows consoles can't print ₹ etc.
+    sys.stdout.reconfigure(errors="replace")
 RUN = A.dir.rstrip("/\\")
 TODAY = dt.date.fromisoformat(A.today)
 
@@ -62,6 +66,7 @@ fx = load_json(A.fx or os.path.join(RUN, "fx.json"), {})
 NAME = A.name or profile.get("name") or "the applicant"
 HOME = (A.home_currency or profile.get("home_currency") or fx.get("home_currency") or "").upper()
 BUDGET = A.budget if A.budget is not None else profile.get("budget_total_home")
+CAP = A.cap if A.cap is not None else profile.get("budget_cap_home")
 RATES = {k.upper(): float(v) for k, v in (fx.get("rates") or {}).items()}
 if HOME:
     RATES.setdefault(HOME, 1.0)
@@ -233,16 +238,25 @@ def txt(v):
     return str(v)
 
 
+# ---------------------------------------------------------------- fit-score scale
+# The schema asks for 0-100. If every score in one agent's file is <= 10, that agent used 0-10: rescale and say so.
+by_file = {}
+for r in records:
+    by_file.setdefault(r["_file"], []).append(r)
+for fname, rs in by_file.items():
+    scores = [num(r.get("fit_score")) for r in rs if num(r.get("fit_score")) is not None]
+    if scores and max(scores) <= 10:
+        print(f"note: {fname} uses a 0-10 fit scale; rescaled to 0-100")
+        for r in rs:
+            if num(r.get("fit_score")) is not None:
+                r["fit_score"] = num(r.get("fit_score")) * 10
+
 # ---------------------------------------------------------------- dedupe
 # The same program reported twice (e.g. a second pass): keep the best status, then the higher fit score.
 best = {}
 for r in records:
     st = str(r.get("status") or "rejected").lower().replace("-", "_").replace(" ", "_")
     r["status"] = st if st in STATUS_ORDER else "rejected"
-    fs = num(r.get("fit_score"))
-    if fs is not None and 0 < fs <= 10:  # an agent used a 0-10 scale: put it on 0-100 and say so
-        print(f"note: fit_score {fs:g} for {r.get('university')} looks like 0-10; using {fs * 10:g}/100")
-        r["fit_score"] = fs * 10
     key = norm(r.get("university")) + "|" + norm(r.get("program"))
     rank = (STATUS_ORDER[r["status"]], -(num(r.get("fit_score")) or 0))
     if key not in best or rank < best[key][0]:
@@ -250,11 +264,24 @@ for r in records:
 records = [r for _, r in best.values()]
 print(f"records: {len(records)} unique")
 
+# ---------------------------------------------------------------- hard cap (one rule, one set of FX rates, for every country)
+for r in records:
+    r["_cost"] = costs(r)
+    home = r["_cost"]["home"]
+    if CAP not in (None, "") and home is not None:
+        if r["status"] == "shortlist" and home > float(CAP):
+            r["status"] = "not_eligible"
+            months = r["_cost"]["months"]
+            r["reject_reason"] = (f"Budget: estimated total {fmt_money(home, HOME)} for {months:g} months (tuition + living + fees, "
+                                  f"before any funding) is above the hard cap of {fmt_money(float(CAP), HOME)}.")
+            print(f"cap: {r.get('university')} moved to Not Eligible ({fmt_money(home, HOME)})")
+        elif r["status"] != "shortlist" and "budget" in str(r.get("reject_reason") or "").lower() and home <= float(CAP):
+            print(f"warning: {r.get('university')} was dropped for budget but costs {fmt_money(home, HOME)} here; re-check")
+
 # ---------------------------------------------------------------- order
-short =[r for r in records if r["status"] == "shortlist"]
+short = [r for r in records if r["status"] == "shortlist"]
 for r in short:
     r["_next"], r["_label"], r["_left"] = next_deadline(r)
-    r["_cost"] = costs(r)
 short.sort(key=lambda r: (
     r["_label"] == "Passed",
     -(num(r.get("fit_score")) or 0),
@@ -521,7 +548,8 @@ how = [
     ("Applicant summary", txt(profile.get("summary")) or "See the brief used for this run."),
     ("GPA", "; ".join([txt(profile.get("gpa"))] + list(profile.get("gpa_conversions") or [])) or "Not supplied"),
     ("Tests", txt(profile.get("tests")) or "Not supplied"),
-    ("Budget", fmt_money(float(BUDGET), HOME) + " for the whole program (tuition + living)" if BUDGET not in (None, "") else "Not supplied"),
+    ("Budget", (fmt_money(float(BUDGET), HOME) + " for the whole program (tuition + living)" if BUDGET not in (None, "") else "Not supplied")
+     + (f"; hard cap {fmt_money(float(CAP), HOME)} (costlier programs are on Not Eligible)" if CAP not in (None, "") else "")),
     ("Exchange rates", fx_line),
     ("", ""),
     ("TABS", ""),
