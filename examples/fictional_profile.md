@@ -26,4 +26,6 @@ Files from that run:
 - `Example_MS_Shortlist.xlsx`: the workbook (six tabs)
 - `deadlines.ics`: the calendar (upcoming deadlines only, with reminders)
 - `SOP_Notes.md`: per-program drafting notes
-- `run/`: the raw JSON written by the three country agents, plus `profile.json` and `fx.json`
+- `spot_checks.md`: 22 facts compared with the official pages
+- `qa_notes.md`: what the QA pass corrected
+- `run/`: the raw JSON written by the six agents (two per country), plus `profile.json` and `fx.json`

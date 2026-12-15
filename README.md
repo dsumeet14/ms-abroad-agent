@@ -2,6 +2,8 @@
 
 **Give Claude your CV and test scores. Get back a ranked shortlist of master's programs where every deadline, fee, test rule and cost has been checked on the university's own website, delivered as an Excel workbook and a deadline calendar.**
 
+🌐 **Website:** [dsumeet14.github.io/ms-abroad-agent](https://dsumeet14.github.io/ms-abroad-agent/)
+
 ![Claude Skill](https://img.shields.io/badge/Claude-Skill-D97757) ![Works with Codex](https://img.shields.io/badge/Codex-compatible-412991) ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 ![The Deadlines tab from a real test run: every deadline sorted by date and labelled Passed, Due ≤7 days, Due ≤14 days, Due ≤30 days, Open or Rolling](assets/deadlines-tab.png)
@@ -78,7 +80,7 @@ Labels are plain text, so you can filter by them; the colour follows the text. T
 ## Install
 
 ### Install on claude.ai (no terminal)
-1. **Download the skill file:** [ms-abroad-agent.skill](https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill) (it's a small zip, ~25 KB).
+1. **Download the skill file:** [ms-abroad-agent.skill](https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill) (it's a small zip, ~35 KB).
 2. Open [claude.ai](https://claude.ai) → **Settings** → **Capabilities**. Make sure **Code execution and file creation** is on.
 3. In the **Skills** section, click **Upload skill** and pick the file you downloaded.
 4. Start a new chat, attach your CV, and ask (see [Use it](#use-it)). Turn on **web search** so it can read university pages.
@@ -144,7 +146,7 @@ Tips:
       └──── programs_<country>.json ──────────┘
                    │
                    ▼
-        QA pass: re-check the earliest deadlines + top rows by hand
+        QA pass: re-check the earliest deadlines + top rows
                    │
       ┌────────────┼──────────────────┐
       ▼            ▼                  ▼
@@ -169,13 +171,13 @@ Details in [`country_playbooks.md`](skills/ms-abroad-agent/references/country_pl
 The skill was run end to end on a fictional Indian CS graduate (CGPA 8.2/10, GRE 318, IELTS 7.5, two years' work, Fall 2027, US / Germany / Canada, ₹70 lakh budget with a ₹90 lakh hard cap). The output is in [`examples/`](examples/).
 
 - **19 programs verified** by 6 parallel agents on official pages (checked 15 Dec 2026). **9 shortlisted** and **10 not eligible**, each with a reason.
-- **Spot-checked by hand:** 22 of 22 facts matched the official pages, across Georgia Tech, TUM and UBC. See [`examples/spot_checks.md`](examples/spot_checks.md).
+- **Spot-checked separately:** Claude re-opened the official pages for Georgia Tech, TUM and UBC in a normal browser, apart from the agents. 22 of 22 facts matched. See [`examples/spot_checks.md`](examples/spot_checks.md).
 - **Findings a quick search would miss:**
-  - TUM requires GRE Quant ≥164 and AWA ≥4.0 for Indian degrees.
+  - TUM requires GRE Quant ≥164 and AWA ≥4.0 for Indian degrees (or a qualifying GATE CS score).
   - TUM fees rise from WiSe 2027/28.
-  - UBC extended its deadline to 20 Dec, but transcripts are due 16 Dec.
-  - At ₹92/USD, a ₹90 lakh cap rules out most US programs at their official length.
-- **QA pass:** the reviewer corrected program lengths, document-only deadlines and missing health insurance before the workbook was built.
+  - UBC's CS department extended its deadlines to 20 Dec, while the graduate school page still shows 15 Dec. The workbook lists both dates.
+  - 6 of the 7 US programs checked cost more than the ₹90 lakh cap once living costs and fees are added.
+- **QA pass:** it corrected program lengths, document-only deadlines and missing health insurance before the final workbook was built. See [`examples/qa_notes.md`](examples/qa_notes.md).
 
 ## Guardrails
 
@@ -202,7 +204,7 @@ The skill was run end to end on a fictional Indian CS graduate (CGPA 8.2/10, GRE
 
 **Will it apply to universities for me?** No. It never logs in, fills forms or pays anything. You submit every application yourself.
 
-**How accurate is it?** Each fact comes from the official page on the date shown. In the test run, 22 of 22 facts checked by hand on three programs matched the official pages. Pages still change, so always confirm before you pay.
+**How accurate is it?** Each fact comes from the official page on the date shown. In the test run, a separate check of 22 facts on three programs found all 22 matched the official pages. Pages still change, so always confirm before you pay.
 
 **Can it convert my CGPA to a 4.0 GPA?** It shows named conversions (e.g. the Bavarian formula for Germany, or your university's own % formula) and says which one it used. It won't invent a "WES GPA": WES converts course by course, so it points you to the WES iGPA calculator.
 
@@ -240,11 +242,14 @@ ms-abroad-agent/
 │   └── marketplace.json           # lets /plugin marketplace add find it
 ├── dist/ms-abroad-agent.skill     # prebuilt upload for claude.ai
 ├── assets/deadlines-tab.png
+├── docs/                          # the website (GitHub Pages)
 ├── examples/                      # real run, fictional applicant
 │   ├── fictional_profile.md
 │   ├── Example_MS_Shortlist.xlsx
 │   ├── deadlines.ics
 │   ├── SOP_Notes.md
+│   ├── spot_checks.md             # 22 facts re-checked on official pages
+│   ├── qa_notes.md                # what the QA pass corrected
 │   └── run/                       # programs_*.json, profile.json, fx.json
 └── skills/ms-abroad-agent/        # ← the skill itself
     ├── SKILL.md                   # workflow, labels, ranking, guardrails
@@ -255,6 +260,7 @@ ms-abroad-agent/
     │   ├── country_playbooks.md   # what to check per country
     │   └── admit_bands.md         # Ambitious / Target / Safer rules
     └── scripts/
+        ├── programs.py            # shared: loading, deadlines, costs, budget cap, ranking
         ├── build_workbook.py      # JSON → 6-tab .xlsx + SOP_Notes.md
         └── build_ics.py           # JSON → deadlines.ics (stdlib only)
 ```

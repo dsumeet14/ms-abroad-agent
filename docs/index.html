@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS university shortlist and deadlines: free AI tool | MS Abroad Agent</title>
+<meta name="description" content="Free AI tool for MS applications: your CV and scores in, an MS university shortlist with masters application deadlines, costs and funding out, in Excel.">
+<link rel="canonical" href="https://dsumeet14.github.io/ms-abroad-agent/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1F3864">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MS Abroad Agent">
+<meta property="og:title" content="MS Abroad Agent: an AI tool for your MS university shortlist">
+<meta property="og:description" content="Your CV and scores in, a ranked MS shortlist out: deadlines, requirements, costs and funding read from official university pages, in Excel. Free Claude skill.">
+<meta property="og:url" content="https://dsumeet14.github.io/ms-abroad-agent/">
+<meta property="og:image" content="https://dsumeet14.github.io/ms-abroad-agent/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="MS Abroad Agent: an Excel workbook of master's application deadlines with colour labels">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MS Abroad Agent: an AI tool for your MS university shortlist">
+<meta name="twitter:description" content="Your CV and scores in, a ranked MS shortlist out, in Excel, with every deadline flagged. Free Claude skill.">
+<meta name="twitter:image" content="https://dsumeet14.github.io/ms-abroad-agent/social-preview.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MS Abroad Agent",
+  "alternateName": "ms-abroad-agent",
+  "description": "A Claude skill for MS applications: it turns a CV, test scores and preferences into a ranked shortlist of master's programs, with application deadlines, requirements, costs and funding read from official university pages, delivered as an Excel workbook, a deadline calendar and SOP notes.",
+  "applicationCategory": "EducationalApplication",
+  "applicationSubCategory": "Graduate admissions",
+  "operatingSystem": "Web (claude.ai); Windows, macOS, Linux (Claude Code)",
+  "softwareVersion": "1.0.0",
+  "url": "https://dsumeet14.github.io/ms-abroad-agent/",
+  "downloadUrl": "https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill",
+  "installUrl": "https://dsumeet14.github.io/ms-abroad-agent/#install",
+  "image": "https://dsumeet14.github.io/ms-abroad-agent/social-preview.png",
+  "screenshot": "https://dsumeet14.github.io/ms-abroad-agent/hero.png",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "keywords": "MS university shortlist, masters application deadlines, AI tool for MS applications, MS abroad, study abroad, graduate admissions, SOP, GRE, IELTS, Claude skill",
+  "author": { "@type": "Person", "name": "Sumeet Dube", "url": "https://github.com/dsumeet14" },
+  "sameAs": ["https://github.com/dsumeet14/ms-abroad-agent"]
+}
+</script>
+<style>
+:root{--ink:#1d1d1f;--muted:#5f5f5f;--navy:#1F3864;--accent:#6B3FA0;--bg:#F7F5F0;--card:#fff;--line:#e2ded5}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--navy)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+nav b{font-size:17px;color:var(--navy)}
+nav a{text-decoration:none;font-weight:600}
+header{padding:28px 0 8px}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-1px;margin:10px 0 16px;color:#1F2A44}
+.lead{font-size:20px;max-width:760px;color:#333}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 30px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:700;text-decoration:none;border:1px solid var(--navy)}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.ghost{background:#fff;color:var(--navy)}
+.hero img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(31,56,100,.14);background:#fff}
+.small{font-size:14.5px;color:var(--muted)}
+section{padding:46px 0 6px}
+h2{font-size:30px;letter-spacing:-.4px;margin:0 0 14px;color:#1F2A44}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:#444;font-size:15.5px}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;align-items:center;justify-content:center;font-size:14px;margin-bottom:8px}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #eee;vertical-align:top}
+th{background:var(--navy);color:#fff;font-size:14px}
+.lab{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:700;font-size:14px;white-space:nowrap}
+blockquote{margin:16px 0 0;padding:14px 18px;background:#F3EDFA;border:1px solid #D9CBEB;border-radius:12px;color:#333}
+pre{background:#1F2A44;color:#f3f3f3;padding:12px 62px 12px 14px;border-radius:9px;white-space:pre-wrap;word-break:break-word;font-size:13.5px;margin:6px 0 0;position:relative}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.copy{position:absolute;top:7px;right:7px;background:#34416a;color:#fff;border:0;border-radius:6px;padding:3px 9px;font-size:12px;cursor:pointer}
+.install .grid.dev{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.list li{margin-bottom:6px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0;color:#333}
+footer{padding:46px 0 40px;color:var(--muted);font-size:14.5px}
+@media (max-width:640px){body{font-size:16px}.lead{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>MS Abroad Agent</b><a href="https://github.com/dsumeet14/ms-abroad-agent">GitHub →</a></nav>
+
+<header>
+  <div class="kicker">Free Claude skill · MS applications · MIT</div>
+  <h1>Your MS university shortlist, checked on the official pages</h1>
+  <p class="lead">Give Claude your CV, test scores and budget. MS Abroad Agent reads each university's own website and hands you a ranked Excel shortlist of master's programs, with every application deadline, requirement, cost and funding note, plus a calendar file with reminders.</p>
+  <div class="cta">
+    <a class="btn primary" href="#install">Install, no terminal needed</a>
+    <a class="btn ghost" href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/examples/Example_MS_Shortlist.xlsx">Example workbook (.xlsx)</a>
+    <a class="btn ghost" href="https://github.com/dsumeet14/ms-abroad-agent">View on GitHub</a>
+  </div>
+</header>
+
+<div class="hero"><img src="hero.png" width="2400" height="1400" alt="A CV and one request to Claude go in; an Excel workbook comes out, open on its Deadlines tab with master's application deadlines labelled Passed, Due ≤7 days or Open"></div>
+<p class="small">Illustration built from the Deadlines tab of our test run. The applicant is fictional; the programs and dates are real, as checked on 15 December 2026. Always confirm a date on the university's page.</p>
+
+<section class="install" id="install">
+  <h2>Install on claude.ai (no terminal)</h2>
+  <p>A <b>skill</b> is a small instruction file that teaches Claude a new job. You add it once, and Claude uses it whenever you ask.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Download the skill</h3><p>Get <a href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill">ms-abroad-agent.skill</a>, a small file. You don't need a GitHub account.</p></div>
+    <div class="card"><div class="num">2</div><h3>Upload it to Claude</h3><p>On claude.ai, open Settings → Capabilities, turn on code execution and file creation, then upload the file under Skills.</p></div>
+    <div class="card"><div class="num">3</div><h3>Attach your CV and ask</h3><p>Start a new chat with web search turned on, attach your CV and say what you're looking for.</p></div>
+  </div>
+  <blockquote>“Here's my CV. I want an MS in Computer Science starting Fall 2027 in the US, Germany or Canada. GRE 318, IELTS 7.5, budget about ₹70 lakh in total. Give me a ranked shortlist with deadlines, requirements, costs and funding.”</blockquote>
+  <p class="small">Your Claude plan needs to include skills. Using Claude Code or Codex instead? <a href="#developers">See the other installs</a>.</p>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Reads your CV</h3><p>Then asks only what the CV can't answer, in at most 8 questions: countries, intake, budget, scores, dealbreakers.</p></div>
+    <div class="card"><div class="num">2</div><h3>Checks official pages</h3><p>In Claude Code, several agents work in parallel, usually one per country. Elsewhere, it checks one country after another.</p></div>
+    <div class="card"><div class="num">3</div><h3>Ranks honestly</h3><p>Each program is Ambitious, Target or Safer, with the reason. No made-up admission percentages.</p></div>
+    <div class="card"><div class="num">4</div><h3>Hands you the files</h3><p>An Excel workbook, a deadline calendar for Google, Outlook or Apple Calendar, and SOP notes for each program.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Masters application deadlines, colour-coded</h2>
+  <p>Priority, final, funding and international deadlines are listed separately and sorted by date. Labels are plain text, so you can filter them in Excel or Google Sheets.</p>
+  <table>
+    <tr><th scope="col">Label</th><th scope="col">Meaning</th></tr>
+    <tr><td><span class="lab" style="background:#FFC7CE;color:#9C0006">Due ≤7 days</span></td><td>A week or less left: act now</td></tr>
+    <tr><td><span class="lab" style="background:#FCD5B4;color:#974706">Due ≤14 days</span></td><td>8–14 days left</td></tr>
+    <tr><td><span class="lab" style="background:#FFEB9C;color:#9C5700">Due ≤30 days</span></td><td>15–30 days left</td></tr>
+    <tr><td><span class="lab" style="background:#C6EFCE;color:#006100">Open</span></td><td>More than 30 days left</td></tr>
+    <tr><td><span class="lab" style="background:#DDEBF7;color:#1F4E78">Rolling / no deadline</span></td><td>Rolling admission, or no date published: apply early</td></tr>
+    <tr><td><span class="lab" style="background:#D9D9D9;color:#595959">Passed</span></td><td>The date has gone; the program stays listed so you can plan for the next intake</td></tr>
+  </table>
+  <p>The other tabs cover the ranked shortlist, a requirements checklist with tick boxes, costs and funding in your own currency, and the programs that were ruled out, with the reason for each.</p>
+</section>
+
+<section>
+  <h2>What a real test run found</h2>
+  <p>We ran it for a fictional Indian computer engineering graduate with an 8.2 CGPA, GRE 318 and IELTS 7.5. It checked 19 programs in three countries: 9 made the shortlist and 10 were ruled out. In a separate check, Claude re-opened the official pages for three of them and compared 22 facts: all 22 matched.</p>
+  <div class="grid">
+    <div class="card"><h3>An easy-to-miss GRE rule</h3><p>TU Munich's informatics master's asks applicants with Indian degrees for at least 164 in GRE Quant and 4.0 in writing, or a qualifying GATE computer science score instead.</p></div>
+    <div class="card"><h3>Two official pages, two dates</h3><p>UBC's computer science department extended its deadline to 20 December, while the graduate school page still said the 15th. The workbook lists both.</p></div>
+    <div class="card"><h3>The real cost</h3><p>6 of the 7 US programs checked came out above a ₹90 lakh limit once living costs and fees were added to tuition.</p></div>
+  </div>
+  <p class="small">Checked on 15 December 2026. Rules and dates change every year.</p>
+</section>
+
+<section>
+  <h2>What it will never do</h2>
+  <ul class="list">
+    <li><b>Apply for you.</b> It doesn't log in, create accounts, submit forms or pay fees.</li>
+    <li><b>Contact anyone.</b> It doesn't email professors or admissions offices.</li>
+    <li><b>Guess.</b> If the official page doesn't say, the workbook says “Not published” or “Could not verify”.</li>
+    <li><b>Invent your story.</b> SOP notes use only what's in your CV and your answers.</li>
+    <li><b>Hide its sources.</b> Every row has the official link and the date it was checked.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <details><summary>Can AI shortlist universities for my MS?</summary><p>Yes, if it checks its facts. This skill makes Claude open each program's official page for deadlines, test rules and costs instead of answering from memory. The final choice, and a last check of each date, stay with you.</p></details>
+  <details><summary>Will it tell me my chances of getting in?</summary><p>It gives a band, Ambitious, Target or Safer, and explains why. It uses official class profiles where universities publish them. It doesn't give percentages, because nobody can calculate them reliably.</p></details>
+  <details><summary>Can it convert my CGPA?</summary><p>It keeps your CGPA as it is and adds a named conversion where one applies, such as the modified Bavarian formula for Germany. It won't invent a WES GPA, which needs your full transcript.</p></details>
+  <details><summary>Which countries and subjects does it cover?</summary><p>It has checklists for the US, Canada, the UK, Germany, Ireland, the Netherlands, Australia and Singapore, and uses general rules elsewhere. Any master's subject works; computer science was our test case. It doesn't cover PhDs.</p></details>
+  <details><summary>Is it free? What happens to my CV?</summary><p>The skill is free and open source (MIT); running it uses your Claude plan. Your CV stays in your own Claude chat or folder, and the skill doesn't publish it.</p></details>
+  <details><summary>How current are the deadlines?</summary><p>Each one was read on the “Checked on” date in its row. Labels don't update by themselves, so ask Claude to refresh the workbook, and confirm on the official page before you pay or submit.</p></details>
+</section>
+
+<section class="install" id="developers">
+  <h2>Other ways to install</h2>
+  <div class="grid dev">
+    <div class="card"><h3>Claude Code plugin</h3><p>Inside Claude Code, run these one at a time:</p>
+      <pre><code>/plugin marketplace add dsumeet14/ms-abroad-agent
+/plugin install ms-abroad-agent@ms-abroad-agent</code></pre></div>
+    <div class="card"><h3>skills.sh (any agent)</h3><p>Claude Code, Codex and other Agent Skills hosts:</p>
+      <pre><code>npx skills add dsumeet14/ms-abroad-agent</code></pre></div>
+    <div class="card"><h3>Codex</h3><p>Copy the skill folder to <code>~/.agents/skills/</code>:</p>
+      <pre><code>git clone --depth 1 https://github.com/dsumeet14/ms-abroad-agent /tmp/msa
+mkdir -p ~/.agents/skills && cp -r /tmp/msa/skills/ms-abroad-agent ~/.agents/skills/</code></pre></div>
+  </div>
+</section>
+
+<section>
+  <h2>More career skills</h2>
+  <ul class="list">
+    <li><a href="https://dsumeet14.github.io/job-hunt-agent/"><b>Job Hunt Agent</b></a>: turns your CV into 100+ verified, ranked jobs in Excel.</li>
+    <li><b>job-apply-agent</b> (coming soon): drafts tailored applications for the jobs you pick.</li>
+    <li><b>oss-issue-scout</b> (coming soon): finds open-source issues worth contributing to, for your stack.</li>
+  </ul>
+</section>
+
+<footer>MS Abroad Agent is an open-source project by <a href="https://github.com/dsumeet14">Sumeet Dube</a>, MIT licensed. Not affiliated with Anthropic, OpenAI or any university. The example applicant is fictional.</footer>
+</div>
+<script>
+document.querySelectorAll("pre").forEach(function (pre) {
+  var b = document.createElement("button");
+  b.className = "copy"; b.type = "button"; b.textContent = "Copy";
+  b.addEventListener("click", function () {
+    navigator.clipboard.writeText(pre.querySelector("code").innerText.trim()).then(function () {
+      b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500);
+    });
+  });
+  pre.appendChild(b);
+});
+</script>
+</body>
+</html>

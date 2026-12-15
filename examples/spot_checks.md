@@ -1,6 +1,6 @@
-# Hand spot-checks of the test run
+# Spot-checks of the test run
 
-Three records were re-opened by hand (in a normal browser tab, separate from the agents) and compared field by field with the official pages on **15 December 2026**.
+Claude re-opened three records in a normal browser tab, in a pass separate from the agents that collected them, and compared them field by field with the official pages on **15 December 2026**.
 
 | # | Program | Fields compared | Result |
 |---|---|---|---|
@@ -14,6 +14,7 @@ Notes:
 - Georgia Tech ended up on the *Not Eligible* tab because its estimated total cost (tuition + fees + the university's I-20 living estimate) is above the fictional applicant's ₹90 lakh cap. The facts behind that decision are the ones checked above.
 - TUM ended up on the *Not Eligible* tab because the applicant's GRE AWA (3.5) is below TUM's published 4.0 minimum for Indian degrees. That is exactly the kind of rule a shortlist built from memory or a blog post would miss.
 - Where TUM's page gives two possible fee tiers without saying which applies to Informatics, the agent used the higher one and said so in the tuition basis.
+- UBC's extension covers "application and document submission deadlines", but the graduate school page still shows 15 Dec (application) and 16 Dec (transcripts). Treat the earlier dates as the safe ones.
 - UBC's deadline fell **on the test day**, so it shows as `Due ≤7 days`, with the extension to 20 Dec on its own row. The agent recorded the transcript and referee dates as extra "Final" deadlines. The facts were right but the type was wrong, and it inflated the program's "final deadline". QA retyped them as `Transcripts due` / `References due`, and the builder now treats supporting-document deadlines separately.
 
 **Total: 22 of 22 checked facts matched the official pages.**

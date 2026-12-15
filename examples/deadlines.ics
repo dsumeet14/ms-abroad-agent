@@ -8,7 +8,7 @@ X-WR-CALDESC:Built by ms-abroad-agent. Verify each date on the official pag
  e.
 BEGIN:VEVENT
 UID:bbfb0993d9236220a57b@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline (Final): Simon Fraser University · Professional Master's 
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864c7bc10371aa84fd95@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline (Final): University of British Columbia (Vancouver) · Mas
@@ -70,7 +70,7 @@ URL:https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/m
 END:VEVENT
 BEGIN:VEVENT
 UID:d6bc1ced94fc8bdf671f@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline (Final (extended)): University of British Columbia (Vancou
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:636a4b4ced2a9db44224@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline (Transcripts due): University of British Columbia (Vancouv
@@ -105,10 +105,12 @@ SUMMARY:Deadline (Transcripts due): University of British Columbia (Vancouv
 DESCRIPTION:Transcripts due for Master of Science in Computer Science (MSc)
  \, University of British Columbia (Vancouver) (Canada).\nApplies to: All a
  pplicants\nTime: Not published\nTranscript deadline (G+PS program page)\; 
- the CS extension may also cover documents.\nBand: Ambitious\nOfficial page
- : https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/ma
- ster-of-science-computer-science\nChecked on 2026-12-15. Verify on the off
- icial page before relying on it\; submit at least a day early.
+ the CS department's extension to 20 December covers 'application and docum
+ ent submission deadlines'\, so treat 16 December as the safe date.\nBand: 
+ Ambitious\nOfficial page: https://www.grad.ubc.ca/prospective-students/gra
+ duate-degree-programs/master-of-science-computer-science\nChecked on 2026-
+ 12-15. Verify on the official page before relying on it\; submit at least 
+ a day early.
 TRANSP:TRANSPARENT
 CATEGORIES:Application deadline
 URL:https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/m
@@ -122,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:877d68bd69309569754f@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline (References due): University of British Columbia (Vancouve
@@ -159,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8276af7957721d148a5e@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline (Priority): University of Texas at Dallas · Master of Sci
@@ -199,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba40699a03832b57eced@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline (Final): University of Texas at Dallas · Master of Scienc
@@ -237,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5e62b63d249030d6af3e@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline (International): Concordia University · Master of Applied
@@ -279,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da9b57eb230a6925ea4d@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Deadline (Final): Saarland University · Computer Science (M.Sc.)
@@ -318,7 +320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ae64047ddec7a4769e@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline (Final): University of Stuttgart · Computer Science (Engl
@@ -359,7 +361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a417e3262525286f3cb1@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline (International): Dalhousie University · Master of Applied
@@ -400,7 +402,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b78ff2015f75fc25a95f@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Application window opens: University of Bonn · Computer Science (M
@@ -437,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9fa2d736dbd49f4ff52a@ms-abroad-agent
-DTSTAMP:20261215T004230Z
+DTSTAMP:20261215T083101Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline (Final): University of Bonn · Computer Science (M.Sc.)
