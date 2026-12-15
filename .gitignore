@@ -9,6 +9,7 @@ profile.json
 # ...except the fictional example run
 !examples/**
 *.skill
+!dist/*.skill
 __pycache__/
 *.pyc
 .DS_Store

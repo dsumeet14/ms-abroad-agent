@@ -1,0 +1,13 @@
+{
+  "name": "ms-abroad-agent",
+  "version": "1.0.0",
+  "description": "Turn your CV and test scores into a verified, ranked shortlist of master's programs abroad: deadlines, requirements, costs and funding checked on official university pages, delivered as an Excel workbook plus a deadline calendar.",
+  "author": {
+    "name": "Sumeet Dube",
+    "url": "https://github.com/dsumeet14"
+  },
+  "homepage": "https://github.com/dsumeet14/ms-abroad-agent",
+  "repository": "https://github.com/dsumeet14/ms-abroad-agent",
+  "license": "MIT",
+  "keywords": ["masters", "ms-abroad", "study-abroad", "graduate-admissions", "university-shortlist", "deadlines", "gre", "ielts", "sop"]
+}
