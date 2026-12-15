@@ -16,8 +16,6 @@ Also writes SOP_Notes.md (one section per shortlisted program).
 """
 import argparse
 import datetime as dt
-import glob
-import json
 import os
 import re
 import sys
@@ -30,6 +28,10 @@ from openpyxl.formatting.rule import CellIsRule, FormulaRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from programs import (LABELS, LABEL_STYLE, applicant_deadlines, final_deadline, fmt_money,  # noqa: E402
+                      is_opening, label_for, num, opening_date, pdate, prepare, txt)
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--dir", default=".", help="run folder with programs_*.json")
@@ -46,268 +48,15 @@ A = ap.parse_args()
 
 if hasattr(sys.stdout, "reconfigure"):  # Windows consoles can't print ₹ etc.
     sys.stdout.reconfigure(errors="replace")
-RUN = A.dir.rstrip("/\\")
 TODAY = dt.date.fromisoformat(A.today)
 
-
-def load_json(path, default):
-    try:
-        with open(path, encoding="utf-8") as fh:
-            return json.load(fh)
-    except FileNotFoundError:
-        return default
-    except Exception as exc:  # bad file: say so, keep going
-        print(f"warning: could not read {path}: {exc}", file=sys.stderr)
-        return default
-
-
-profile = load_json(os.path.join(RUN, "profile.json"), {})
-fx = load_json(A.fx or os.path.join(RUN, "fx.json"), {})
-NAME = A.name or profile.get("name") or "the applicant"
-HOME = (A.home_currency or profile.get("home_currency") or fx.get("home_currency") or "").upper()
-BUDGET = A.budget if A.budget is not None else profile.get("budget_total_home")
-CAP = A.cap if A.cap is not None else profile.get("budget_cap_home")
-RATES = {k.upper(): float(v) for k, v in (fx.get("rates") or {}).items()}
-if HOME:
-    RATES.setdefault(HOME, 1.0)
-
-# ---------------------------------------------------------------- load + dedupe
-records = []
-for path in sorted(glob.glob(os.path.join(RUN, "programs_*.json"))):
-    data = load_json(path, [])
-    if isinstance(data, dict):
-        data = data.get("programs", [])
-    for r in data:
-        r["_file"] = os.path.basename(path)
-        records.append(r)
-if not records:
-    sys.exit(f"no programs_*.json records found in {RUN}")
-
-
-def norm(s):
-    return re.sub(r"[^a-z0-9]", "", str(s or "").lower())
-
-
-STATUS_ORDER = {"shortlist": 0, "not_eligible": 1, "rejected": 2}
-
-# ---------------------------------------------------------------- helpers
-LABELS = [
-    # label, fill, font colour
-    ("Passed", "D9D9D9", "595959"),
-    ("Due ≤7 days", "FFC7CE", "9C0006"),
-    ("Due ≤14 days", "FCD5B4", "974706"),
-    ("Due ≤30 days", "FFEB9C", "9C5700"),
-    ("Open", "C6EFCE", "006100"),
-    ("Rolling / no deadline", "DDEBF7", "1F4E78"),
-]
-LABEL_STYLE = {name: (fill, font) for name, fill, font in LABELS}
-BAND_ORDER = {"target": 0, "safer": 1, "ambitious": 2}
-
-
-def num(v):
-    if v is None or v == "":
-        return None
-    if isinstance(v, (int, float)):
-        return float(v)
-    s = re.sub(r"[^0-9.\-]", "", str(v))
-    try:
-        return float(s) if s not in ("", "-", ".") else None
-    except ValueError:
-        return None
-
-
-def pdate(s):
-    s = str(s or "").strip()
-    if not s:
-        return None
-    try:
-        return dt.date.fromisoformat(s[:10])
-    except ValueError:
-        return None
-
-
-def label_for(d, rolling=False):
-    if d is None:
-        return "Rolling / no deadline", None
-    left = (d - TODAY).days
-    if left < 0:
-        return "Passed", left
-    if left <= 7:
-        return "Due ≤7 days", left
-    if left <= 14:
-        return "Due ≤14 days", left
-    if left <= 30:
-        return "Due ≤30 days", left
-    return "Open", left
-
-
-def is_opening(dl):
-    return "open" in str(dl.get("type") or "").lower() and "rolling" not in str(dl.get("type") or "").lower()
-
-
-DOC_RE = re.compile(r"transcript|referee|reference|recommendation|letter|document|test score|score report", re.I)
-
-
-def is_document(dl):
-    """Supporting-document deadlines (transcripts, references, scores): listed, but not the application deadline."""
-    return bool(DOC_RE.search(str(dl.get("type") or "")))
-
-
-def domestic_only(dl):
-    """Deadlines for home/domestic/EU applicants only: not the international applicant's deadline."""
-    a = str(dl.get("applies_to") or "").lower()
-    if "not this applicant" in a:
-        return True
-    if re.search(r"international|non-eu|non-eea|all applicants", a):
-        return False
-    return bool(re.search(r"domestic|citizen|permanent resident|resident|\beea\b|\beu\b|home student", a))
-
-
-def deadlines_of(r):
-    out = []
-    for dl in r.get("deadlines") or []:
-        d = pdate(dl.get("date"))
-        out.append(dict(dl, _date=d))
-    return out
-
-
-def is_rolling(dl):
-    return bool(dl.get("rolling")) or "rolling" in str(dl.get("type") or "").lower()
-
-
-def listable(dl):
-    """Dated entries and explicit rolling entries. An undated, non-rolling entry means 'not published': not a deadline."""
-    return dl["_date"] is not None or is_rolling(dl)
-
-
-def next_deadline(r):
-    """Earliest upcoming closing deadline relevant to an international applicant."""
-    dls = [d for d in deadlines_of(r) if not is_opening(d) and not domestic_only(d) and not is_document(d) and listable(d)]
-    upcoming = sorted([d for d in dls if d["_date"] and d["_date"] >= TODAY], key=lambda d: d["_date"])
-    if upcoming:
-        d = upcoming[0]
-        lab, left = label_for(d["_date"])
-        return d, lab, left
-    if any(is_rolling(d) for d in dls) or not any(d["_date"] for d in dls):
-        d = next((d for d in dls if is_rolling(d)), None)
-        return d, "Rolling / no deadline", None
-    last = max(dls, key=lambda d: d["_date"])
-    lab, left = label_for(last["_date"])
-    return last, lab, left
-
-
-def final_deadline(r):
-    dls = [d for d in deadlines_of(r) if d["_date"] and not is_opening(d) and not domestic_only(d) and not is_document(d)]
-    return max((d["_date"] for d in dls), default=None)
-
-
-def opening_date(r):
-    ds = [d["_date"] for d in deadlines_of(r) if is_opening(d) and d["_date"]]
-    return min(ds) if ds else None
-
-
-def costs(r):
-    months = num(r.get("length_months"))
-    # Per-year costs are usually per *academic* year (9-month I-20 estimates), so 3 semesters = 1.5 years
-    # even though they span ~16 calendar months. Agents give cost_years; otherwise fall back to months/12.
-    years = num(r.get("cost_years")) or (months / 12 if months else None)
-    tpy = num(r.get("tuition_per_year"))
-    ttot = num(r.get("tuition_total"))
-    if ttot is None and tpy is not None and years:
-        ttot = tpy * years
-    lpy = num(r.get("living_per_year"))
-    ltot = lpy * years if (lpy is not None and years) else None
-    fees = num(r.get("other_fees_per_year"))
-    ftot = fees * years if (fees is not None and years) else None
-    parts = [x for x in (ttot, ltot, ftot) if x is not None]
-    total = sum(parts) if (ttot is not None and ltot is not None) else None
-    cur = str(r.get("tuition_currency") or "").upper()
-    rate = RATES.get(cur)
-    home = round(total * rate) if (total is not None and rate) else None
-    total = round(total) if total is not None else None
-    if home is None or BUDGET in (None, ""):
-        within = "Unknown"
-    elif home <= float(BUDGET):
-        within = "Yes"
-    else:
-        within = f"No: over by {fmt_money(home - float(BUDGET), HOME)}"
-    return dict(months=months, tpy=tpy, ttot=ttot, lpy=lpy, ltot=ltot, fees=fees, ftot=ftot,
-                total=total, cur=cur, rate=rate, home=home, within=within)
-
-
-def fmt_money(v, cur):
-    if v is None:
-        return ""
-    if cur == "INR":
-        lakh = v / 100000
-        return f"₹{lakh:,.1f} lakh"
-    return f"{cur} {v:,.0f}"
-
-
-def txt(v):
-    if v is None:
-        return ""
-    if isinstance(v, (list, tuple)):
-        return "; ".join(txt(x) for x in v)
-    if isinstance(v, dict):
-        return "; ".join(f"{k}: {txt(x)}" for k, x in v.items())
-    return str(v)
-
-
-# ---------------------------------------------------------------- fit-score scale
-# The schema asks for 0-100. If every score in one agent's file is <= 10, that agent used 0-10: rescale and say so.
-by_file = {}
-for r in records:
-    by_file.setdefault(r["_file"], []).append(r)
-for fname, rs in by_file.items():
-    scores = [num(r.get("fit_score")) for r in rs if num(r.get("fit_score")) is not None]
-    if scores and max(scores) <= 10:
-        print(f"note: {fname} uses a 0-10 fit scale; rescaled to 0-100")
-        for r in rs:
-            if num(r.get("fit_score")) is not None:
-                r["fit_score"] = num(r.get("fit_score")) * 10
-
-# ---------------------------------------------------------------- dedupe
-# The same program reported twice (e.g. a second pass): keep the best status, then the higher fit score.
-best = {}
-for r in records:
-    st = str(r.get("status") or "rejected").lower().replace("-", "_").replace(" ", "_")
-    r["status"] = st if st in STATUS_ORDER else "rejected"
-    key = norm(r.get("university")) + "|" + norm(r.get("program"))
-    rank = (STATUS_ORDER[r["status"]], -(num(r.get("fit_score")) or 0))
-    if key not in best or rank < best[key][0]:
-        best[key] = (rank, r)
-records = [r for _, r in best.values()]
-print(f"records: {len(records)} unique")
-
-# ---------------------------------------------------------------- hard cap (one rule, one set of FX rates, for every country)
-for r in records:
-    r["_cost"] = costs(r)
-    home = r["_cost"]["home"]
-    if CAP not in (None, "") and home is not None:
-        if r["status"] == "shortlist" and home > float(CAP):
-            r["status"] = "not_eligible"
-            months = r["_cost"]["months"]
-            r["reject_reason"] = (f"Budget: estimated total {fmt_money(home, HOME)} for {months:g} months (tuition + living + fees, "
-                                  f"before any funding) is above the hard cap of {fmt_money(float(CAP), HOME)}.")
-            print(f"cap: {r.get('university')} moved to Not Eligible ({fmt_money(home, HOME)})")
-        elif r["status"] != "shortlist" and "budget" in str(r.get("reject_reason") or "").lower() and home <= float(CAP):
-            print(f"warning: {r.get('university')} was dropped for budget but costs {fmt_money(home, HOME)} here; re-check")
-
-# ---------------------------------------------------------------- order
-short = [r for r in records if r["status"] == "shortlist"]
-for r in short:
-    r["_next"], r["_label"], r["_left"] = next_deadline(r)
-short.sort(key=lambda r: (
-    r["_label"] == "Passed",
-    -(num(r.get("fit_score")) or 0),
-    BAND_ORDER.get(str(r.get("band") or "").lower(), 3),
-    str(r.get("university") or "").lower(),
-))
-for i, r in enumerate(short, 1):
-    r["_rank"] = i
-dropped = [r for r in records if r["status"] != "shortlist"]
-print(f"shortlist {len(short)} | not eligible {sum(r['status']=='not_eligible' for r in dropped)} | rejected {sum(r['status']=='rejected' for r in dropped)}")
+# Loading, fit-scale fix, dedupe, hard budget cap and ranking live in programs.py,
+# so build_ics.py puts exactly the same shortlist on the calendar.
+run = prepare(A.dir.rstrip("/\\"), TODAY, fx_path=A.fx, home_currency=A.home_currency,
+              budget=A.budget, cap=A.cap, name=A.name)
+profile, fx = run.profile, run.fx
+NAME, HOME, BUDGET, CAP, RATES = run.name, run.home, run.budget, run.cap, run.rates
+short, dropped = run.short, run.dropped
 
 # ---------------------------------------------------------------- styles
 FONT = "Arial"
@@ -446,9 +195,9 @@ DC = [("Date", 12), ("Label", 16), ("Days left", 8), ("University", 26), ("Progr
 ws = sheet(wb, "Deadlines", DC)
 rows = []
 for r in short:
-    shown = [d for d in deadlines_of(r) if not is_opening(d) and listable(d) and not domestic_only(d)]
+    shown = [d for d in applicant_deadlines(r) if not is_opening(d)]
     for d in shown:
-        lab, left = label_for(d["_date"])
+        lab, left = label_for(d["_date"], TODAY)
         rows.append((d["_date"] or dt.date.max, r, d, lab, left))
     if not shown:  # nothing dated or rolling: one row so the program still appears, labelled honestly
         d = {"type": "Not published", "_date": None, "note": "No application deadline published on the official pages; check with the admissions office."}
@@ -564,7 +313,7 @@ how = [
     ("Applicant summary", txt(profile.get("summary")) or "See the brief used for this run."),
     ("GPA", "; ".join([txt(profile.get("gpa"))] + list(profile.get("gpa_conversions") or [])) or "Not supplied"),
     ("Tests", txt(profile.get("tests")) or "Not supplied"),
-    ("Budget", (fmt_money(float(BUDGET), HOME) + " for the whole program (tuition + living)" if BUDGET not in (None, "") else "Not supplied")
+    ("Budget", (fmt_money(float(BUDGET), HOME) + " for the whole program (tuition + living + fees, before any funding)" if BUDGET not in (None, "") else "Not supplied")
      + (f"; hard cap {fmt_money(float(CAP), HOME)} (costlier programs are on Not Eligible)" if CAP not in (None, "") else "")),
     ("Exchange rates", fx_line),
     ("", ""),

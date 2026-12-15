@@ -5,30 +5,36 @@ Standard library only, so it runs anywhere Python 3.8+ runs.
 Usage:
   python build_ics.py --dir <run_dir> --out deadlines.ics [--today YYYY-MM-DD]
                       [--include-passed] [--include-dropped] [--alarms 14,7,1]
+                      [--fx <run_dir>/fx.json] [--cap 9000000]
 
-Reads <run_dir>/programs_*.json. One all-day event per dated deadline of every
-shortlisted program (and one per "Application opens" date), each with the
-official URL and reminders. Deadlines before --today are skipped unless
+Reads <run_dir>/programs_*.json plus profile.json / fx.json, and uses the same
+shortlist as build_workbook.py (programs.py applies the hard budget cap to both).
+One all-day event per dated deadline of every shortlisted program that applies
+to an international applicant (and one per "Application opens" date), each with
+the official URL and reminders. Deadlines before --today are skipped unless
 --include-passed is given. Import the file into Google Calendar, Outlook or
 Apple Calendar.
 """
 import argparse
 import datetime as dt
-import glob
 import hashlib
-import json
 import os
 import re
 import sys
 from urllib.parse import urlparse
 
-ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from programs import applicant_deadlines, is_opening, prepare  # noqa: E402
+
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--dir", default=".")
 ap.add_argument("--out", default="deadlines.ics")
 ap.add_argument("--today", default=dt.date.today().isoformat())
 ap.add_argument("--include-passed", action="store_true", help="also write deadlines that have passed")
 ap.add_argument("--include-dropped", action="store_true", help="also write not-eligible / rejected programs")
 ap.add_argument("--alarms", default="14,7,1", help="reminder days before each deadline, comma-separated ('' for none)")
+ap.add_argument("--fx", default=None, help="fx.json path (default: <dir>/fx.json if present)")
+ap.add_argument("--cap", type=float, default=None, help="hard budget cap in home currency (default: profile.json budget_cap_home)")
 A = ap.parse_args()
 
 if hasattr(sys.stdout, "reconfigure"):  # Windows consoles can't print every character
@@ -70,45 +76,23 @@ def safe_url(u):
     return u if p.scheme in ("http", "https") and p.netloc else None
 
 
-def pdate(s):
-    try:
-        return dt.date.fromisoformat(str(s or "").strip()[:10])
-    except ValueError:
-        return None
-
-
-records = []
-for path in sorted(glob.glob(os.path.join(A.dir, "programs_*.json"))):
-    try:
-        with open(path, encoding="utf-8") as fh:
-            data = json.load(fh)
-    except Exception as exc:
-        print(f"warning: could not read {path}: {exc}", file=sys.stderr)
-        continue
-    records.extend(data.get("programs", []) if isinstance(data, dict) else data)
+run = prepare(A.dir.rstrip("/\\"), TODAY, fx_path=A.fx, cap=A.cap)
 
 stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:{PRODID}", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
          "X-WR-CALNAME:Master's application deadlines", "X-WR-CALDESC:Built by ms-abroad-agent. Verify each date on the official page."]
 seen, count, skipped = set(), 0, 0
-for r in records:
-    status = str(r.get("status") or "").lower()
-    if status != "shortlist" and not A.include_dropped:
-        continue
+for r in run.short + (run.dropped if A.include_dropped else []):
     uni, prog = r.get("university") or "", r.get("program") or ""
-    for d in r.get("deadlines") or []:
-        day = pdate(d.get("date"))
+    for d in applicant_deadlines(r):  # domestic-only deadlines are not the applicant's
+        day = d["_date"]
         if not day:
             continue  # rolling / not published: nothing to put on a calendar
         if day < TODAY and not A.include_passed:
             skipped += 1
             continue
-        who = str(d.get("applies_to") or "").lower()
-        if "not this applicant" in who or (re.search(r"domestic|citizen|resident|\beea\b|\beu\b", who)
-                                           and not re.search(r"international|non-eu|non-eea|all applicants", who)):
-            continue  # a home/domestic-only deadline isn't the applicant's deadline
         kind = d.get("type") or "Deadline"
-        opening = "open" in kind.lower() and "rolling" not in kind.lower()
+        opening = is_opening(d)
         uid_src = f"{uni}|{prog}|{kind}|{day.isoformat()}"
         if uid_src in seen:
             continue
