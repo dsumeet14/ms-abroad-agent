@@ -2,3 +2,4 @@
 *.skill binary
 *.xlsx binary
 *.png binary
+*.ics -text
