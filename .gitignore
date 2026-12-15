@@ -1,0 +1,15 @@
+# Run outputs contain personal data (CV, scores, shortlists): keep them out of git
+admissions/
+runs/
+*.xlsx
+*.ics
+SOP_Notes.md
+BRIEF.md
+profile.json
+# ...except the fictional example run
+!examples/**
+*.skill
+__pycache__/
+*.pyc
+.DS_Store
+~$*
