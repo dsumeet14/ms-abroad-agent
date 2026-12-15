@@ -202,7 +202,8 @@ def costs(r):
     total = sum(parts) if (ttot is not None and ltot is not None) else None
     cur = str(r.get("tuition_currency") or "").upper()
     rate = RATES.get(cur)
-    home = total * rate if (total is not None and rate) else None
+    home = round(total * rate) if (total is not None and rate) else None
+    total = round(total) if total is not None else None
     if home is None or BUDGET in (None, ""):
         within = "Unknown"
     elif home <= float(BUDGET):
@@ -238,6 +239,10 @@ best = {}
 for r in records:
     st = str(r.get("status") or "rejected").lower().replace("-", "_").replace(" ", "_")
     r["status"] = st if st in STATUS_ORDER else "rejected"
+    fs = num(r.get("fit_score"))
+    if fs is not None and 0 < fs <= 10:  # an agent used a 0-10 scale: put it on 0-100 and say so
+        print(f"note: fit_score {fs:g} for {r.get('university')} looks like 0-10; using {fs * 10:g}/100")
+        r["fit_score"] = fs * 10
     key = norm(r.get("university")) + "|" + norm(r.get("program"))
     rank = (STATUS_ORDER[r["status"]], -(num(r.get("fit_score")) or 0))
     if key not in best or rank < best[key][0]:
@@ -544,7 +549,7 @@ how += [
     ("Band", "Ambitious / Target / Safer, a judgment based on official class profiles where they exist, otherwise official minimums. Never a percentage. 'Anecdotal' means forum data, not official."),
     ("Fit score", "0–100: how well curriculum, program type, length, cost and funding match what you asked for. A judgment, explained in 'Why it fits'."),
     ("Meets English?", "Yes = your score meets every published minimum (overall and per section). Check = minimum not published or no score yet."),
-    ("Est. total cost", "Tuition + living + mandatory fees for the program's length. Living costs are the university's or government's own estimate. Germany's blocked account is living money you deposit up front, not an extra cost."),
+    ("Est. total cost", "Tuition + living + mandatory fees for the program's length, BEFORE any scholarship, TA/RA or tuition award (see Costs & Funding for what the university offers). Living costs are the university's or government's own estimate. Germany's blocked account is living money you deposit up front, not an extra cost."),
     ("Not published", "The official page does not state this. Ask the admissions office or check again later. Nothing in this workbook is guessed."),
     ("Checked on", "When the official page was read. Admissions pages change, so re-check every date and fee before you apply."),
     ("", ""),
