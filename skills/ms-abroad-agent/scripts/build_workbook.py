@@ -321,8 +321,14 @@ def put(ws, row, values, height=None, link_cols=(), center_cols=(), fmt=None):
         if url:
             c.hyperlink = url
             c.font = LINK
-    if height:
-        ws.row_dimensions[row].height = height
+    if height:  # fit the row to its longest wrapped cell, capped at `height`
+        lines = 1
+        for col in range(1, len(values) + 1):
+            v = ws.cell(row=row, column=col).value
+            if isinstance(v, str) and v:
+                width = ws.column_dimensions[get_column_letter(col)].width or 10
+                lines = max(lines, sum(-(-len(part) // max(int(width * 1.15), 1)) or 1 for part in v.split("\n")))
+        ws.row_dimensions[row].height = min(height, 14 * lines + 4)
 
 
 def finish(ws, ncols, nrows, freeze="B2"):
@@ -347,7 +353,7 @@ def label_fill(ws, label_col, cols, last_row):
 wb = Workbook()
 
 # ---------------------------------------------------------------- Shortlist
-SC = [("Rank", 6), ("Band", 11), ("University", 24), ("Program", 28), ("Country", 10), ("City", 12),
+SC = [("Rank", 6), ("Band", 11), ("University", 24), ("Program", 28), ("Country", 11), ("City", 12),
       ("Next deadline", 12), ("Deadline type", 14), ("Label", 14), ("Days left", 8), ("Final deadline", 12),
       ("Application opens", 12), ("Type", 13), ("Length (months)", 9), ("STEM (US)", 12), ("GRE", 12),
       ("English minimum", 26), ("Meets English?", 9), ("Minimum GPA", 18), ("Application fee", 12),
@@ -378,7 +384,7 @@ if last >= 2:
                                                                  fill=PatternFill("solid", fgColor=fill, bgColor=fill)))
 
 # ---------------------------------------------------------------- Deadlines
-DC = [("Date", 12), ("Label", 16), ("Days left", 8), ("University", 26), ("Program", 30), ("Country", 10),
+DC = [("Date", 12), ("Label", 16), ("Days left", 8), ("University", 26), ("Program", 30), ("Country", 11),
       ("Deadline type", 18), ("Applies to", 18), ("Time / time zone", 14), ("Band", 10), ("Rank", 6),
       ("Note", 44), ("Official source", 42), ("Checked on", 11)]
 ws = sheet(wb, "Deadlines", DC)
@@ -448,7 +454,7 @@ if req_rows:
 
 # ---------------------------------------------------------------- Costs & Funding
 home_hdr = HOME or "home currency"
-CC = [("Rank", 6), ("University", 24), ("Program", 26), ("Country", 10), ("Currency", 8),
+CC = [("Rank", 6), ("University", 24), ("Program", 26), ("Country", 11), ("Currency", 8),
       ("Tuition / year", 12), ("Length (months)", 9), ("Tuition total", 12), ("Living / year", 12),
       ("Living total", 12), ("Other fees total", 11), ("Est. total (local)", 13), ("FX rate", 8),
       (f"Est. total ({home_hdr})", 15), ("Within budget?", 16), ("Application fee", 12), ("Fee waiver", 22),
@@ -475,7 +481,7 @@ if len(short):
                                   fill=PatternFill("solid", fgColor="C6EFCE", bgColor="C6EFCE")))
 
 # ---------------------------------------------------------------- Not Eligible / Rejected
-NC = [("University", 24), ("Program", 28), ("Country", 10), ("Status", 12), ("Reason", 60),
+NC = [("University", 24), ("Program", 28), ("Country", 11), ("Status", 12), ("Reason", 60),
       ("Key requirement / detail", 46), ("Official page", 42), ("Checked on", 11)]
 ws = sheet(wb, "Not Eligible - Rejected", NC)
 dropped.sort(key=lambda r: (r["status"], str(r.get("country")), str(r.get("university")).lower()))
