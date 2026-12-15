@@ -1,0 +1,15 @@
+{
+  "name": "Aditi Rao (fictional applicant)",
+  "intake": "Fall 2027 (Germany: winter semester 2027/28)",
+  "home_currency": "INR",
+  "budget_total_home": 7000000,
+  "gpa": "8.2/10 CGPA (native; B.E. Computer Engineering, 4 years, Indian state university, minimum passing grade 4.0, no official % formula on the transcript)",
+  "gpa_conversions": [
+    "German grade 1.9 (modified Bavarian formula, Nmax 10, Nmin 4.0)",
+    "3.28/4.0 simple proportional (rough orientation only, not used by admissions)",
+    "WES iGPA: not computed (needs course-by-course marks)"
+  ],
+  "tests": "GRE 318 (Q 166, V 152, AWA 3.5) | IELTS Academic 7.5 (L 8.0, R 7.5, W 6.5, S 7.0)",
+  "summary": "Fictional test profile. B.E. Computer Engineering 2024, CGPA 8.2/10. 2 years full-time backend engineer (Java/Spring, Python, Kafka) at a payments fintech + 6-month internship. Final-year project: fraud detection with gradient boosting. No publications. Wants CS master's with an ML/AI focus. US, Germany, Canada. Budget INR 70 lakh total (loan planned), hard cap INR 90 lakh. Would like TA/RA/scholarship but not required. Thesis or coursework; US must be STEM-designated; no German-taught programs.",
+  "budget_cap_home": 9000000
+}

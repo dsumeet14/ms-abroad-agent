@@ -1,0 +1,477 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ms-abroad-agent//deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Master's application deadlines
+X-WR-CALDESC:Built by ms-abroad-agent. Verify each date on the official pag
+ e.
+BEGIN:VEVENT
+UID:bbfb0993d9236220a57b@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline (Final): Simon Fraser University · Professional Master's 
+ in Computer Science: Master of Science in Big Data
+DESCRIPTION:Final for Professional Master's in Computer Science: Master of 
+ Science in Big Data\, Simon Fraser University (Canada).\nApplies to: All a
+ pplicants\nTime: Not published\nFall 2027 intake\; applications open 2026-
+ 10-01. Same deadline for Big Data\, Visual Computing and Cybersecurity\; n
+ o separate international or scholarship deadline published. The same page 
+ also carries a stale line about case-by-case extensions to the 'January 19
+ \, 2026' deadline for Fall 2026. Pay the fee 5-7 days before the deadline 
+ (FGS). Decisions by end of April.\nBand: Ambitious\nOfficial page: https:/
+ /www.sfu.ca/fas/study/future-graduates/apply/computing-science.html\nCheck
+ ed on 2026-12-15. Verify on the official page before relying on it\; submi
+ t at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.h
+ tml
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Simon Fraser University · Professional Maste
+ r's in Computer Science: Master of Science in Big Data in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Simon Fraser University · Professional Maste
+ r's in Computer Science: Master of Science in Big Data in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Simon Fraser University · Professional Maste
+ r's in Computer Science: Master of Science in Big Data in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:864c7bc10371aa84fd95@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline (Final): University of British Columbia (Vancouver) · Mas
+ ter of Science in Computer Science (MSc)
+DESCRIPTION:Final for Master of Science in Computer Science (MSc)\, Univers
+ ity of British Columbia (Vancouver) (Canada).\nApplies to: All applicants\
+ nTime: Not published\nG+PS program page: 'Deadline to submit online applic
+ ation' for September 2027 (and January 2028) intakes\, same for Canadian a
+ nd international applicants. This is TODAY (2026-12-15).\nBand: Ambitious\
+ nOfficial page: https://www.grad.ubc.ca/prospective-students/graduate-degr
+ ee-programs/master-of-science-computer-science\nChecked on 2026-12-15. Ver
+ ify on the official page before relying on it\; submit at least a day earl
+ y.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/m
+ aster-of-science-computer-science
+END:VEVENT
+BEGIN:VEVENT
+UID:d6bc1ced94fc8bdf671f@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline (Final (extended)): University of British Columbia (Vancou
+ ver) · Master of Science in Computer Science (MSc)
+DESCRIPTION:Final (extended) for Master of Science in Computer Science (MSc
+ )\, University of British Columbia (Vancouver) (Canada).\nApplies to: All 
+ applicants\nTime: Not published\nExtension on the CS department page: 'Thi
+ s year\, the application and document submission deadlines have been exten
+ ded to December 20\, 2026\, because UBC-wide technical issues affected som
+ e applicants' submissions.' The G+PS page still shows 15 Dec\; treat 15 De
+ c as the safe date and 20 Dec as the extension.\nBand: Ambitious\nOfficial
+  page: https://cs.ubc.ca/students/grad/admissions\nChecked on 2026-12-15. 
+ Verify on the official page before relying on it\; submit at least a day e
+ arly.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://cs.ubc.ca/students/grad/admissions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final (extended)): University of British Columbia (Va
+ ncouver) · Master of Science in Computer Science (MSc) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:636a4b4ced2a9db44224@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline (Transcripts due): University of British Columbia (Vancouv
+ er) · Master of Science in Computer Science (MSc)
+DESCRIPTION:Transcripts due for Master of Science in Computer Science (MSc)
+ \, University of British Columbia (Vancouver) (Canada).\nApplies to: All a
+ pplicants\nTime: Not published\nTranscript deadline (G+PS program page)\; 
+ the CS extension may also cover documents.\nBand: Ambitious\nOfficial page
+ : https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/ma
+ ster-of-science-computer-science\nChecked on 2026-12-15. Verify on the off
+ icial page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/m
+ aster-of-science-computer-science
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Transcripts due): University of British Columbia (Van
+ couver) · Master of Science in Computer Science (MSc) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:877d68bd69309569754f@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline (References due): University of British Columbia (Vancouve
+ r) · Master of Science in Computer Science (MSc)
+DESCRIPTION:References due for Master of Science in Computer Science (MSc)\
+ , University of British Columbia (Vancouver) (Canada).\nApplies to: All ap
+ plicants\nTime: Not published\nReferee deadline: 'Referees have till Janua
+ ry 15 to submit their references.'\nBand: Ambitious\nOfficial page: https:
+ //www.cs.ubc.ca/students/grad/admissions/application-components-required-d
+ ocuments/letters-reference\nChecked on 2026-12-15. Verify on the official 
+ page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.cs.ubc.ca/students/grad/admissions/application-components-r
+ equired-documents/letters-reference
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (References due): University of British Columbia (Vanc
+ ouver) · Master of Science in Computer Science (MSc) in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (References due): University of British Columbia (Vanc
+ ouver) · Master of Science in Computer Science (MSc) in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (References due): University of British Columbia (Vanc
+ ouver) · Master of Science in Computer Science (MSc) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8276af7957721d148a5e@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline (Priority): University of Texas at Dallas · Master of Sci
+ ence in Computer Science
+DESCRIPTION:Priority for Master of Science in Computer Science\, University
+  of Texas at Dallas (US).\nApplies to: All applicants\nTime: Not published
+ \nGraduate Admissions 'Master's (early deadlines)' Fall schedule: opens Au
+ g 1 (year prior)\, priority (complete file) Jan 15\, closes May 1. The pag
+ e does not name CS\, but the CS catalog's May 1 Fall deadline matches this
+  schedule. Recurring dates\, no year printed. CS FAQ: most TA offers go to
+  fall admits\, so apply early.\nBand: Target\nOfficial page: https://gradu
+ ate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-and-fees/\nChecke
+ d on 2026-12-15. Verify on the official page before relying on it\; submit
+  at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://graduate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-a
+ nd-fees/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Priority): University of Texas at Dallas · Master of
+  Science in Computer Science in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Priority): University of Texas at Dallas · Master of
+  Science in Computer Science in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Priority): University of Texas at Dallas · Master of
+  Science in Computer Science in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba40699a03832b57eced@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline (Final): University of Texas at Dallas · Master of Scienc
+ e in Computer Science
+DESCRIPTION:Final for Master of Science in Computer Science\, University of
+  Texas at Dallas (US).\nApplies to: All applicants\nTime: Not published\n2
+ 026 Graduate Catalog: 'Fall: May 1' (recurring\, no year). 2027 catalog no
+ t yet published. Late applications reviewed only if spaces remain. Same da
+ tes for domestic and international applicants.\nBand: Target\nOfficial pag
+ e: https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-scienc
+ e\nChecked on 2026-12-15. Verify on the official page before relying on it
+ \; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-scienc
+ e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Texas at Dallas · Master of Sc
+ ience in Computer Science in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Texas at Dallas · Master of Sc
+ ience in Computer Science in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Texas at Dallas · Master of Sc
+ ience in Computer Science in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e62b63d249030d6af3e@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline (International): Concordia University · Master of Applied
+  Computer Science (MApCompSc)
+DESCRIPTION:International for Master of Applied Computer Science (MApCompSc
+ )\, Concordia University (Canada).\nApplies to: International applicants\n
+ Time: Not published\nProgram page: 'Fall: March 1 (U.S. and international)
+ ' (recurring date\, no year shown). U.S. and international applicants are 
+ strongly encouraged to apply early because of Canada/Quebec entry requirem
+ ents (CAQ + study permit). QA 2026-12-15: confirmed on the rendered progra
+ m page ('Fall: March 1 (U.S. and international)'). The central graduate de
+ adlines URL now redirects to the program list\; an older search snippet of
+  it showed Feb 1\, so applying by 1 Feb 2027 is the safe choice.\nBand: Ta
+ rget\nOfficial page: https://www.concordia.ca/academics/graduate/computer-
+ science-mcompsci-applied.html\nChecked on 2026-12-15. Verify on the offici
+ al page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.concordia.ca/academics/graduate/computer-science-mcompsci-a
+ pplied.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Concordia University · Master of App
+ lied Computer Science (MApCompSc) in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Concordia University · Master of App
+ lied Computer Science (MApCompSc) in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Concordia University · Master of App
+ lied Computer Science (MApCompSc) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da9b57eb230a6925ea4d@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline (Final): Saarland University · Computer Science (M.Sc.)
+DESCRIPTION:Final for Computer Science (M.Sc.)\, Saarland University (Germa
+ ny).\nApplies to: All applicants (incl. non-EU)\nTime: not published\nRecu
+ rring date published without a year ('May 15th' for the winter semester\, 
+ lectures start mid-October)\, applied to WiSe 2027/28. No separate non-EU 
+ deadline. Decision by mid-July (guide)\; FAQ says mid-June to end of July.
+  Application must be complete (both reference forms submitted) by the dead
+ line.\nBand: Ambitious\nOfficial page: https://saarland-informatics-campus
+ .de/en/studium-studies/master-english/application-guide/\nChecked on 2026-
+ 12-15. Verify on the official page before relying on it\; submit at least 
+ a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://saarland-informatics-campus.de/en/studium-studies/master-englis
+ h/application-guide/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Saarland University · Computer Science (M.Sc
+ .) in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Saarland University · Computer Science (M.Sc
+ .) in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): Saarland University · Computer Science (M.Sc
+ .) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ae64047ddec7a4769e@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline (Final): University of Stuttgart · Computer Science (Engl
+ ish-taught\; not the German-taught 'Informatik')
+DESCRIPTION:Final for Computer Science (English-taught\; not the German-tau
+ ght 'Informatik')\, University of Stuttgart (Germany).\nApplies to: All ap
+ plicants\nTime: not published\nAdmission regulation section 2(1): applicat
+ ions for the winter semester must reach the university by the preceding 15
+  January. No late applications. In C@MPUS select WiSe 2027/28 for the 15 J
+ an 2027 deadline (selecting the wrong semester puts you in the German-taug
+ ht 'Informatik'). APS certificate and English certificate (valid through 1
+ 5 Jan) must be uploaded by this date.\nBand: Target\nOfficial page: https:
+ //www.uni-stuttgart.de/universitaet/aktuelles/bekanntmachungen/Amtliche-Be
+ kanntmachung-Nummer-18-2024/\nChecked on 2026-12-15. Verify on the officia
+ l page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.uni-stuttgart.de/universitaet/aktuelles/bekanntmachungen/Am
+ tliche-Bekanntmachung-Nummer-18-2024/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Stuttgart · Computer Science (
+ English-taught\; not the German-taught 'Informatik') in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Stuttgart · Computer Science (
+ English-taught\; not the German-taught 'Informatik') in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Stuttgart · Computer Science (
+ English-taught\; not the German-taught 'Informatik') in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a417e3262525286f3cb1@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline (International): Dalhousie University · Master of Applied
+  Computer Science (MACS)\, internship stream
+DESCRIPTION:International for Master of Applied Computer Science (MACS)\, i
+ nternship stream\, Dalhousie University (Canada).\nApplies to: Internation
+ al applicants\nTime: Not published\nSeptember start: April 1 for internati
+ onal applicants (recurring date\, no year shown on the program or faculty 
+ pages). 'All components of the application must be received by the deadlin
+ e' incl. transcripts\, reference letters and English scores\; late applica
+ tions 'may not be considered'. Interview required\; offers and declines ar
+ e issued on a rolling basis\, so applying early helps.\nBand: Target\nOffi
+ cial page: https://www.dal.ca/faculty/computerscience/graduate-programs/gr
+ ad-handbook/how-to-apply.html\nChecked on 2026-12-15. Verify on the offici
+ al page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.dal.ca/faculty/computerscience/graduate-programs/grad-handb
+ ook/how-to-apply.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Dalhousie University · Master of App
+ lied Computer Science (MACS)\, internship stream in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Dalhousie University · Master of App
+ lied Computer Science (MACS)\, internship stream in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (International): Dalhousie University · Master of App
+ lied Computer Science (MACS)\, internship stream in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b78ff2015f75fc25a95f@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Application window opens: University of Bonn · Computer Science (M
+ .Sc.)
+DESCRIPTION:Application opens for Computer Science (M.Sc.)\, University of 
+ Bonn (Germany).\nApplies to: All applicants (incl. non-EEA)\nTime: not pub
+ lished\nFirst application period for the winter semester 2027/2028: 1 Apri
+ l to 1 May 2027 (dates with year published).\nBand: Ambitious\nOfficial pa
+ ge: https://www.informatik.uni-bonn.de/en/studies/examination-office/deadl
+ ines-at-a-glance\nChecked on 2026-12-15. Verify on the official page befor
+ e relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application window
+URL:https://www.informatik.uni-bonn.de/en/studies/examination-office/deadli
+ nes-at-a-glance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Application window opens: University of Bonn · Computer Scienc
+ e (M.Sc.) in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Application window opens: University of Bonn · Computer Scienc
+ e (M.Sc.) in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Application window opens: University of Bonn · Computer Scienc
+ e (M.Sc.) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9fa2d736dbd49f4ff52a@ms-abroad-agent
+DTSTAMP:20261215T004230Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline (Final): University of Bonn · Computer Science (M.Sc.)
+DESCRIPTION:Final for Computer Science (M.Sc.)\, University of Bonn (German
+ y).\nApplies to: International applicants (only period open to non-EEA)\nT
+ ime: not published\nEnd of the first application period for WiSe 2027/28. 
+ Non-EEA applicants can only apply in the first period (FAQ: non-EU applica
+ nts without a German Bachelor's 'must generally apply in the first applica
+ tion period'). Upload documents in application.uni-bonn.de by this date\; 
+ the portal may stay open after your personal deadline.\nBand: Ambitious\nO
+ fficial page: https://www.informatik.uni-bonn.de/en/studies/examination-of
+ fice/deadlines-at-a-glance\nChecked on 2026-12-15. Verify on the official 
+ page before relying on it\; submit at least a day early.
+TRANSP:TRANSPARENT
+CATEGORIES:Application deadline
+URL:https://www.informatik.uni-bonn.de/en/studies/examination-office/deadli
+ nes-at-a-glance
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Bonn · Computer Science (M.Sc.
+ ) in 14 day(s)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Bonn · Computer Science (M.Sc.
+ ) in 7 day(s)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline (Final): University of Bonn · Computer Science (M.Sc.
+ ) in 1 day(s)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
