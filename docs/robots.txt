@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dsumeet14.github.io/ms-abroad-agent/sitemap.xml
