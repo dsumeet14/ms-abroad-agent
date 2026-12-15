@@ -47,6 +47,7 @@ One object per program checked (shortlist, not_eligible and rejected). Write inc
   "intake": "Fall 2027",
   "program_type": "Thesis | Coursework | Thesis or coursework | Co-op / internship",
   "length_months": 24,
+  "cost_years": 2,
   "stem_designated": "Yes (CIP 11.0701) | No | Not published | N/A",
   "teaching_language": "English",
   "deadlines": [
@@ -84,7 +85,7 @@ One object per program checked (shortlist, not_eligible and rejected). Write inc
   "band": "Ambitious | Target | Safer",
   "band_reason": "one line",
   "band_basis": "Official class profile | Official minimums only | Anecdotal (forum data) | No published data (low confidence)",
-  "fit_score": 0,  // integer 0-100
+  "fit_score": 0,
   "fit_reason": "curriculum, program type, cost and funding vs what the applicant asked for",
   "sop_emphasis": "what this program says it values (from its pages)",
   "cv_strengths": "which REAL CV items to lead with for this program",
@@ -92,4 +93,10 @@ One object per program checked (shortlist, not_eligible and rejected). Write inc
   "notes": ""
 }
 ```
+Field notes:
+- `deadlines`: only dated entries, or entries with `"rolling": true`. If there is no separate funding or international deadline, say so in `notes` rather than adding an undated entry.
+- `cost_years`: how many years the per-year costs apply for, in academic years: 1.5 for 3 semesters, 2 for 4 semesters. Calendar months go in `length_months`.
+- `other_fees_per_year`: ALL mandatory fees, including mandatory health insurance (unless it can be waived with your own cover; then say so in `other_costs`).
+- `fit_score`: an integer from 0 to 100.
+
 Return a short summary when done: counts per status, the earliest 3 deadlines, and anything you could not verify.

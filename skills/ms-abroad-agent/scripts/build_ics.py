@@ -103,6 +103,10 @@ for r in records:
         if day < TODAY and not A.include_passed:
             skipped += 1
             continue
+        who = str(d.get("applies_to") or "").lower()
+        if "not this applicant" in who or (re.search(r"domestic|citizen|resident|\beea\b|\beu\b", who)
+                                           and not re.search(r"international|non-eu|non-eea|all applicants", who)):
+            continue  # a home/domestic-only deadline isn't the applicant's deadline
         kind = d.get("type") or "Deadline"
         opening = "open" in kind.lower() and "rolling" not in kind.lower()
         uid_src = f"{uni}|{prog}|{kind}|{day.isoformat()}"

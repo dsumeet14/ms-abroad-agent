@@ -154,8 +154,13 @@ def is_document(dl):
 
 
 def domestic_only(dl):
+    """Deadlines for home/domestic/EU applicants only: not the international applicant's deadline."""
     a = str(dl.get("applies_to") or "").lower()
-    return "domestic" in a and "international" not in a
+    if "not this applicant" in a:
+        return True
+    if re.search(r"international|non-eu|non-eea|all applicants", a):
+        return False
+    return bool(re.search(r"domestic|citizen|permanent resident|resident|\beea\b|\beu\b|home student", a))
 
 
 def deadlines_of(r):
@@ -166,16 +171,25 @@ def deadlines_of(r):
     return out
 
 
+def is_rolling(dl):
+    return bool(dl.get("rolling")) or "rolling" in str(dl.get("type") or "").lower()
+
+
+def listable(dl):
+    """Dated entries and explicit rolling entries. An undated, non-rolling entry means 'not published': not a deadline."""
+    return dl["_date"] is not None or is_rolling(dl)
+
+
 def next_deadline(r):
     """Earliest upcoming closing deadline relevant to an international applicant."""
-    dls = [d for d in deadlines_of(r) if not is_opening(d) and not domestic_only(d) and not is_document(d)]
+    dls = [d for d in deadlines_of(r) if not is_opening(d) and not domestic_only(d) and not is_document(d) and listable(d)]
     upcoming = sorted([d for d in dls if d["_date"] and d["_date"] >= TODAY], key=lambda d: d["_date"])
     if upcoming:
         d = upcoming[0]
         lab, left = label_for(d["_date"])
         return d, lab, left
-    if any(d.get("rolling") or not d["_date"] for d in dls) or not dls:
-        d = next((d for d in dls if d.get("rolling") or not d["_date"]), None)
+    if any(is_rolling(d) for d in dls) or not any(d["_date"] for d in dls):
+        d = next((d for d in dls if is_rolling(d)), None)
         return d, "Rolling / no deadline", None
     last = max(dls, key=lambda d: d["_date"])
     lab, left = label_for(last["_date"])
@@ -194,7 +208,9 @@ def opening_date(r):
 
 def costs(r):
     months = num(r.get("length_months"))
-    years = months / 12 if months else None
+    # Per-year costs are usually per *academic* year (9-month I-20 estimates), so 3 semesters = 1.5 years
+    # even though they span ~16 calendar months. Agents give cost_years; otherwise fall back to months/12.
+    years = num(r.get("cost_years")) or (months / 12 if months else None)
     tpy = num(r.get("tuition_per_year"))
     ttot = num(r.get("tuition_total"))
     if ttot is None and tpy is not None and years:
@@ -430,16 +446,16 @@ DC = [("Date", 12), ("Label", 16), ("Days left", 8), ("University", 26), ("Progr
 ws = sheet(wb, "Deadlines", DC)
 rows = []
 for r in short:
-    for d in deadlines_of(r):
-        if is_opening(d):
-            continue
+    shown = [d for d in deadlines_of(r) if not is_opening(d) and listable(d) and not domestic_only(d)]
+    for d in shown:
         lab, left = label_for(d["_date"])
         rows.append((d["_date"] or dt.date.max, r, d, lab, left))
+    if not shown:  # nothing dated or rolling: one row so the program still appears, labelled honestly
+        d = {"type": "Not published", "_date": None, "note": "No application deadline published on the official pages; check with the admissions office."}
+        rows.append((dt.date.max, r, d, "Rolling / no deadline", None))
 rows.sort(key=lambda x: (x[0], x[1]["_rank"]))
 for i, (_, r, d, lab, left) in enumerate(rows, 2):
     note = txt(d.get("note"))
-    if domestic_only(d):
-        note = ("Domestic applicants only. " + note).strip()
     put(ws, i, [
         d["_date"], lab, left, r.get("university"), r.get("program"), r.get("country"),
         d.get("type"), d.get("applies_to"), d.get("time_tz") or "Not published", r.get("band"), r["_rank"],
