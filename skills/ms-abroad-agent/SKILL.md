@@ -37,6 +37,7 @@ Do not search before this step is done.
 
 ### 3. Launch parallel verification agents, one per country or region
 - One agent per country (or region: e.g. "Ireland + Netherlands"). Each writes `<run_dir>/programs_<country>.json`.
+- A careful check takes several minutes per program (10–15 page reads). If a country has more than ~3–4 programs, split it across two agents with separate files (`programs_us.json`, `programs_us2.json`); the builder merges every `programs_*.json`.
 - Agent prompt: "You are the <country> verification agent. FIRST read <run_dir>/BRIEF.md and the <country> section of references/country_playbooks.md. Verify your assigned programs on their official university pages. Write <run_dir>/programs_<country>.json."
 - **No sub-agents available** (e.g. claude.ai chat)? Do the countries one after another yourself, same rules, same files.
 - **No web access?** Stop and say so. Never fill a row from memory: admissions details change every year.
