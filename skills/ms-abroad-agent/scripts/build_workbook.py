@@ -140,6 +140,14 @@ def is_opening(dl):
     return "open" in str(dl.get("type") or "").lower() and "rolling" not in str(dl.get("type") or "").lower()
 
 
+DOC_RE = re.compile(r"transcript|referee|reference|recommendation|letter|document|test score|score report", re.I)
+
+
+def is_document(dl):
+    """Supporting-document deadlines (transcripts, references, scores): listed, but not the application deadline."""
+    return bool(DOC_RE.search(str(dl.get("type") or "")))
+
+
 def domestic_only(dl):
     a = str(dl.get("applies_to") or "").lower()
     return "domestic" in a and "international" not in a
@@ -155,7 +163,7 @@ def deadlines_of(r):
 
 def next_deadline(r):
     """Earliest upcoming closing deadline relevant to an international applicant."""
-    dls = [d for d in deadlines_of(r) if not is_opening(d) and not domestic_only(d)]
+    dls = [d for d in deadlines_of(r) if not is_opening(d) and not domestic_only(d) and not is_document(d)]
     upcoming = sorted([d for d in dls if d["_date"] and d["_date"] >= TODAY], key=lambda d: d["_date"])
     if upcoming:
         d = upcoming[0]
@@ -170,7 +178,7 @@ def next_deadline(r):
 
 
 def final_deadline(r):
-    dls = [d for d in deadlines_of(r) if d["_date"] and not is_opening(d) and not domestic_only(d)]
+    dls = [d for d in deadlines_of(r) if d["_date"] and not is_opening(d) and not domestic_only(d) and not is_document(d)]
     return max((d["_date"] for d in dls), default=None)
 
 

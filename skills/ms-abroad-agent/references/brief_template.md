@@ -20,7 +20,7 @@
 
 ## Rules for every agent
 - **Official pages only** for facts: the university's program, admissions, graduate-school, tuition and funding pages (and government pages for visa items). Third-party sites (Yocket, Leverage Edu, Shiksha, mastersportal, Reddit) may help you *find* the page, never as the source of a fact.
-- Record **every deadline separately** (priority, final, funding/scholarship, international) for the requested intake, with the time zone if given. If the page only shows the *previous* cycle's dates, say so in the deadline note (`"2026 cycle date; 2027 not yet published"`) rather than shifting the year yourself.
+- Record **every deadline separately** (priority, final, funding/scholarship, international) for the requested intake, with the time zone if given. Supporting-document deadlines get their own entries typed `Transcripts due`, `References due` or `Test scores due`; the builder lists them but doesn't treat them as the application deadline. If the page only shows the *previous* cycle's dates, say so in the deadline note (`"2026 cycle date; 2027 not yet published"`) rather than shifting the year yourself.
 - If the page doesn't say something, write `Not published`. If the page didn't load or blocked you, write `Could not verify` and say why. Never guess.
 - Put the **official URL** of the page you read on each fact group, and the **date checked** on the record.
 - Admit band rules: `references/admit_bands.md`. GPA/test rules: `references/gpa_and_scores.md`. Country items: your section of `references/country_playbooks.md`.
@@ -48,7 +48,7 @@ One object per program checked (shortlist, not_eligible and rejected). Write inc
   "stem_designated": "Yes (CIP 11.0701) | No | Not published | N/A",
   "teaching_language": "English",
   "deadlines": [
-    {"type": "Priority | Final | Funding / scholarship | International | Round 1 | Round 2",
+    {"type": "Application opens | Priority | Final | Funding / scholarship | International | Round 1 | Transcripts due | References due | Test scores due",
      "date": "YYYY-MM-DD or empty", "rolling": false, "time_tz": "11:59 pm ET",
      "applies_to": "All applicants | International applicants | Funding consideration",
      "note": "", "source_url": ""}
