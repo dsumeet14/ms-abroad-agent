@@ -20,8 +20,9 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlparse
 
-ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--dir", default=".")
 ap.add_argument("--out", default="deadlines.ics")
 ap.add_argument("--today", default=dt.date.today().isoformat())
@@ -56,6 +57,15 @@ def fold(line):
             size += n
     out.append(cur)
     return "\r\n ".join(out)
+
+
+def safe_url(u):
+    """Only plain http(s) URLs with a host and no control characters or spaces (no property injection)."""
+    u = str(u or "").strip()
+    if re.search(r"[\x00-\x20\x7f]", u):
+        return None
+    p = urlparse(u)
+    return u if p.scheme in ("http", "https") and p.netloc else None
 
 
 def pdate(s):
@@ -108,13 +118,13 @@ for r in records:
             f"Official page: {d.get('source_url') or r.get('official_url') or ''}",
             f"Checked on {r.get('checked_on') or 'unknown date'}. Verify on the official page before relying on it; submit at least a day early.",
         ) if x)
-        url = d.get("source_url") or r.get("official_url") or ""
+        url = safe_url(d.get("source_url")) or safe_url(r.get("official_url")) or ""
         ev = ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}",
               f"DTSTART;VALUE=DATE:{day.strftime('%Y%m%d')}",
               f"DTEND;VALUE=DATE:{(day + dt.timedelta(days=1)).strftime('%Y%m%d')}",
               f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}", "TRANSP:TRANSPARENT",
               f"CATEGORIES:{esc('Application window' if opening else 'Application deadline')}"]
-        if re.match(r"^https?://", url):
+        if url:
             ev.append(f"URL:{url}")
         for days in ALARMS:
             if day - dt.timedelta(days=days) < TODAY:

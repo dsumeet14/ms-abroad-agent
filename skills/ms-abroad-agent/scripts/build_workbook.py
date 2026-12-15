@@ -22,7 +22,10 @@ import os
 import re
 import sys
 
+from urllib.parse import urlparse
+
 from openpyxl import Workbook
+from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
 from openpyxl.formatting.rule import CellIsRule, FormulaRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
@@ -283,8 +286,29 @@ def sheet(wb, title, cols, first=False):
     return ws
 
 
+def clean(v):
+    """Web-sourced text: drop characters Excel's XML can't hold."""
+    return ILLEGAL_CHARACTERS_RE.sub("", v) if isinstance(v, str) else v
+
+
+def append_safe(ws, values):
+    """Append a row of *data*: text that starts with '=' stays text, never a formula."""
+    ws.append([clean(v) for v in values])
+    for c in ws[ws.max_row]:
+        if c.data_type == "f":
+            c.data_type = "s"
+
+
+def safe_url(u):
+    u = str(u or "").strip()
+    if re.search(r"[\x00-\x20\x7f]", u):
+        return None
+    p = urlparse(u)
+    return u if p.scheme in ("http", "https") and p.netloc else None
+
+
 def put(ws, row, values, height=None, link_cols=(), center_cols=(), fmt=None):
-    ws.append(values)
+    append_safe(ws, values)
     for col in range(1, len(values) + 1):
         c = ws.cell(row=row, column=col)
         c.font, c.border = BODY, BORDER
@@ -293,8 +317,9 @@ def put(ws, row, values, height=None, link_cols=(), center_cols=(), fmt=None):
             c.number_format = fmt[col]
     for col in link_cols:
         c = ws.cell(row=row, column=col)
-        if c.value and str(c.value).startswith("http"):
-            c.hyperlink = str(c.value)
+        url = safe_url(c.value)
+        if url:
+            c.hyperlink = url
             c.font = LINK
     if height:
         ws.row_dimensions[row].height = height
@@ -512,7 +537,7 @@ how += [
     ("GUARDRAILS", "This workbook was built from public official pages only. Nothing was applied for, no accounts were created, no fees paid and nobody was contacted. All submissions are yours to make."),
 ]
 for i, (k, v) in enumerate(how, 2):
-    ws.append([k, v])
+    append_safe(ws, [k, v])
     a, b = ws.cell(row=i, column=1), ws.cell(row=i, column=2)
     a.font = BOLD if (k.isupper() or k in LABEL_STYLE or i == 2) else BODY
     b.font, a.alignment, b.alignment = BODY, WRAP, WRAP
