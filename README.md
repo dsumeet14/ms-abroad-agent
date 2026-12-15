@@ -225,8 +225,8 @@ Built by the same author, with the same verify-on-the-official-page approach:
 | Skill | What it does |
 |---|---|
 | [**job-hunt-agent**](https://github.com/dsumeet14/job-hunt-agent) | CV → 100+ verified, ranked jobs searched in parallel across job boards and career pages → Excel workbook |
-| **job-apply-agent** *(coming soon)* | Tailored application drafts for the jobs you pick |
-| **oss-issue-scout** *(coming soon)* | Finds open-source issues that match your skills, for contributions that count |
+| [**job-apply-agent**](https://github.com/dsumeet14/job-apply-agent) | A tailored resume for each job with nothing made up, assisted form filling and an application tracker |
+| [**good-first-pr**](https://github.com/dsumeet14/good-first-pr) | Finds open-source issues you can realistically get merged, for your stack |
 
 ## For developers
 

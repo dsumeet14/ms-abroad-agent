@@ -51,7 +51,7 @@
 4. Simon Fraser University: Professional Master's in Computer Science (Big Data / Visual Computing)
 5. Concordia University: Master of Applied Computer Science
 6. Dalhousie University: Master of Applied Computer Science
-## Output: write a JSON array to E:/Projects/Github Contributions/ms-admissions-agent/admissions/programs_<country>.json
+## Output: write a JSON array to <run_dir>/programs_<country>.json
 One object per program checked (shortlist, not_eligible and rejected). Write incrementally. Money as numbers in local currency; text fields short and specific.
 ```json
 {
