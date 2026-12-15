@@ -3,216 +3,870 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MS university shortlist and deadlines: free AI tool | MS Abroad Agent</title>
-<meta name="description" content="Free AI tool for MS applications: your CV and scores in, an MS university shortlist with masters application deadlines, costs and funding out, in Excel.">
+<title>MS university shortlist with Claude | MS Abroad Agent</title>
+<meta name="description" content="Give Claude your CV and test scores. Get a ranked MS shortlist with application deadlines, GRE rules and costs read from each university’s own page.">
 <link rel="canonical" href="https://dsumeet14.github.io/ms-abroad-agent/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#1F3864">
-
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#EAF2FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111F35" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="MS Abroad Agent">
-<meta property="og:title" content="MS Abroad Agent: an AI tool for your MS university shortlist">
-<meta property="og:description" content="Your CV and scores in, a ranked MS shortlist out: deadlines, requirements, costs and funding read from official university pages, in Excel. Free Claude skill.">
+<meta property="og:title" content="MS Abroad Agent: your MS shortlist, checked on the official pages">
+<meta property="og:description" content="Give Claude your CV, scores and budget. Get a ranked Excel shortlist of master’s programs with every deadline, test rule and cost. Free.">
 <meta property="og:url" content="https://dsumeet14.github.io/ms-abroad-agent/">
 <meta property="og:image" content="https://dsumeet14.github.io/ms-abroad-agent/social-preview.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="MS Abroad Agent: an Excel workbook of master's application deadlines with colour labels">
+<meta property="og:image:alt" content="MS Abroad Agent: a timeline of master’s application deadlines, checked on 15 December 2026">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MS Abroad Agent: an AI tool for your MS university shortlist">
-<meta name="twitter:description" content="Your CV and scores in, a ranked MS shortlist out, in Excel, with every deadline flagged. Free Claude skill.">
+<meta name="twitter:title" content="MS Abroad Agent: your MS shortlist, checked on the official pages">
+<meta name="twitter:description" content="Give Claude your CV, scores and budget. Get a ranked Excel shortlist of master’s programs with every deadline, test rule and cost. Free.">
 <meta name="twitter:image" content="https://dsumeet14.github.io/ms-abroad-agent/social-preview.png">
-
+<meta name="twitter:image:alt" content="MS Abroad Agent: a timeline of master’s application deadlines, checked on 15 December 2026">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "MS Abroad Agent",
-  "alternateName": "ms-abroad-agent",
-  "description": "A Claude skill for MS applications: it turns a CV, test scores and preferences into a ranked shortlist of master's programs, with application deadlines, requirements, costs and funding read from official university pages, delivered as an Excel workbook, a deadline calendar and SOP notes.",
-  "applicationCategory": "EducationalApplication",
-  "applicationSubCategory": "Graduate admissions",
-  "operatingSystem": "Web (claude.ai); Windows, macOS, Linux (Claude Code)",
-  "softwareVersion": "1.0.0",
-  "url": "https://dsumeet14.github.io/ms-abroad-agent/",
-  "downloadUrl": "https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill",
-  "installUrl": "https://dsumeet14.github.io/ms-abroad-agent/#install",
-  "image": "https://dsumeet14.github.io/ms-abroad-agent/social-preview.png",
-  "screenshot": "https://dsumeet14.github.io/ms-abroad-agent/hero.png",
-  "license": "https://opensource.org/licenses/MIT",
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "keywords": "MS university shortlist, masters application deadlines, AI tool for MS applications, MS abroad, study abroad, graduate admissions, SOP, GRE, IELTS, Claude skill",
-  "author": { "@type": "Person", "name": "Sumeet Dube", "url": "https://github.com/dsumeet14" },
-  "sameAs": ["https://github.com/dsumeet14/ms-abroad-agent"]
-}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://dsumeet14.github.io/ms-abroad-agent/#webpage","url":"https://dsumeet14.github.io/ms-abroad-agent/","name":"MS university shortlist with Claude | MS Abroad Agent","description":"Give Claude your CV and test scores. Get a ranked MS shortlist with application deadlines, GRE rules and costs read from each university’s own page.","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-16","primaryImageOfPage":{"@type":"ImageObject","url":"https://dsumeet14.github.io/ms-abroad-agent/social-preview.png","width":1280,"height":640},"about":{"@id":"https://dsumeet14.github.io/ms-abroad-agent/#app"},"author":{"@id":"https://github.com/dsumeet14"}},{"@type":"SoftwareApplication","@id":"https://dsumeet14.github.io/ms-abroad-agent/#app","name":"MS Abroad Agent","alternateName":"ms-abroad-agent","description":"A Claude skill for MS applications: it turns a CV, test scores and preferences into a ranked shortlist of master's programs, with application deadlines, requirements, costs and funding read from official university pages, delivered as an Excel workbook, a deadline calendar and SOP notes.","applicationCategory":"EducationalApplication","applicationSubCategory":"Graduate admissions","operatingSystem":"Web (claude.ai); Windows, macOS, Linux (Claude Code)","softwareVersion":"1.0.0","url":"https://dsumeet14.github.io/ms-abroad-agent/","downloadUrl":"https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill","installUrl":"https://dsumeet14.github.io/ms-abroad-agent/#install","image":"https://dsumeet14.github.io/ms-abroad-agent/social-preview.png","screenshot":"https://dsumeet14.github.io/ms-abroad-agent/hero.png","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"keywords":"MS university shortlist, masters application deadlines, AI tool for MS applications, MS abroad, study abroad, graduate admissions, SOP, GRE, IELTS, Claude skill","author":{"@id":"https://github.com/dsumeet14"},"sameAs":["https://github.com/dsumeet14/ms-abroad-agent"]},{"@type":"FAQPage","@id":"https://dsumeet14.github.io/ms-abroad-agent/#faq","mainEntity":[{"@type":"Question","name":"Can AI shortlist universities for my MS?","acceptedAnswer":{"@type":"Answer","text":"Yes, if it checks its facts. MS Abroad Agent makes Claude open each program’s official page for deadlines, test rules and costs instead of answering from memory. The final choice, and a last check of each date, stay with you."}},{"@type":"Question","name":"Will it tell me my chances of getting in?","acceptedAnswer":{"@type":"Answer","text":"It gives a band, Ambitious, Target or Safer, and explains why. It uses official class profiles where universities publish them. It doesn’t give percentages, because nobody can calculate them reliably."}},{"@type":"Question","name":"Can it convert my CGPA?","acceptedAnswer":{"@type":"Answer","text":"It keeps your CGPA as it is and adds a named conversion where one applies, such as the modified Bavarian formula for Germany. It won’t invent a WES GPA, which needs your full transcript."}},{"@type":"Question","name":"Which countries and subjects does it cover?","acceptedAnswer":{"@type":"Answer","text":"It has checklists for the US, Canada, the UK, Germany, Ireland, the Netherlands, Australia and Singapore, and uses general rules elsewhere. Any master’s subject works; computer science was our test case. It doesn’t cover PhDs."}},{"@type":"Question","name":"Will it apply to universities for me?","acceptedAnswer":{"@type":"Answer","text":"No. It never logs in, fills forms or pays anything. You submit every application yourself."}},{"@type":"Question","name":"Is it free? What happens to my CV?","acceptedAnswer":{"@type":"Answer","text":"It’s free and open source (MIT); running it uses your Claude plan. Your CV stays in your own Claude chat or folder, and MS Abroad Agent doesn’t publish it."}},{"@type":"Question","name":"How current are the deadlines?","acceptedAnswer":{"@type":"Answer","text":"Each one was read on the “Checked on” date in its row. Labels don’t update by themselves, so ask Claude to refresh the workbook, and confirm on the official page before you pay or submit."}},{"@type":"Question","name":"Why do some cells say “Not published”?","acceptedAnswer":{"@type":"Answer","text":"Because the official page doesn’t say. That’s more useful than a guess: it tells you what to ask the admissions office."}}]},{"@type":"Person","@id":"https://github.com/dsumeet14","name":"Sumeet Dube","url":"https://github.com/dsumeet14"}]}
 </script>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
-:root{--ink:#1d1d1f;--muted:#5f5f5f;--navy:#1F3864;--accent:#6B3FA0;--bg:#F7F5F0;--card:#fff;--line:#e2ded5}
-*{box-sizing:border-box}
-body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--navy)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-nav b{font-size:17px;color:var(--navy)}
-nav a{text-decoration:none;font-weight:600}
-header{padding:28px 0 8px}
-.kicker{color:var(--accent);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
-h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-1px;margin:10px 0 16px;color:#1F2A44}
-.lead{font-size:20px;max-width:760px;color:#333}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 30px}
-.btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:700;text-decoration:none;border:1px solid var(--navy)}
-.btn.primary{background:var(--navy);color:#fff}
-.btn.ghost{background:#fff;color:var(--navy)}
-.hero img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(31,56,100,.14);background:#fff}
-.small{font-size:14.5px;color:var(--muted)}
-section{padding:46px 0 6px}
-h2{font-size:30px;letter-spacing:-.4px;margin:0 0 14px;color:#1F2A44}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:#444;font-size:15.5px}
-.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;align-items:center;justify-content:center;font-size:14px;margin-bottom:8px}
-table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15.5px}
-th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #eee;vertical-align:top}
-th{background:var(--navy);color:#fff;font-size:14px}
-.lab{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:700;font-size:14px;white-space:nowrap}
-blockquote{margin:16px 0 0;padding:14px 18px;background:#F3EDFA;border:1px solid #D9CBEB;border-radius:12px;color:#333}
-pre{background:#1F2A44;color:#f3f3f3;padding:12px 62px 12px 14px;border-radius:9px;white-space:pre-wrap;word-break:break-word;font-size:13.5px;margin:6px 0 0;position:relative}
-code{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
-.copy{position:absolute;top:7px;right:7px;background:#34416a;color:#fff;border:0;border-radius:6px;padding:3px 9px;font-size:12px;cursor:pointer}
-.install .grid.dev{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
-.list li{margin-bottom:6px}
-details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
-summary{font-weight:700;cursor:pointer}
-details p{margin:8px 0 0;color:#333}
-footer{padding:46px 0 40px;color:var(--muted);font-size:14.5px}
-@media (max-width:640px){body{font-size:16px}.lead{font-size:18px}}
+:root{color-scheme:light dark;--bg:#fff;--sky:#eaf2fa;--surface:#fff;--surface-2:#f5f8fc;--past:#f3f6fa;--ink:#0f2138;--ink-2:#42526a;--ink-3:#5a697e;--line:rgba(15,33,56,.1);--line-2:rgba(15,33,56,.2);--accent:#1552c0;--accent-2:#0f43a2;--on-accent:#fff;--soft:#dde9f9;--on-soft:#123f94;--bar:#a9bdd8;--sun:#e58a1f;--tile:#1552c0;--tile-line:#fff;--shadow:0 1px 2px rgba(15,33,56,.06),0 20px 48px -12px rgba(15,33,56,.16);--shadow-s:0 1px 2px rgba(15,33,56,.08),0 8px 24px -4px rgba(15,33,56,.16);--display:"Bricolage Grotesque","Bricolage Fallback","Segoe UI",system-ui,sans-serif;--text:"Instrument Sans","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,Menlo,monospace;--ease:cubic-bezier(.22,1,.36,1)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1422;--sky:#111f35;--surface:#16243b;--surface-2:#122036;--past:#122036;--ink:#e9eff8;--ink-2:#b0bdd1;--ink-3:#93a3bb;--line:rgba(233,239,248,.1);--line-2:rgba(233,239,248,.22);--accent:#8ab6ff;--accent-2:#a9caff;--on-accent:#0b1422;--soft:#233f68;--on-soft:#c6dcff;--bar:#4d6790;--sun:#f0a03c;--tile:#1f5fd4;--shadow:0 1px 2px rgba(0,0,0,.3),0 24px 56px -16px rgba(0,0,0,.5);--shadow-s:0 1px 2px rgba(0,0,0,.3),0 12px 28px -4px rgba(0,0,0,.5)}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+section{scroll-margin-top:-40px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--text);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,.num{font-family:var(--display);font-weight:500}
+h1{font-size:clamp(38px,5.2vw,72px);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1;letter-spacing:-.022em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.005em}
+p{max-width:68ch;text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);transition:color .16s var(--ease),text-decoration-color .16s var(--ease)}
+a:hover{color:var(--accent-2);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-weight:500;text-align:left}
+time,.tn{font-variant-numeric:tabular-nums}
+.wrap{width:min(1200px,100% - 64px);margin-inline:auto}
+.nb{white-space:nowrap}
+.po{display:none}
+summary{text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-64px;z-index:20;background:var(--surface);color:var(--ink);padding:12px 16px;border-radius:8px}
+.skip:focus{top:12px;box-shadow:var(--shadow-s)}
+.ic{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.lead{font-size:18px;line-height:1.6;color:var(--ink-2)}
+.quiet{color:var(--ink-3);font-size:14px;line-height:1.6}
+section{padding-block:112px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;border:1px solid transparent;background:var(--accent);color:var(--on-accent);font:500 16px/1 var(--text);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease),transform .16s var(--ease)}
+.btn:hover{background:var(--accent-2);color:var(--on-accent)}
+.btn:active{transform:scale(.98)}
+.btn.alt{background:transparent;border-color:var(--line-2);color:var(--ink)}
+.btn.alt:hover{border-color:var(--ink-3);color:var(--ink)}
+.btn.sm{height:36px;padding:0 16px;font-size:15px;border-radius:8px}
+.stamp{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:13px;line-height:20px;font-variant-numeric:tabular-nums}
+.stamp .ic{width:14px;height:14px;color:var(--accent);stroke-width:1.75}
+.stamp a{color:inherit}
+.stamp a:hover{color:var(--accent)}
+.top{position:sticky;top:0;z-index:10;background:var(--sky);border-bottom:1px solid transparent;transition:background-color .2s var(--ease),border-color .2s var(--ease)}
+.top.on{background:var(--bg);border-color:var(--line)}
+.top-in{display:flex;align-items:center;height:64px;gap:32px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font:500 18px/1 var(--display);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand:hover{color:var(--ink)}
+.brand svg{width:28px;height:28px;display:block}
+.nav{display:flex;align-items:center;gap:28px;margin-left:auto}
+.nav a{color:var(--ink-2);font-size:15px;line-height:36px;text-decoration:none}
+.nav a:hover{color:var(--ink)}
+.nav .gh{padding-left:28px;border-left:1px solid var(--line-2);line-height:20px}
+.menu{display:none}
+.hero{background:var(--sky);padding:64px 0 0}
+.hero-row{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;margin-top:24px}
+.hero-row .lead{max-width:38rem}
+.acts{display:flex;gap:12px;flex:none}
+.stage{position:relative;padding-bottom:32px}
+.stage::before{content:"";position:absolute;inset:auto 0 0;height:176px;background:var(--bg)}
+.stage .wrap{position:relative}
+.tl{--lab:272px;--src:160px;--span:220}
+.tl-g{display:grid;grid-template-columns:var(--lab) minmax(0,1fr) var(--src);padding-inline:24px}
+.sky{height:72px;align-items:end;overflow:hidden}
+.sky .plot{height:72px}
+.sun{position:absolute;bottom:0;left:calc(37/var(--span)*100%);margin-left:-24px;width:48px;height:24px;border-radius:24px 24px 0 0;background:var(--sun)}
+.now{position:absolute;bottom:4px;left:calc(37/var(--span)*100% + 36px);font-weight:500;font-size:15px;line-height:20px;white-space:nowrap}
+.plot{position:relative}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.axis{height:48px;align-items:center;font-size:13px;color:var(--ink-3)}
+.axis .ttl{font-size:15px;font-weight:500;color:var(--ink)}
+.axis .plot{height:100%}
+.axis .plot span{position:absolute;left:calc(var(--d)/var(--span)*100% + 8px);line-height:48px}
+.back{position:absolute;inset:0;pointer-events:none}
+.back .plot{height:100%}
+.back i{position:absolute;inset-block:0;left:calc(var(--d)/var(--span)*100%);width:1px;background:var(--line)}
+.back .gone{left:0;width:calc(37/var(--span)*100%);background:var(--past)}
+.back .today{width:2px;margin-left:-1px;background:var(--sun)}
+.rows{position:relative}
+.row{border-top:1px solid var(--line);align-items:center;height:56px}
+.row.tall{height:116px}
+.who{line-height:20px;padding-right:16px;min-width:0}
+.who b{display:block;font-weight:500;font-size:15px;white-space:nowrap}
+.who span{display:block;font-size:13px;color:var(--ink-3);white-space:nowrap}
+.row .plot{height:100%}
+.row .stamp{justify-self:start}
+.row>.stamp,.row .stamps,.srch{padding-left:24px}
+.row .stamps{display:grid;gap:12px}
+.fl{position:absolute;top:calc(16px + var(--lane,0)*30px);left:calc(var(--d)/var(--span)*100%);display:flex;align-items:center;gap:8px;height:24px;white-space:nowrap}
+.fl.l{left:auto;right:calc(100% - var(--d)/var(--span)*100%);flex-direction:row-reverse}
+.fl a{position:relative;display:block;height:24px;padding:0 8px 0 10px;border-radius:0 6px 6px 0;background:var(--soft);color:var(--on-soft);font-size:13px;font-weight:500;line-height:24px;text-decoration:none;transition:background-color .16s var(--ease),color .16s var(--ease)}
+.fl a::before{content:"";position:absolute;left:0;top:0;width:2px;height:30px;background:var(--accent)}
+.fl.l a{border-radius:6px 0 0 6px;padding:0 10px 0 8px}
+.fl.l a::before{left:auto;right:0}
+.fl a:hover{background:var(--accent);color:var(--on-accent)}
+.fl.due a{background:var(--accent);color:var(--on-accent);font-weight:600}
+.fl.due a:hover{background:var(--accent-2)}
+.fl.gone a{background:transparent;color:var(--ink-3);box-shadow:inset 0 0 0 1px var(--line-2)}
+.fl.gone a::before{background:var(--ink-3)}
+.fl.gone a:hover{color:var(--ink)}
+.kind{font-size:13px;color:var(--ink-2);background:var(--surface);padding-right:4px}
+.fl.l .kind,.fl.note-l .kind{background:none;padding:0}
+.tall .fl a::before{height:24px}
+.fl.due .kind{color:var(--ink);font-weight:500}
+.kind.m{color:var(--ink-3)}
+.win{position:absolute;top:26px;left:calc(var(--d)/var(--span)*100%);width:calc(var(--w)/var(--span)*100%);height:4px;border-radius:2px 0 0 2px;background:var(--soft)}
+.opens{position:absolute;top:16px;right:calc(100% - var(--d)/var(--span)*100% + 8px);font-size:13px;line-height:24px;color:var(--ink-3);white-space:nowrap}
+.tip{position:absolute;z-index:5;left:0;bottom:calc(100% + 8px);padding:10px 12px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:13px;line-height:20px;box-shadow:var(--shadow-s);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s var(--ease),transform .16s var(--ease),visibility .16s;pointer-events:none}
+.fl.l .tip,.fl.e .tip{left:auto;right:0}
+.tip b{display:block;font-weight:500}
+.fl a:hover~.tip,.fl a:focus-visible~.tip{opacity:1;visibility:visible;transform:none}
+.fl:has(a:hover),.fl:has(a:focus-visible){z-index:4}
+.foot{position:relative;background:var(--surface);border-radius:0 0 15px 15px;display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;min-height:52px;padding:12px 24px;border-top:1px solid var(--line);font-size:13px;line-height:20px;color:var(--ink-2)}
+.key{display:inline-flex;align-items:center;gap:8px}
+.key i{width:16px;height:12px;border-radius:0 3px 3px 0;background:var(--soft);border-left:2px solid var(--accent)}
+.key .d{background:var(--accent)}
+.key .g{background:transparent;border:1px solid var(--line-2);border-left:2px solid var(--ink-3)}
+.key .w{height:4px;border:0;border-radius:2px}
+.foot .more{margin-left:auto}
+.cap{margin-top:20px;max-width:none}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:80px;align-items:start}
+.split h2+.lead{margin-top:20px}
+.steps{margin-top:40px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 28px 52px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;font:500 32px/32px var(--display);color:var(--accent)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:9px;top:40px;bottom:8px;width:1px;background:var(--line-2)}
+.steps p{color:var(--ink-2);margin-top:4px}
+.steps .btn{margin-top:16px}
+.chat{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:20px}
+.msg{max-width:88%;font-size:15px;line-height:1.6}
+.msg.you{justify-self:end;background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 4px 14px;padding:16px}
+.msg.you.s{padding:10px 16px}
+.att{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px 0 10px;margin-bottom:12px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);font-size:14px;font-weight:500}
+.att .ic{color:var(--ink-3)}
+.copyq{display:inline-flex;align-items:center;gap:6px;min-height:32px;margin:8px 0 -4px -8px;padding:0 8px;border:0;border-radius:6px;background:none;color:var(--accent);font:500 14px/1 var(--text);cursor:pointer;transition:background-color .16s var(--ease)}
+.copyq:hover{background:var(--soft);color:var(--on-soft)}
+.files{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.files a{display:grid;grid-template-columns:16px 1fr auto;gap:12px;align-items:center;min-height:52px;padding:8px 16px;color:var(--ink);font-weight:500;text-decoration:none;transition:background-color .16s var(--ease)}
+.files li+li{border-top:1px solid var(--line)}
+.files a:hover{background:var(--surface-2)}
+.files .ic{color:var(--accent)}
+.files small{white-space:nowrap;font-size:13px;font-weight:400;color:var(--ink-3)}
+.chat+.quiet{margin-top:16px}
+.ex{border-top:1px solid var(--line)}
+.ex-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.ex-head .lead{margin-top:20px}
+.bands{display:grid;font-size:15px}
+.bands div{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.bands dt{font-weight:600}
+.bands dd{color:var(--ink-2)}
+.book{margin-top:56px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.book-bar{display:flex;align-items:center;gap:10px;height:56px;padding:0 12px 0 24px;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.book-bar .ic{color:var(--accent)}
+.book-bar a{margin-left:auto;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:8px;font-weight:500;font-size:14px;text-decoration:none}
+.book-bar a:hover{background:var(--soft);color:var(--on-soft)}
+.book-bar a .ic{color:inherit}
+.sheet th,.sheet td{padding:10px 16px;font-size:14px;line-height:20px;vertical-align:middle;border-top:1px solid var(--line)}
+.sheet thead th{position:sticky;top:0;z-index:1;height:44px;border-top:0;background:var(--surface-2);box-shadow:inset 0 -1px var(--line);font-size:13px;color:var(--ink-3);white-space:nowrap}
+.sheet thead+tbody tr:first-child>*{border-top:0}
+.sheet tbody tr:last-child>*{border-bottom:1px solid var(--line)}
+.sheet tbody tr{transition:background-color .16s var(--ease)}
+.sheet tbody tr:hover{background:var(--surface-2)}
+.sheet tr>:first-child{padding-left:24px}
+.sheet tr>:last-child{padding-right:24px}
+.sheet td small,.sheet th small{display:block;font-size:13px;font-weight:400;color:var(--ink-3)}
+.sheet tbody th{font-weight:500}
+.rq{min-width:216px}
+.sheet .r{text-align:right}
+.sheet .n{white-space:nowrap}
+.sheet .mut{color:var(--ink-3)}
+.sheet .hot{color:var(--accent);font-weight:600}
+.sheet h3{padding:20px 24px 12px}
+.js .sheet h3{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.js .sheets{position:relative;height:595px;overflow:hidden}
+.js .sheet{height:100%;overflow:auto;overscroll-behavior-y:auto}
+.box{overflow:hidden;text-indent:40px;font-size:14px;white-space:nowrap;display:inline-block;width:16px;height:16px;border:1.5px solid var(--ink-3);border-radius:4px;vertical-align:-3px}
+.tabs{display:none}
+.js .tabs{display:flex}
+.book-tabs{background:var(--surface-2);border-top:1px solid var(--line);padding:0 12px;overflow-x:auto;scrollbar-width:none}
+.book-tabs button{flex:none;height:44px;padding:0 16px;border:0;border-top:2px solid transparent;margin-top:-1px;background:none;color:var(--ink-2);font:400 14px/1 var(--text);cursor:pointer;transition:color .16s var(--ease),background-color .16s var(--ease)}
+.book-tabs button:hover{color:var(--ink)}
+.book-tabs button[aria-selected=true]{background:var(--surface);border-top-color:var(--accent);color:var(--ink);font-weight:500}
+.book-tabs button:focus-visible,.inst-tabs button:focus-visible{outline-offset:-4px}
+.after{margin-top:20px;max-width:none}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;margin-top:96px;align-items:start}
+.two p{margin-top:8px;color:var(--ink-2)}
+.cal{display:grid;grid-template-columns:auto 1fr;gap:32px;margin-top:28px}
+.month{width:auto;font-size:14px}
+.month caption{text-align:left;font-weight:500;font-size:15px;padding-bottom:8px}
+.month th{width:36px;height:28px;font-size:12px;font-weight:400;color:var(--ink-3);text-align:center}
+.month td{width:36px;height:36px;padding:2px;text-align:center;color:var(--ink-2)}
+.month td span{position:relative;display:block;height:32px;line-height:32px;border-radius:8px}
+.month .dl span{background:var(--accent);color:var(--on-accent);font-weight:600}
+.month .rem span::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--accent)}
+.evs{font-size:14px;line-height:20px;align-self:center}
+.evs li{padding:10px 0;border-top:1px solid var(--line)}
+.evs li:first-child{border-top:0}
+.evs b{display:block;font-weight:500}
+.evs span{color:var(--ink-3);font-size:13px}
+.note{margin-top:28px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);padding:24px 28px 28px;font-size:15px}
+.note .nt{display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-weight:500;margin:0;color:var(--ink);max-width:none}
+.note dl{display:grid;gap:16px;margin-top:20px}
+.note dt{font-size:13px;color:var(--ink-3)}
+.note dd{max-width:68ch}
+.find{background:var(--sky)}
+.find-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end}
+.f1{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:64px;margin-top:72px;align-items:end}
+.f1 .num{display:block;font-size:clamp(72px,9.4vw,132px);line-height:.92;letter-spacing:-.045em;white-space:nowrap}
+.f1 .num.safe{color:var(--accent)}
+.src{display:block;margin:20px 0 2px;font-size:15px;font-weight:500}
+.f1 .txt{padding-left:0}
+.txt p{margin:8px 0 12px;color:var(--ink-2)}
+.f2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;margin-top:80px;padding-top:56px;border-top:1px solid var(--line-2)}
+.gre{margin-top:28px}
+.gre th,.gre td{padding:12px 0;border-top:1px solid var(--line-2);vertical-align:baseline}
+.gre thead th{border-top:0;padding:0 0 8px;font-size:13px;color:var(--ink-3)}
+.gre tbody th{font-size:15px}
+.gre td{font:500 44px/52px var(--display);letter-spacing:-.025em}
+.gre td small{font:400 13px/20px var(--text);letter-spacing:0;color:var(--ink-3);margin-left:8px}
+.gre .no small{color:var(--ink);font-weight:500}
+.cost{position:relative;margin-top:28px;padding-top:28px}
+.cost li{display:grid;grid-template-columns:136px minmax(0,1fr) 40px;gap:16px;align-items:center;height:36px;font-size:15px}
+.cost .track{position:relative;height:12px}
+.cost .track i{position:absolute;inset:0 auto 0 0;width:calc(var(--v)/140*100%);border-radius:0 3px 3px 0;background:var(--bar)}
+.cost b{font-weight:500;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.cost .in i{background:var(--accent)}
+.cost .in{font-weight:600}
+.cap90{position:absolute;inset:0 56px 0 152px;pointer-events:none}
+.cap90 i{position:absolute;top:24px;bottom:0;left:calc(90/140*100%);width:1.5px;background:var(--ink)}
+.cap90 span{position:absolute;top:0;left:calc(90/140*100%);font-size:13px;line-height:20px;font-weight:500;white-space:nowrap;transform:translateX(-50%)}
+.tally{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:80px;align-items:center;margin-top:80px;padding-top:56px;border-top:1px solid var(--line-2)}
+.tally .big{font:500 clamp(24px,2.6vw,34px)/1.22 var(--display);letter-spacing:-.018em;max-width:22em;text-wrap:balance}
+.tally .quiet{margin-top:16px}
+.tally dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px}
+.tally dl div{display:flex;flex-direction:column-reverse}
+.tally dt{font-size:14px;color:var(--ink-2)}
+.tally dd{font:500 56px/1 var(--display);letter-spacing:-.03em;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.ct{margin-top:48px}
+.ct th,.ct td{padding:18px 24px 18px 0;border-top:1px solid var(--line);font-size:15px;line-height:22px;vertical-align:top;color:var(--ink-2)}
+.ct thead th{padding:0 24px 12px 0;border-top:0;font-size:13px;color:var(--ink-3)}
+.ct tbody th{color:var(--ink);font-weight:600;width:168px}
+.ct tbody tr:last-child>*{border-bottom:1px solid var(--line)}
+.ct tr>:last-child{padding-right:0}
+.lim{padding-top:0}
+.never{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:80px}
+.never .lead{margin-top:20px;max-width:24em}
+.never dl div{display:grid;grid-template-columns:216px 1fr;gap:24px;align-items:baseline;padding:20px 0;border-top:1px solid var(--line)}
+.never dl div:first-child{border-top:0;padding-top:8px}
+.never dt{font:500 24px/1.25 var(--display);letter-spacing:-.015em}
+.never dd{color:var(--ink-2)}
+.dev{border-top:1px solid var(--line)}
+.inst{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.inst-tabs{padding:0 12px;border-bottom:1px solid var(--line);background:var(--surface-2);overflow-x:auto;scrollbar-width:none}
+.inst-tabs button{flex:none;height:52px;padding:0 16px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--ink-2);font:500 15px/1 var(--text);cursor:pointer;transition:color .16s var(--ease)}
+.inst-tabs button:hover{color:var(--ink)}
+.inst-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.pane{padding:24px}
+.pane+.pane{border-top:1px solid var(--line)}
+.pane h3{margin-bottom:8px}
+.js .pane h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.js .pane{min-height:200px}
+.js .pane+.pane{border-top:0}
+.pane p{color:var(--ink-2);font-size:15px}
+.cmd{position:relative;margin-top:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px}
+.cmd pre{margin:0;padding:14px 56px 14px 16px;overflow-x:auto;font:400 14px/20px var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.cp{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:6px;background:none;color:var(--ink-3);cursor:pointer;transition:color .16s var(--ease),background-color .16s var(--ease)}
+.cp:hover{color:var(--ink);background:var(--soft)}
+.cp .ok,.copyq .ok{display:none}
+.done .ok{display:block!important}
+.done .cpy{display:none}
+code{font-family:var(--mono);font-size:.9em}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-top:1px solid var(--line)}
+.faq details:first-child{border-top:0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px;padding:12px 0;font-size:17px;line-height:24px;font-weight:500;cursor:pointer;list-style:none;transition:color .16s var(--ease)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--accent)}
+.faq summary .ic{color:var(--ink-3);transition:transform .2s var(--ease)}
+.faq details[open] summary .ic{transform:rotate(45deg)}
+.faq details p{padding:0 40px 24px 0;color:var(--ink-2)}
+.ft{border-top:1px solid var(--line);padding:64px 0 48px;font-size:15px}
+.ft-g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,2fr) minmax(0,2fr) minmax(0,5fr);gap:48px}
+.ft p{color:var(--ink-3);font-size:14px;margin-top:16px;max-width:30ch}
+.ft h2{font:500 14px/20px var(--text);letter-spacing:0;color:var(--ink);margin-bottom:12px}
+.ft li a{display:inline-block;color:var(--ink-2);line-height:24px;padding:4px 0;text-decoration:none}
+.ft li a:hover{color:var(--accent)}
+.ft .mk li{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:baseline}
+.ft .mk span{color:var(--ink-3);font-size:14px;line-height:20px}
+.ft .legal{display:flex;flex-wrap:wrap;gap:4px 24px;max-width:none;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13px}
+.legal a{color:var(--ink-2)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
+.sun{animation:rise .3s var(--ease) .12s both}
+@keyframes rise{from{transform:translateY(100%)}}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}}
+@media (max-width:1140px){.tl{--lab:256px;--src:0px}
+.row .stamp,.row .stamps,.axis .srch{display:none}
+.split,.two,.f2,.never,.tally{gap:48px}
+.hero-row{flex-direction:column;align-items:flex-start;gap:28px}
+.never dl div{grid-template-columns:1fr;gap:4px}
+.f1{grid-template-columns:auto auto;gap:40px 64px;justify-content:start}
+.f1 .txt{grid-column:1/-1}
+.hl{display:none}
+.cal{grid-template-columns:1fr}}
+@media (max-width:960px){.split,.ex-head,.two,.f2,.never,.tally,.find-head{grid-template-columns:minmax(0,1fr)}
+.two{gap:64px}
+.ft-g{grid-template-columns:1fr 1fr}
+.ft .br,.ft .mk{grid-column:1/-1}
+.hm,.fl.l .kind{display:none}}
+@media (max-width:860px){body{font-size:16px}
+section{padding-block:72px}
+.wrap{width:calc(100% - 40px)}
+.top-in{gap:8px}
+.top .btn{margin-left:auto;height:44px}
+.js .menu{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+.menu .ic{width:20px;height:20px}
+.js .nav{display:none}
+.js .nav.open{display:block;position:absolute;inset:64px 0 auto;margin:0;padding:8px 20px 16px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow-s)}
+.js .nav.open a{display:block;line-height:48px;font-size:17px;color:var(--ink);padding:0;border:0}
+.js .nav.open a+a{border-top:1px solid var(--line)}
+html:not(.js) .top-in{flex-wrap:wrap;height:auto;padding-block:8px}
+html:not(.js) .nav{order:3;width:100%;flex-wrap:wrap;gap:0 20px;margin:0}
+html:not(.js) .nav a{line-height:44px}
+html:not(.js) .nav .gh{padding:0;border:0}
+.hero{padding-top:40px}
+.hero-row{margin-top:16px}
+.lead{font-size:17px}
+.tl-g{display:block;padding-inline:20px}
+.sky,.sky .plot{height:64px}
+.sun{left:24px}
+.now{left:60px}
+.axis{display:none}
+.back{display:none}
+.stage::before{height:240px}
+.row,.row.tall{height:auto;padding-block:16px}
+.row:first-child{border-top:0}
+.row .plot{height:auto;margin-top:4px;margin-bottom:-8px}
+.fl,.fl.l{position:static;display:grid;grid-template-columns:72px 1fr auto;gap:12px;height:44px}
+.fl a,.fl.l a{height:28px;line-height:28px;font-size:14px;border-radius:0 6px 6px 0;padding:0 8px 0 12px}
+.fl a::before,.fl.l a::before{left:0;right:auto;height:28px}
+.fl a::after{content:"";position:absolute;inset:-8px 0}
+.kind,.fl.l .kind{display:block;font-size:14px}
+.tip,.win,.opens,.fl.gone,.hp,.foot .key{display:none!important}
+.foot{padding:4px 20px}
+.foot .more{margin:0;display:flex;align-items:center;min-height:44px;font-size:15px}
+.steps{margin-top:32px}
+.chat{padding:16px;margin-inline:-4px}
+.msg{max-width:94%}
+.copyq{min-height:44px;margin-bottom:-8px}
+.steps .btn{width:100%}
+.book{margin-top:40px;border-radius:12px}
+.book-bar{padding:0 4px 0 16px}
+.book-bar a{height:44px}
+.js .sheets{height:auto}
+.js .sheet{height:auto;overflow:visible}
+.js .book-tabs{order:0}
+.sheets{order:1}
+.book-tabs{border-top:0;border-bottom:1px solid var(--line);padding:0 4px}
+.book-tabs button{height:48px;border-top:0;border-bottom:2px solid transparent;margin:0 0 -1px}
+.book-tabs button[aria-selected=true]{background:none;border-bottom-color:var(--accent)}
+.hs{display:none}
+.rq{min-width:0}
+.po{display:inline}
+.sheet{padding:0 8px}
+.sheet th,.sheet td,.sheet tr>:first-child,.sheet tr>:last-child{padding:12px 8px}
+.sheet thead th{position:static;height:auto;white-space:normal;background:none;vertical-align:bottom}
+.book-bar a span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.msg:last-child{max-width:100%}
+.stamp{align-items:flex-start}
+.stamp .ic{margin-top:3px}
+.two{margin-top:64px}
+.note{padding:20px}
+.f1{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:48px;align-items:start}
+.f1 .num{font-size:min(13.4vw,96px)}
+.src{margin-top:12px;line-height:20px}
+.f1 .stamp{margin-top:4px}
+.f2,.tally{margin-top:56px;padding-top:40px}
+.cost li{grid-template-columns:112px minmax(0,1fr) 40px;gap:12px;font-size:14px}
+.cap90{left:124px;right:52px}
+.inst-tabs{padding:0 4px}
+.inst-tabs button{padding:0 10px;font-size:14px}
+.ct,.ct tbody,.ct tr,.ct th,.ct td{display:block;width:auto!important}
+.ct thead{display:none}
+.ct tr{border-top:1px solid var(--line);padding:20px 0}
+.ct tbody tr:last-child>*{border-bottom:0}
+.ct th,.ct td{border:0;padding:0}
+.ct tbody th{font-size:18px;margin-bottom:8px}
+.ct td{display:grid;grid-template-columns:116px 1fr;gap:12px;padding:6px 0}
+.ct td::before{content:attr(data-h);font-size:14px;color:var(--ink-3)}
+.cp{width:44px;height:44px;top:2px;right:2px}
+.lim{padding-top:0}
+.ft-g{gap:40px 24px}
+.ft li a,.brand{line-height:24px;padding:10px 0}
+.ft .mk li{grid-template-columns:1fr;gap:0;padding-bottom:4px}
+.ft .mk span{margin-top:-6px}}
+@media (max-width:480px){.acts{flex-direction:column;align-self:stretch}
+.acts .btn{width:100%}}
+@media (max-width:359px){.top .btn{display:none}.top .menu{margin-left:auto}.chat{padding:16px 12px}.files a{padding-inline:12px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav><b>MS Abroad Agent</b><a href="https://github.com/dsumeet14/ms-abroad-agent">GitHub →</a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="tick" viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></symbol>
+<symbol id="plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+<symbol id="down" viewBox="0 0 16 16"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></symbol>
+<symbol id="copy" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5A1.5 1.5 0 0 0 9 1.500H4A1.5 1.5 0 0 0 2.5 3v5A1.5 1.5 0 0 0 4 9.500h-.5"/></symbol>
+<symbol id="file" viewBox="0 0 16 16"><path d="M9 1.500H4.500A1.5 1.5 0 0 0 3 3v10a1.5 1.5 0 0 0 1.5 1.500h7A1.5 1.5 0 0 0 13 13V5.500zM9 1.500v4h4"/></symbol>
+<symbol id="grid" viewBox="0 0 16 16"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M2 6.500h12M2 10h12M6.5 6.500v7"/></symbol>
+<symbol id="cal" viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.500h12M5.5 1.500v3M10.5 1.500v3"/></symbol>
+<symbol id="bars" viewBox="0 0 16 16"><path d="M2 5h12M2 11h12"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-  <div class="kicker">Free Claude skill · MS applications · MIT</div>
-  <h1>Your MS university shortlist, checked on the official pages</h1>
-  <p class="lead">Give Claude your CV, test scores and budget. MS Abroad Agent reads each university's own website and hands you a ranked Excel shortlist of master's programs, with every application deadline, requirement, cost and funding note, plus a calendar file with reminders.</p>
-  <div class="cta">
-    <a class="btn primary" href="#install">Install, no terminal needed</a>
-    <a class="btn ghost" href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/examples/Example_MS_Shortlist.xlsx">Example workbook (.xlsx)</a>
-    <a class="btn ghost" href="https://github.com/dsumeet14/ms-abroad-agent">View on GitHub</a>
-  </div>
+<header class="top">
+<div class="wrap top-in">
+ <a class="brand" href="#main"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--tile)"/><path d="M9 18a7 7 0 0 1 14 0z" fill="#f0a03c"/><path d="M6 19h20v2H6z" fill="#fff"/><path d="M11 24h10v2H11z" fill="#fff" opacity=".55"/></svg>MS Abroad Agent</a>
+ <nav class="nav" id="nav" aria-label="Main">
+ <a href="#example">Example</a>
+ <a href="#findings">Findings</a>
+ <a href="#countries">What it checks</a>
+ <a href="#faq">FAQ</a>
+ <a class="gh" href="https://github.com/dsumeet14/ms-abroad-agent">GitHub</a>
+ </nav>
+ <a class="btn sm" href="#install">Install</a>
+ <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="#bars"/></svg></button>
+</div>
 </header>
 
-<div class="hero"><img src="hero.png" width="2400" height="1400" alt="A CV and one request to Claude go in; an Excel workbook comes out, open on its Deadlines tab with master's application deadlines labelled Passed, Due ≤7 days or Open"></div>
-<p class="small">Illustration built from the Deadlines tab of our test run. The applicant is fictional; the programs and dates are real, as checked on 15 December 2026. Always confirm a date on the university's page.</p>
-
-<section class="install" id="install">
-  <h2>Install on claude.ai (no terminal)</h2>
-  <p>A <b>skill</b> is a small instruction file that teaches Claude a new job. You add it once, and Claude uses it whenever you ask.</p>
-  <div class="grid">
-    <div class="card"><div class="num">1</div><h3>Download the skill</h3><p>Get <a href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill">ms-abroad-agent.skill</a>, a small file. You don't need a GitHub account.</p></div>
-    <div class="card"><div class="num">2</div><h3>Upload it to Claude</h3><p>On claude.ai, open Settings → Capabilities, turn on code execution and file creation, then upload the file under Skills.</p></div>
-    <div class="card"><div class="num">3</div><h3>Attach your CV and ask</h3><p>Start a new chat with web search turned on, attach your CV and say what you're looking for.</p></div>
-  </div>
-  <blockquote>“Here's my CV. I want an MS in Computer Science starting Fall 2027 in the US, Germany or Canada. GRE 318, IELTS 7.5, budget about ₹70 lakh in total. Give me a ranked shortlist with deadlines, requirements, costs and funding.”</blockquote>
-  <p class="small">Your Claude plan needs to include skills. Using Claude Code or Codex instead? <a href="#developers">See the other installs</a>.</p>
-</section>
-
-<section>
-  <h2>How it works</h2>
-  <div class="grid">
-    <div class="card"><div class="num">1</div><h3>Reads your CV</h3><p>Then asks only what the CV can't answer, in at most 8 questions: countries, intake, budget, scores, dealbreakers.</p></div>
-    <div class="card"><div class="num">2</div><h3>Checks official pages</h3><p>In Claude Code, several agents work in parallel, usually one per country. Elsewhere, it checks one country after another.</p></div>
-    <div class="card"><div class="num">3</div><h3>Ranks honestly</h3><p>Each program is Ambitious, Target or Safer, with the reason. No made-up admission percentages.</p></div>
-    <div class="card"><div class="num">4</div><h3>Hands you the files</h3><p>An Excel workbook, a deadline calendar for Google, Outlook or Apple Calendar, and SOP notes for each program.</p></div>
-  </div>
-</section>
-
-<section>
-  <h2>Masters application deadlines, colour-coded</h2>
-  <p>Priority, final, funding and international deadlines are listed separately and sorted by date. Labels are plain text, so you can filter them in Excel or Google Sheets.</p>
-  <table>
-    <tr><th scope="col">Label</th><th scope="col">Meaning</th></tr>
-    <tr><td><span class="lab" style="background:#FFC7CE;color:#9C0006">Due ≤7 days</span></td><td>A week or less left: act now</td></tr>
-    <tr><td><span class="lab" style="background:#FCD5B4;color:#974706">Due ≤14 days</span></td><td>8–14 days left</td></tr>
-    <tr><td><span class="lab" style="background:#FFEB9C;color:#9C5700">Due ≤30 days</span></td><td>15–30 days left</td></tr>
-    <tr><td><span class="lab" style="background:#C6EFCE;color:#006100">Open</span></td><td>More than 30 days left</td></tr>
-    <tr><td><span class="lab" style="background:#DDEBF7;color:#1F4E78">Rolling / no deadline</span></td><td>Rolling admission, or no date published: apply early</td></tr>
-    <tr><td><span class="lab" style="background:#D9D9D9;color:#595959">Passed</span></td><td>The date has gone; the program stays listed so you can plan for the next intake</td></tr>
-  </table>
-  <p>The other tabs cover the ranked shortlist, a requirements checklist with tick boxes, costs and funding in your own currency, and the programs that were ruled out, with the reason for each.</p>
-</section>
-
-<section>
-  <h2>What a real test run found</h2>
-  <p>We ran it for a fictional Indian computer engineering graduate with an 8.2 CGPA, GRE 318 and IELTS 7.5. It checked 19 programs in three countries: 9 made the shortlist and 10 were ruled out. In a separate check, Claude re-opened the official pages for three of them and compared 22 facts: all 22 matched.</p>
-  <div class="grid">
-    <div class="card"><h3>An easy-to-miss GRE rule</h3><p>TU Munich's informatics master's asks applicants with Indian degrees for at least 164 in GRE Quant and 4.0 in writing, or a qualifying GATE computer science score instead.</p></div>
-    <div class="card"><h3>Two official pages, two dates</h3><p>UBC's computer science department extended its deadline to 20 December, while the graduate school page still said the 15th. The workbook lists both.</p></div>
-    <div class="card"><h3>The real cost</h3><p>6 of the 7 US programs checked came out above a ₹90 lakh limit once living costs and fees were added to tuition.</p></div>
-  </div>
-  <p class="small">Checked on 15 December 2026. Rules and dates change every year.</p>
-</section>
-
-<section>
-  <h2>What it will never do</h2>
-  <ul class="list">
-    <li><b>Apply for you.</b> It doesn't log in, create accounts, submit forms or pay fees.</li>
-    <li><b>Contact anyone.</b> It doesn't email professors or admissions offices.</li>
-    <li><b>Guess.</b> If the official page doesn't say, the workbook says “Not published” or “Could not verify”.</li>
-    <li><b>Invent your story.</b> SOP notes use only what's in your CV and your answers.</li>
-    <li><b>Hide its sources.</b> Every row has the official link and the date it was checked.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>FAQ</h2>
-  <details><summary>Can AI shortlist universities for my MS?</summary><p>Yes, if it checks its facts. This skill makes Claude open each program's official page for deadlines, test rules and costs instead of answering from memory. The final choice, and a last check of each date, stay with you.</p></details>
-  <details><summary>Will it tell me my chances of getting in?</summary><p>It gives a band, Ambitious, Target or Safer, and explains why. It uses official class profiles where universities publish them. It doesn't give percentages, because nobody can calculate them reliably.</p></details>
-  <details><summary>Can it convert my CGPA?</summary><p>It keeps your CGPA as it is and adds a named conversion where one applies, such as the modified Bavarian formula for Germany. It won't invent a WES GPA, which needs your full transcript.</p></details>
-  <details><summary>Which countries and subjects does it cover?</summary><p>It has checklists for the US, Canada, the UK, Germany, Ireland, the Netherlands, Australia and Singapore, and uses general rules elsewhere. Any master's subject works; computer science was our test case. It doesn't cover PhDs.</p></details>
-  <details><summary>Is it free? What happens to my CV?</summary><p>The skill is free and open source (MIT); running it uses your Claude plan. Your CV stays in your own Claude chat or folder, and the skill doesn't publish it.</p></details>
-  <details><summary>How current are the deadlines?</summary><p>Each one was read on the “Checked on” date in its row. Labels don't update by themselves, so ask Claude to refresh the workbook, and confirm on the official page before you pay or submit.</p></details>
-</section>
-
-<section class="install" id="developers">
-  <h2>Other ways to install</h2>
-  <div class="grid dev">
-    <div class="card"><h3>Claude Code plugin</h3><p>Inside Claude Code, run these one at a time:</p>
-      <pre><code>/plugin marketplace add dsumeet14/ms-abroad-agent
-/plugin install ms-abroad-agent@ms-abroad-agent</code></pre></div>
-    <div class="card"><h3>skills.sh (any agent)</h3><p>Claude Code, Codex and other Agent Skills hosts:</p>
-      <pre><code>npx skills add dsumeet14/ms-abroad-agent</code></pre></div>
-    <div class="card"><h3>Codex</h3><p>Copy the skill folder to <code>~/.agents/skills/</code>:</p>
-      <pre><code>git clone --depth 1 https://github.com/dsumeet14/ms-abroad-agent /tmp/msa
-mkdir -p ~/.agents/skills && cp -r /tmp/msa/skills/ms-abroad-agent ~/.agents/skills/</code></pre></div>
-  </div>
-</section>
-
-<section>
-  <h2>More career skills</h2>
-  <ul class="list">
-    <li><a href="https://dsumeet14.github.io/job-hunt-agent/"><b>Job Hunt Agent</b></a>: turns your CV into 100+ verified, ranked jobs in Excel.</li>
-    <li><a href="https://dsumeet14.github.io/job-apply-agent/"><b>Job Apply Agent</b></a>: writes a tailored resume for each job with nothing made up, fills in the form and tracks every application.</li>
-    <li><a href="https://dsumeet14.github.io/good-first-pr/"><b>Good First PR</b></a>: finds open-source issues you can realistically get merged, for your stack.</li>
-  </ul>
-</section>
-
-<footer>MS Abroad Agent is an open-source project by <a href="https://github.com/dsumeet14">Sumeet Dube</a>, MIT licensed. Not affiliated with Anthropic, OpenAI or any university. The example applicant is fictional.</footer>
+<main id="main">
+<div class="hero">
+<div class="wrap">
+ <h1>Your MS university shortlist, checked on the official pages</h1>
+ <div class="hero-row">
+ <p class="lead">Give Claude your CV, test scores and budget. MS Abroad Agent reads each university’s own website and returns a ranked Excel shortlist with every deadline, test rule and cost.</p>
+ <div class="acts">
+  <a class="btn" href="#install">Install in Claude</a>
+  <a class="btn alt" href="#example">See an example shortlist</a>
+ </div>
+ </div>
 </div>
+<div class="stage">
+ <figure class="wrap tl" aria-labelledby="tl-t">
+ <div class="tl-g sky" aria-hidden="true"><span></span><div class="plot"><i class="sun"></i><span class="now">Checked 15 Dec 2026</span></div></div>
+ <div class="card">
+  <div class="back tl-g" aria-hidden="true"><span></span><div class="plot"><i class="gone"></i><i style="--d:23"></i><i style="--d:54"></i><i style="--d:85"></i><i style="--d:113"></i><i style="--d:144"></i><i style="--d:174"></i><i style="--d:205"></i><i class="today" style="--d:37"></i></div></div>
+  <div class="axis tl-g"><span class="ttl" id="tl-t">Deadlines for Fall 2027</span><div class="plot" aria-hidden="true"><span style="--d:0">Nov</span><span style="--d:23">Dec</span><span style="--d:54">Jan</span><span style="--d:85">Feb</span><span style="--d:113">Mar</span><span style="--d:144">Apr</span><span style="--d:174">May</span></div><span class="srch">Official page</span></div>
+  <ul class="rows">
+  <li class="row tl-g tall"><p class="who"><b>University of British Columbia</b><span>MSc Computer Science, Canada</span></p><ul class="plot"><li class="fl due l" style="--d:37"><a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science" aria-label="15 Dec 2026, final deadline. Opens grad.ubc.ca"><time datetime="2026-12-15">15 Dec</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>grad.ubc.ca, checked 15 Dec 2026</span></li><li class="fl due" style="--d:38;--lane:1"><a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science" aria-label="16 Dec 2026, transcripts due. Opens grad.ubc.ca"><time datetime="2026-12-16">16 Dec</time></a><span class="kind">Transcripts due</span><span class="tip" aria-hidden="true"><b>Transcripts due</b>grad.ubc.ca, checked 15 Dec 2026</span></li><li class="fl due" style="--d:42"><a href="https://cs.ubc.ca/students/grad/admissions" aria-label="20 Dec 2026, extended final deadline. Opens cs.ubc.ca"><time datetime="2026-12-20">20 Dec</time></a><span class="kind">Final, extended</span><span class="tip" aria-hidden="true"><b>Final deadline, extended</b>cs.ubc.ca, checked 15 Dec 2026</span></li><li class="fl" style="--d:68;--lane:2"><a href="https://www.cs.ubc.ca/students/grad/admissions/application-components-required-documents/letters-reference" aria-label="15 Jan 2027, references due. Opens cs.ubc.ca"><time datetime="2027-01-15">15 Jan</time></a><span class="kind">References due</span><span class="tip" aria-hidden="true"><b>References due</b>cs.ubc.ca, checked 15 Dec 2026</span></li></ul><span class="stamps"><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>grad.ubc.ca</span><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>cs.ubc.ca</span></span></li>
+  <li class="row tl-g"><p class="who"><b>University of Texas at Dallas</b><span>MS Computer Science, US</span></p><ul class="plot"><li class="fl" style="--d:68"><a href="https://graduate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-and-fees/" aria-label="15 Jan 2027, priority deadline. Opens graduate-admissions.utdallas.edu"><time datetime="2027-01-15">15 Jan</time></a><span class="kind">Priority</span><span class="tip" aria-hidden="true"><b>Priority deadline</b>graduate-admissions.utdallas.edu, checked 15 Dec 2026</span></li><li class="fl e hp" style="--d:174"><a href="https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-science" aria-label="1 May 2027, final deadline. Opens catalog.utdallas.edu"><time datetime="2027-05-01">1 May</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>catalog.utdallas.edu, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>utdallas.edu</span></li>
+  <li class="row tl-g"><p class="who"><b>University of Stuttgart</b><span>MSc Computer Science, Germany</span></p><ul class="plot"><li class="win" style="--d:7;--w:61" aria-hidden="true"></li><li class="fl" style="--d:68"><a href="https://www.uni-stuttgart.de/universitaet/aktuelles/bekanntmachungen/Amtliche-Bekanntmachung-Nummer-18-2024/" aria-label="15 Jan 2027, final deadline. Opens uni-stuttgart.de"><time datetime="2027-01-15">15 Jan</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>uni-stuttgart.de, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>uni-stuttgart.de</span></li>
+  <li class="row tl-g"><p class="who"><b>Simon Fraser University</b><span>MSc in Big Data, Canada</span></p><ul class="plot"><li class="fl" style="--d:72"><a href="https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html" aria-label="19 Jan 2027, final deadline. Opens sfu.ca"><time datetime="2027-01-19">19 Jan</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>sfu.ca, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>sfu.ca</span></li>
+  <li class="row tl-g"><p class="who"><b>Concordia University</b><span>Master of Applied CS, Canada</span></p><ul class="plot"><li class="fl" style="--d:113"><a href="https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html" aria-label="1 Mar 2027, international deadline. Opens concordia.ca"><time datetime="2027-03-01">1 Mar</time></a><span class="kind">International</span><span class="tip" aria-hidden="true"><b>International deadline</b>concordia.ca, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>concordia.ca</span></li>
+  <li class="row tl-g hp"><p class="who"><b>Dalhousie University</b><span>Master of Applied CS, Canada</span></p><ul class="plot"><li class="fl e" style="--d:144"><a href="https://www.dal.ca/faculty/computerscience/graduate-programs/grad-handbook/how-to-apply.html" aria-label="1 Apr 2027, international deadline. Opens dal.ca"><time datetime="2027-04-01">1 Apr</time></a><span class="kind">International</span><span class="tip" aria-hidden="true"><b>International deadline</b>dal.ca, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>dal.ca</span></li>
+  <li class="row tl-g hp"><p class="who"><b>University of Bonn</b><span>MSc Computer Science, Germany</span></p><ul class="plot"><li class="win" style="--d:144;--w:30" aria-hidden="true"></li><li class="opens" style="--d:144">Opens 1 Apr</li><li class="fl e" style="--d:174"><a href="https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance" aria-label="1 May 2027, final deadline. Opens informatik.uni-bonn.de"><time datetime="2027-05-01">1 May</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>informatik.uni-bonn.de, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>uni-bonn.de</span></li>
+  <li class="row tl-g hp"><p class="who"><b>Saarland University</b><span>MSc Computer Science, Germany</span></p><ul class="plot"><li class="fl gone" style="--d:7"><a href="https://www.uni-saarland.de/en/study/programmes/master/informatics.html" aria-label="15 Nov 2026, priority deadline, passed 30 days ago. Opens uni-saarland.de"><time datetime="2026-11-15">15 Nov</time></a><span class="tip" aria-hidden="true"><b>Priority deadline, passed 30 days ago</b>uni-saarland.de, checked 15 Dec 2026</span></li><li class="fl e" style="--d:188"><a href="https://www.uni-saarland.de/en/study/programmes/master/informatics.html" aria-label="15 May 2027, final deadline. Opens uni-saarland.de"><time datetime="2027-05-15">15 May</time></a><span class="kind">Final</span><span class="tip" aria-hidden="true"><b>Final deadline</b>uni-saarland.de, checked 15 Dec 2026</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>uni-saarland.de</span></li>
+  <li class="row tl-g hp"><p class="who"><b>University of Waterloo</b><span>MMath Computer Science, Canada</span></p><ul class="plot"><li class="fl gone l" style="--d:23"><a href="https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath" aria-label="1 Dec 2026, final deadline, passed 14 days ago. Opens uwaterloo.ca"><time datetime="2026-12-01">1 Dec</time></a><span class="tip" aria-hidden="true"><b>Final deadline, passed 14 days ago</b>uwaterloo.ca, checked 15 Dec 2026</span></li><li class="fl note-l" style="--d:40"><span class="kind m">Passed, kept on the list for the next intake</span></li></ul><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>uwaterloo.ca</span></li>
+  </ul>
+  <div class="foot">
+  <span class="key"><i class="d"></i>Due within 7 days of the check</span>
+  <span class="key"><i></i>Open</span>
+  <span class="key"><i class="g"></i>Passed</span>
+  <span class="key"><i class="w"></i>Application window</span>
+  <a class="more" href="#sheet-deadlines" data-tab="t-deadlines">All 14 deadlines as a table</a>
+  </div>
+ </div>
+ <figcaption class="cap quiet">Nine real programs from our test run, checked on 15 December 2026 for a fictional applicant. Dates change, so always confirm on the official page before you apply.</figcaption>
+ </figure>
+</div>
+</div>
+
+<section id="install">
+<div class="wrap split">
+ <div>
+ <h2>Get your shortlist from Claude in three steps</h2>
+ <p class="lead">MS Abroad Agent is a skill: a small instruction file that teaches Claude a new job. You add it once, and Claude uses it whenever you ask. It’s free, and you don’t need a terminal.</p>
+ <ol class="steps">
+  <li><h3>Download the skill file</h3><p>It’s about 35 KB. You don’t need a GitHub account.</p>
+  <a class="btn" href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill"><svg class="ic" aria-hidden="true"><use href="#down"/></svg>Download ms-abroad-agent.skill</a></li>
+  <li><h3>Upload it on claude.ai</h3><p>Open Settings, then Capabilities. Turn on code execution and file creation, then upload the file under Skills.</p></li>
+  <li><h3>Attach your CV and ask</h3><p>Start a new chat with web search turned on and say what you’re looking for. Claude asks at most 8 questions, then starts checking.</p></li>
+ </ol>
+ <p class="quiet">Your Claude plan needs to include skills. Using Claude Code or Codex instead? <a href="#developers">See the other installs</a>.</p>
+ </div>
+ <div>
+ <div class="chat">
+  <div class="msg you">
+  <span class="att"><svg class="ic" aria-hidden="true"><use href="#file"/></svg>CV.pdf</span>
+  <p id="ask">Here’s my CV. I want an MS in Computer Science starting Fall 2027 in the US, Germany or Canada. GRE 318, IELTS 7.5, budget about ₹70 lakh in total. Give me a ranked shortlist with deadlines, requirements, costs and funding.</p>
+  <button class="copyq" type="button" data-copy="ask" hidden><svg class="ic cpy" aria-hidden="true"><use href="#copy"/></svg><svg class="ic ok" aria-hidden="true"><use href="#tick"/></svg><span>Copy this request</span></button>
+  </div>
+  <div class="msg"><p>I read you as B.E. Computer Engineering 2024, CGPA 8.2/10, 2 years of backend work at a fintech, GRE 318, IELTS 7.5. Correct?</p></div>
+  <div class="msg you s"><p>Yes. ₹90 lakh is the absolute max.</p></div>
+  <div class="msg"><p>I checked 19 programs on their official pages. 9 made the shortlist and 10 were ruled out, each with the reason.</p>
+  <ul class="files">
+   <li><a href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/examples/Example_MS_Shortlist.xlsx"><svg class="ic" aria-hidden="true"><use href="#grid"/></svg>Example_MS_Shortlist.xlsx<small>6 tabs</small></a></li>
+   <li><a href="https://github.com/dsumeet14/ms-abroad-agent/blob/main/examples/deadlines.ics"><svg class="ic" aria-hidden="true"><use href="#cal"/></svg>deadlines.ics<small>13 events</small></a></li>
+   <li><a href="https://github.com/dsumeet14/ms-abroad-agent/blob/main/examples/SOP_Notes.md"><svg class="ic" aria-hidden="true"><use href="#file"/></svg>SOP_Notes.md<small>9 programs</small></a></li>
+  </ul>
+  </div>
+ </div>
+ <p class="quiet">The conversation is shortened for illustration. The three files are the real output of our test run.</p>
+ </div>
+</div>
+</section>
+
+<section id="example" class="ex">
+<div class="wrap">
+ <div class="ex-head">
+ <div>
+  <h2>A ranked MS shortlist for the US, Germany and Canada</h2>
+  <p class="lead">Open deadlines come first, then how well a program fits what you asked for. Every row has the official link and the date it was checked.</p>
+ </div>
+ <dl class="bands">
+  <div><dt>Ambitious</dt><dd>Below the published average, or a low admit rate</dd></div>
+  <div><dt>Target</dt><dd>Meets every published minimum with some margin</dd></div>
+  <div><dt>Safer</dt><dd>Clearly above the published averages (none in this run)</dd></div>
+ </dl>
+ </div>
+ <div class="book">
+ <div class="book-bar"><svg class="ic" aria-hidden="true"><use href="#grid"/></svg><span>Example_MS_Shortlist.xlsx</span><a href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/examples/Example_MS_Shortlist.xlsx"><svg class="ic" aria-hidden="true"><use href="#down"/></svg><span>Download</span></a></div>
+ <div class="sheets">
+  <div class="sheet" role="tabpanel" id="sheet-shortlist" aria-labelledby="t-shortlist" tabindex="0"><h3>Shortlist</h3>
+  <table><thead><tr><th scope="col" class="hs">Rank</th><th scope="col">University and program</th><th scope="col" class="hs">Country</th><th scope="col">Band</th><th scope="col">Next deadline</th><th scope="col" class="hm">GRE</th><th scope="col" class="r hs">Est. total cost, ₹ lakh</th><th scope="col" class="hm">Within budget?</th></tr></thead><tbody>
+<tr><td class="hs">1</td><th scope="row">Simon Fraser University<small>MSc in Big Data</small></th><td class="hs">Canada</td><td>Ambitious</td><td class="n">19 Jan 2027<small class="">Open</small></td><td class="hm">Not considered</td><td class="r hs">62.5</td><td class="n hm">Yes</td></tr>
+<tr><td class="hs">2</td><th scope="row">University of British Columbia<small>MSc Computer Science</small></th><td class="hs">Canada</td><td>Ambitious</td><td class="n">15 Dec 2026<small class="hot">Due ≤7 days</small></td><td class="hm">Not considered</td><td class="r hs">44.6</td><td class="n hm">Yes</td></tr>
+<tr><td class="hs">3</td><th scope="row">University of Texas at Dallas<small>MS Computer Science</small></th><td class="hs">US</td><td>Target</td><td class="n">15 Jan 2027<small class="">Open</small></td><td class="hm">Recommended</td><td class="r hs">80.4</td><td class="n hm">No: over by ₹10.4 lakh</td></tr>
+<tr><td class="hs">4</td><th scope="row">Concordia University<small>Master of Applied CS</small></th><td class="hs">Canada</td><td>Target</td><td class="n">1 Mar 2027<small class="">Open</small></td><td class="hm">Not published</td><td class="r hs">58.3</td><td class="n hm">Yes</td></tr>
+<tr><td class="hs">5</td><th scope="row">Saarland University<small>MSc Computer Science</small></th><td class="hs">Germany</td><td>Ambitious</td><td class="n">15 May 2027<small class="">Open</small></td><td class="hm">Required</td><td class="r hs">28.2</td><td class="n hm">Yes</td></tr>
+<tr><td class="hs">6</td><th scope="row">University of Stuttgart<small>MSc Computer Science</small></th><td class="hs">Germany</td><td>Target</td><td class="n">15 Jan 2027<small class="">Open</small></td><td class="hm">Not published</td><td class="r hs">30.3</td><td class="n hm">Yes</td></tr>
+<tr class=hp><td class="hs">7</td><th scope="row">Dalhousie University<small>Master of Applied CS</small></th><td class="hs">Canada</td><td>Target</td><td class="n">1 Apr 2027<small class="">Open</small></td><td class="hm">Not published</td><td class="r hs">53.6</td><td class="n hm">Yes</td></tr>
+<tr class=hp><td class="hs">8</td><th scope="row">University of Bonn<small>MSc Computer Science</small></th><td class="hs">Germany</td><td>Ambitious</td><td class="n">1 May 2027<small class="">Open</small></td><td class="hm">Not considered</td><td class="r hs">25.3</td><td class="n hm">Yes</td></tr>
+<tr class=hp><td class="hs">9</td><th scope="row">University of Waterloo<small>MMath Computer Science</small></th><td class="hs">Canada</td><td>Ambitious</td><td class="n">1 Dec 2026<small class="mut">Passed</small></td><td class="hm">Not published</td><td class="r hs">80.5</td><td class="n hm">No: over by ₹10.5 lakh</td></tr>
+  </tbody></table></div>
+  <div class="sheet" role="tabpanel" id="sheet-deadlines" aria-labelledby="t-deadlines" tabindex="0"><h3>Deadlines</h3>
+  <table><thead><tr><th scope="col">Date</th><th scope="col">Label</th><th scope="col" class="r hs">Days left</th><th scope="col">University</th><th scope="col" class="hs">Deadline type</th><th scope="col" class="hm">Applies to</th><th scope="col" class="hl">Official source</th></tr></thead><tbody>
+<tr><td class="n">15 Nov 2026</td><td class="n mut">Passed</td><td class="r hs">−30</td><th scope="row">Saarland University</th><td class="hs">Priority</td><td class="hm">All applicants</td><td class="hl"><a href="https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/">saarland-informatics-campus.de</a></td></tr>
+<tr><td class="n">1 Dec 2026</td><td class="n mut">Passed</td><td class="r hs">−14</td><th scope="row">University of Waterloo</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath">uwaterloo.ca</a></td></tr>
+<tr><td class="n">15 Dec 2026</td><td class="n hot">Due ≤7 days</td><td class="r hs">0</td><th scope="row">University of British Columbia</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science">grad.ubc.ca</a></td></tr>
+<tr><td class="n">16 Dec 2026</td><td class="n hot">Due ≤7 days</td><td class="r hs">1</td><th scope="row">University of British Columbia</th><td class="hs">Transcripts due</td><td class="hm">All applicants</td><td class="hl"><a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science">grad.ubc.ca</a></td></tr>
+<tr><td class="n">20 Dec 2026</td><td class="n hot">Due ≤7 days</td><td class="r hs">5</td><th scope="row">University of British Columbia</th><td class="hs">Final (extended)</td><td class="hm">All applicants</td><td class="hl"><a href="https://cs.ubc.ca/students/grad/admissions">cs.ubc.ca</a></td></tr>
+<tr><td class="n">15 Jan 2027</td><td class="n ">Open</td><td class="r hs">31</td><th scope="row">University of British Columbia</th><td class="hs">References due</td><td class="hm">All applicants</td><td class="hl"><a href="https://www.cs.ubc.ca/students/grad/admissions/application-components-required-documents/letters-reference">cs.ubc.ca</a></td></tr>
+<tr><td class="n">15 Jan 2027</td><td class="n ">Open</td><td class="r hs">31</td><th scope="row">University of Texas at Dallas</th><td class="hs">Priority</td><td class="hm">All applicants</td><td class="hl"><a href="https://graduate-admissions.utdallas.edu/apply-to-ut-dallas/deadlines-and-fees/">graduate-admissions.utdallas.edu</a></td></tr>
+<tr><td class="n">15 Jan 2027</td><td class="n ">Open</td><td class="r hs">31</td><th scope="row">University of Stuttgart</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://www.uni-stuttgart.de/universitaet/aktuelles/bekanntmachungen/Amtliche-Bekanntmachung-Nummer-18-2024/">uni-stuttgart.de</a></td></tr>
+<tr><td class="n">19 Jan 2027</td><td class="n ">Open</td><td class="r hs">35</td><th scope="row">Simon Fraser University</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html">sfu.ca</a></td></tr>
+<tr><td class="n">1 Mar 2027</td><td class="n ">Open</td><td class="r hs">76</td><th scope="row">Concordia University</th><td class="hs">International</td><td class="hm">International applicants</td><td class="hl"><a href="https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html">concordia.ca</a></td></tr>
+<tr><td class="n">1 Apr 2027</td><td class="n ">Open</td><td class="r hs">107</td><th scope="row">Dalhousie University</th><td class="hs">International</td><td class="hm">International applicants</td><td class="hl"><a href="https://www.dal.ca/faculty/computerscience/graduate-programs/grad-handbook/how-to-apply.html">dal.ca</a></td></tr>
+<tr><td class="n">1 May 2027</td><td class="n ">Open</td><td class="r hs">137</td><th scope="row">University of Texas at Dallas</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-science">catalog.utdallas.edu</a></td></tr>
+<tr><td class="n">1 May 2027</td><td class="n ">Open</td><td class="r hs">137</td><th scope="row">University of Bonn</th><td class="hs">Final</td><td class="hm">International applicants</td><td class="hl"><a href="https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance">informatik.uni-bonn.de</a></td></tr>
+<tr><td class="n">15 May 2027</td><td class="n ">Open</td><td class="r hs">151</td><th scope="row">Saarland University</th><td class="hs">Final</td><td class="hm">All applicants</td><td class="hl"><a href="https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/">saarland-informatics-campus.de</a></td></tr>
+  </tbody></table></div>
+  <div class="sheet" role="tabpanel" id="sheet-checklist" aria-labelledby="t-checklist" tabindex="0"><h3>Requirements Checklist</h3>
+  <table><thead><tr><th scope="col" class="hm">University</th><th scope="col" class="hs">Stage</th><th scope="col">Requirement</th><th scope="col">Details</th><th scope="col" class="hs">Ready</th><th scope="col" class="hs">Submitted</th></tr></thead><tbody>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">Online application and fee</th><td>CAD 160 for international transcripts. Waiver: Not published</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">Statement of purpose</th><td>Max 2 pages double-spaced</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">Letters of recommendation</th><td>3 from professors, employers or mentors</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">Transcripts</th><td>Upload unofficial transcripts; official ones only if offered admission</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">Credential evaluation</th><td>Not required</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">GRE / GMAT</th><td>Not considered</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Application</td><th scope="row" class="rq">English test</th><td>IELTS Academic 6.5, min 6.0 each section. You meet it: Yes</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">After admit</td><th scope="row" class="rq">Study permit</th><td>Apply with the letter of acceptance after admission</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Visa</td><th scope="row" class="rq">PAL/TAL</th><td>Not needed for SFU (public DLI)</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">Visa</td><th scope="row" class="rq">Proof of funds</th><td>CAD 23,448 per year for a single student, excluding tuition and travel</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+<tr><td class="hm n">Simon Fraser University</td><td class="hs n">After admit</td><th scope="row" class="rq">PGWP</th><td>3 years, if the program is at least 8 months long. CLB 7 in all four skills</td><td class="hs"><i class="box">No</i></td><td class="hs"><i class="box">No</i></td></tr>
+  </tbody></table></div>
+  <div class="sheet" role="tabpanel" id="sheet-costs" aria-labelledby="t-costs" tabindex="0"><h3>Costs &amp; Funding</h3>
+  <table><thead><tr><th scope="col">University</th><th scope="col" class="hs">Currency</th><th scope="col" class="r hs">Months</th><th scope="col" class="r hm">Tuition</th><th scope="col" class="r hm">Living</th><th scope="col" class="r hm">Other fees</th><th scope="col" class="r hs">Est. total</th><th scope="col" class="r">₹ lakh</th><th scope="col">Funding for master’s</th></tr></thead><tbody>
+<tr><th scope="row">Simon Fraser University</th><td class="hs">CAD</td><td class="r hs">16</td><td class="r hm">55,425</td><td class="r hm">38,588</td><td class="r hm">3,802</td><td class="r hs">97,815</td><td class="r">62.5</td><td>Limited</td></tr>
+<tr><th scope="row">University of British Columbia</th><td class="hs">CAD</td><td class="r hs">24</td><td class="r hm">20,567</td><td class="r hm">46,896</td><td class="r hm">2,406</td><td class="r hs">69,869</td><td class="r">44.6</td><td>Yes</td></tr>
+<tr><th scope="row">University of Texas at Dallas</th><td class="hs">USD</td><td class="r hs">18</td><td class="r hm">54,451</td><td class="r hm">32,343</td><td class="r hm">450</td><td class="r hs">87,244</td><td class="r">80.4</td><td>Limited</td></tr>
+<tr><th scope="row">Concordia University</th><td class="hs">CAD</td><td class="r hs">24</td><td class="r hm">35,775</td><td class="r hm">49,234</td><td class="r hm">6,216</td><td class="r hs">91,225</td><td class="r">58.3</td><td>Limited</td></tr>
+<tr><th scope="row">Saarland University</th><td class="hs">EUR</td><td class="r hs">24</td><td class="r hm">0</td><td class="r hm">26,736</td><td class="r hm">1,649</td><td class="r hs">28,385</td><td class="r">28.2</td><td>Limited</td></tr>
+<tr><th scope="row">University of Stuttgart</th><td class="hs">EUR</td><td class="r hs">24</td><td class="r hm">6,000</td><td class="r hm">23,808</td><td class="r hm">736</td><td class="r hs">30,544</td><td class="r">30.3</td><td>Limited</td></tr>
+<tr><th scope="row">Dalhousie University</th><td class="hs">CAD</td><td class="r hs">16</td><td class="r hm">47,984</td><td class="r hm">31,264</td><td class="r hm">4,659</td><td class="r hs">83,907</td><td class="r">53.6</td><td>Limited</td></tr>
+<tr><th scope="row">University of Bonn</th><td class="hs">EUR</td><td class="r hs">24</td><td class="r hm">0</td><td class="r hm">24,000</td><td class="r hm">1,452</td><td class="r hs">25,452</td><td class="r">25.3</td><td>Limited</td></tr>
+<tr><th scope="row">University of Waterloo</th><td class="hs">CAD</td><td class="r hs">24</td><td class="r hm">46,176</td><td class="r hm">73,704</td><td class="r hm">6,084</td><td class="r hs">125,964</td><td class="r">80.5</td><td>Yes</td></tr>
+  </tbody></table></div>
+  <div class="sheet" role="tabpanel" id="sheet-rejected" aria-labelledby="t-rejected" tabindex="0"><h3>Not Eligible - Rejected</h3>
+  <table><thead><tr><th scope="col">University and program</th><th scope="col" class="hs">Country</th><th scope="col">Reason</th><th scope="col" class="hm">Official page</th></tr></thead><tbody>
+<tr><th scope="row">University of Toronto<small>MSc in Applied Computing</small></th><td class="hs">Canada</td><td>Budget: about ₹1.15 crore, and the 1 Dec deadline has passed</td><td class="hm"><a href="https://mscac.utoronto.ca/apply/">mscac.utoronto.ca</a></td></tr>
+<tr><th scope="row">Karlsruhe Institute of Technology<small>Informatik (M.Sc.)</small></th><td class="hs">Germany</td><td>German-taught: German at C1 required</td><td class="hm"><a href="https://www.sle.kit.edu/english/vorstudium/master-informatics.php">sle.kit.edu</a></td></tr>
+<tr><th scope="row">RWTH Aachen University<small>Computer Science</small></th><td class="hs">Germany</td><td>German at C1 level required</td><td class="hm"><a href="https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bcfg/informatik-m-sc/?lidx=1">rwth-aachen.de</a></td></tr>
+<tr><th scope="row">Technical University of Munich<small>Informatics (M.Sc.)</small></th><td class="hs">Germany</td><td>GRE minimum not met: writing must be 4.0 or higher, applicant has 3.5</td><td class="hm"><a href="https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc">tum.de</a></td></tr>
+<tr><th scope="row">Arizona State University<small>MS Computer Science</small></th><td class="hs">US</td><td>Budget: about ₹99.1 lakh</td><td class="hm"><a href="https://degrees.asu.edu/masters-phd/major/ASU00/ESCOMSCMS/computer-science-ms">degrees.asu.edu</a></td></tr>
+<tr><th scope="row">Carnegie Mellon University<small>MS Machine Learning</small></th><td class="hs">US</td><td>Budget: about ₹137.0 lakh</td><td class="hm"><a href="https://ml.cmu.edu/academics/primary-ms-machine-learning-masters">ml.cmu.edu</a></td></tr>
+<tr><th scope="row">Georgia Institute of Technology<small>MS Computer Science</small></th><td class="hs">US</td><td>Budget: ₹106.9 lakh for 24 months</td><td class="hm"><a href="https://www.cc.gatech.edu/degree-programs/master-science-computer-science">cc.gatech.edu</a></td></tr>
+<tr><th scope="row">North Carolina State University<small>Master of Computer Science</small></th><td class="hs">US</td><td>Budget: about ₹97.5 lakh</td><td class="hm"><a href="https://csc.ncsu.edu/academics/graduate/masters/master-of-computer-science">csc.ncsu.edu</a></td></tr>
+<tr><th scope="row">University at Buffalo<small>MS Computer Science and Engineering</small></th><td class="hs">US</td><td>Budget: ₹94.0 lakh for 24 months</td><td class="hm"><a href="https://engineering.buffalo.edu/computer-science-engineering/graduate/degrees-and-programs/ms-in-computer-science-and-engineering.html">engineering.buffalo.edu</a></td></tr>
+<tr><th scope="row">University of California San Diego<small>MS Computer Science</small></th><td class="hs">US</td><td>Budget: ₹137.8 lakh</td><td class="hm"><a href="https://cse.ucsd.edu/graduate/degree-programs/ms-program">cse.ucsd.edu</a></td></tr>
+  </tbody></table></div>
+  <div class="sheet" role="tabpanel" id="sheet-read" aria-labelledby="t-read" tabindex="0"><h3>How to Read</h3>
+  <table><thead><tr><th scope="col">Item</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><th scope="row" class="n">Shortlist for</th><td>Fictional applicant, Fall 2027 (Germany: winter semester 2027/28). Labels computed on 15 Dec 2026</td></tr>
+<tr><th scope="row" class="n">GPA</th><td>8.2/10 CGPA (native). German grade 1.9, modified Bavarian formula. 3.28/4.0 simple proportional, rough orientation only. WES iGPA: not computed</td></tr>
+<tr><th scope="row" class="n">Tests</th><td>GRE 318 (Q 166, V 152, AWA 3.5). IELTS Academic 7.5 (L 8.0, R 7.5, W 6.5, S 7.0)</td></tr>
+<tr><th scope="row" class="n">Budget</th><td>₹70.0 lakh for the whole program, before any funding. Hard cap ₹90.0 lakh</td></tr>
+<tr><th scope="row" class="n">Exchange rates</th><td>1 CAD = 63.9 INR, 1 EUR = 99.3185 INR, 1 USD = 92.1225 INR, as of 14 Dec 2026</td></tr>
+<tr><th scope="row" class="n">Band</th><td>Ambitious, Target or Safer: a judgment based on official class profiles where they exist, otherwise official minimums. Never a percentage</td></tr>
+<tr><th scope="row" class="n">Est. total cost</th><td>Tuition, living and mandatory fees for the program’s length, before any scholarship. Living costs are the university’s or government’s own estimate</td></tr>
+<tr><th scope="row" class="n">Not published</th><td>The official page does not state this. Nothing in this workbook is guessed</td></tr>
+<tr><th scope="row" class="n">Checked on</th><td>When the official page was read. Re-check every date and fee before you apply</td></tr>
+  </tbody></table></div>
+ </div>
+ <div class="tabs book-tabs" role="tablist" aria-label="Workbook tabs"><button type="button" role="tab" id="t-shortlist" aria-controls="sheet-shortlist" aria-selected="true">Shortlist</button><button type="button" role="tab" id="t-deadlines" aria-controls="sheet-deadlines" aria-selected="false" tabindex="-1">Deadlines</button><button type="button" role="tab" id="t-checklist" aria-controls="sheet-checklist" aria-selected="false" tabindex="-1">Requirements Checklist</button><button type="button" role="tab" id="t-costs" aria-controls="sheet-costs" aria-selected="false" tabindex="-1">Costs &amp; Funding</button><button type="button" role="tab" id="t-rejected" aria-controls="sheet-rejected" aria-selected="false" tabindex="-1">Not Eligible - Rejected</button><button type="button" role="tab" id="t-read" aria-controls="sheet-read" aria-selected="false" tabindex="-1">How to Read</button></div>
+ </div>
+ <p class="after quiet">Key columns from each tab<span class="po">, and the first six of nine programs on the Shortlist</span>. Deadline labels are plain text, so you can filter them: Due ≤7 days, Due ≤14 days, Due ≤30 days, Open, Rolling / no deadline, Passed. Opens in Excel, Google Sheets, Numbers or LibreOffice.</p>
+
+ <div class="two">
+ <div>
+  <h3>A calendar file with reminders</h3>
+  <p>Import deadlines.ics into Google, Outlook or Apple Calendar. Every upcoming deadline is an all-day event with the official link and reminders 14, 7 and 1 day before.</p>
+  <div class="cal">
+  <table class="month"><caption>January 2027</caption><thead><tr><th scope="col" abbr="Monday">Mo</th><th scope="col" abbr="Tuesday">Tu</th><th scope="col" abbr="Wednesday">We</th><th scope="col" abbr="Thursday">Th</th><th scope="col" abbr="Friday">Fr</th><th scope="col" abbr="Saturday">Sa</th><th scope="col" abbr="Sunday">Su</th></tr></thead><tbody>
+   <tr><td></td><td></td><td></td><td></td><td class="rem"><span>1<span class="sr"> reminder</span></span></td><td><span>2</span></td><td><span>3</span></td></tr>
+   <tr><td><span>4</span></td><td class="rem"><span>5<span class="sr"> reminder</span></span></td><td><span>6</span></td><td><span>7</span></td><td class="rem"><span>8<span class="sr"> reminder</span></span></td><td><span>9</span></td><td><span>10</span></td></tr>
+   <tr><td><span>11</span></td><td class="rem"><span>12<span class="sr"> reminder</span></span></td><td><span>13</span></td><td class="rem"><span>14<span class="sr"> reminder</span></span></td><td class="dl"><span>15<span class="sr"> deadline</span></span></td><td><span>16</span></td><td><span>17</span></td></tr>
+   <tr><td class="rem"><span>18<span class="sr"> reminder</span></span></td><td class="dl"><span>19<span class="sr"> deadline</span></span></td><td><span>20</span></td><td><span>21</span></td><td><span>22</span></td><td><span>23</span></td><td><span>24</span></td></tr>
+   <tr><td><span>25</span></td><td><span>26</span></td><td><span>27</span></td><td><span>28</span></td><td><span>29</span></td><td><span>30</span></td><td><span>31</span></td></tr>
+  </tbody></table>
+  <ul class="evs">
+   <li><b>15 January</b><span>Stuttgart, final<br>UT Dallas, priority<br>UBC, references due</span></li>
+   <li><b>19 January</b><span>Simon Fraser, final</span></li>
+  </ul>
+  </div>
+ </div>
+ <div>
+  <h3>Notes for each statement of purpose</h3>
+  <p>What the program asks for, which of your real experiences to lead with, and which gaps to address. Nothing about you is invented.</p>
+  <div class="note">
+  <p class="nt"><span>Simon Fraser University, MSc in Big Data</span></p>
+  <dl>
+   <div><dt>What they ask for</dt><dd>Statement of purpose, max 2 pages double-spaced</dd></div>
+   <div><dt>Lead with (from your CV)</dt><dd>Kafka transaction-monitoring pipeline (~2M events/day); AWS migration of a payments service; final-year XGBoost credit-card fraud project; 2 years of full-time engineering.</dd></div>
+   <div><dt>Gaps to address honestly</dt><dd>ML comes from one elective plus the project: describe the fraud model concretely. No research is needed for this professional program.</dd></div>
+  </dl>
+  </div>
+ </div>
+ </div>
+</div>
+</section>
+
+<section id="findings" class="find">
+<div class="wrap">
+ <div class="find-head">
+ <h2>Master’s application deadlines and rules that are easy to miss</h2>
+ <p class="lead">From one run, for a fictional graduate from India with a CGPA of 8.2, GRE 318 and IELTS 7.5.</p>
+ </div>
+ <div class="f1">
+ <div><span class="num safe">15 Dec</span><span class="src">UBC graduate school</span><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg><span>Checked 15 Dec 2026, <a href="https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science">grad.ubc.ca</a></span></span></div>
+ <div><span class="num">20 Dec</span><span class="src">UBC computer science department</span><span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg><span>Checked 15 Dec 2026, <a href="https://cs.ubc.ca/students/grad/admissions">cs.ubc.ca</a></span></span></div>
+ <div class="txt"><h3>Two official pages, two dates</h3><p>The department extended its deadline to 20 December, while the graduate school page still said the 15th. The workbook lists both. Treat the earlier one as the safe date.</p></div>
+ </div>
+ <div class="f2">
+ <div class="txt">
+  <h3>A GRE rule for Indian degrees</h3>
+  <p>TU Munich’s informatics master’s asks applicants with Indian degrees for these minimums, or a qualifying GATE computer science score instead. A 3.5 in writing ruled it out.</p>
+  <span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg><span>Checked 15 Dec 2026, <a href="https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/">cit.tum.de</a></span></span>
+  <table class="gre">
+  <thead><tr><th scope="col">GRE section</th><th scope="col">TU Munich asks for</th><th scope="col">Applicant</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Quant</th><td>164</td><td>166</td></tr>
+   <tr class="no"><th scope="row">Writing</th><td>4.0</td><td>3.5<small>too low</small></td></tr>
+  </tbody>
+  </table>
+ </div>
+ <div class="txt">
+  <h3>The full cost, not just the tuition</h3>
+  <p>6 of the 7 US programs checked came out above a ₹90 lakh limit once living costs and fees were added.</p>
+  <span class="stamp"><svg class="ic" aria-hidden="true"><use href="#tick"/></svg>Checked 15 Dec 2026 on each university’s own pages</span>
+  <div class="cost">
+  <ol>
+   <li class="in"><span>UT Dallas</span><span class="track" style="--v:80.4"><i></i></span><b>80.4</b></li>
+   <li><span>Buffalo</span><span class="track" style="--v:94.0"><i></i></span><b>94.0</b></li>
+   <li><span>NC State</span><span class="track" style="--v:97.5"><i></i></span><b>97.5</b></li>
+   <li><span>Arizona State</span><span class="track" style="--v:99.1"><i></i></span><b>99.1</b></li>
+   <li><span>Georgia Tech</span><span class="track" style="--v:106.9"><i></i></span><b>106.9</b></li>
+   <li><span>Carnegie Mellon</span><span class="track" style="--v:137.0"><i></i></span><b>137.0</b></li>
+   <li><span>UC San Diego</span><span class="track" style="--v:137.8"><i></i></span><b>137.8</b></li>
+  </ol>
+  <div class="cap90" aria-hidden="true"><i></i><span>₹90 lakh limit</span></div>
+  </div>
+ </div>
+ </div>
+ <div class="tally">
+ <div>
+  <p class="big">In a separate check, Claude <span class="nb">re-opened</span> the official pages for three programs and compared 22 facts. All 22 matched.</p>
+  <p class="quiet"><a href="https://github.com/dsumeet14/ms-abroad-agent/blob/main/examples/spot_checks.md">Read the spot checks</a> or see <a href="https://github.com/dsumeet14/ms-abroad-agent/blob/main/examples/qa_notes.md">what the QA pass corrected</a>.</p>
+ </div>
+ <dl>
+  <div><dt>programs checked</dt><dd>19</dd></div>
+  <div><dt>shortlisted</dt><dd>9</dd></div>
+  <div><dt>ruled out</dt><dd>10</dd></div>
+ </dl>
+ </div>
+</div>
+</section>
+
+<section id="countries">
+<div class="wrap">
+ <h2>The study abroad rules it checks, country by country</h2>
+ <table class="ct">
+ <thead><tr><th scope="col">Country</th><th scope="col">Deadlines</th><th scope="col">Tests and grades</th><th scope="col">Money</th><th scope="col">Visa and paperwork</th></tr></thead>
+ <tbody>
+  <tr><th scope="row">United States</th><td data-h="Deadlines">Priority, funding, final and international</td><td data-h="Tests and grades">GRE policy wording, TOEFL or IELTS per section, minimum GPA</td><td data-h="Money">Tuition tables, I-20 cost of attendance</td><td data-h="Visa and paperwork">STEM designation and CIP code for STEM OPT, I-20</td></tr>
+  <tr><th scope="row">Canada</th><td data-h="Deadlines">International and domestic, funding rounds</td><td data-h="Tests and grades">India equivalency (“first class”), IELTS per band</td><td data-h="Money">Tuition, living estimate, thesis funding</td><td data-h="Visa and paperwork">Study permit, PAL/TAL, proof of funds, CAQ for Quebec, PGWP</td></tr>
+  <tr><th scope="row">Germany</th><td data-h="Deadlines">When the application window opens and closes</td><td data-h="Tests and grades">Bavarian-formula grade, ECTS subject areas, aptitude assessment</td><td data-h="Money">Non-EU tuition (TUM, Baden-Württemberg), semester fee</td><td data-h="Visa and paperwork">APS, uni-assist and VPD, blocked account, 18-month permit</td></tr>
+  <tr><th scope="row">United Kingdom</th><td data-h="Deadlines">Rounds or rolling</td><td data-h="Tests and grades">India “2:1 equivalent”, IELTS components</td><td data-h="Money">Tuition, deposit, maintenance</td><td data-h="Visa and paperwork">CAS, ATAS, Graduate Route, IHS</td></tr>
+  <tr><th scope="row">Ireland, Netherlands, Australia, Singapore</th><td data-h="Deadlines">Closing dates, non-EU deadlines</td><td data-h="Tests and grades">Country equivalency, English</td><td data-h="Money">Tuition, living costs</td><td data-h="Visa and paperwork">Stamp 1G, Studielink, subclass 500 and 485, Student’s Pass</td></tr>
+ </tbody>
+ </table>
+ <p class="after quiet">Other countries work with the general rules. Any master’s subject works; computer science was our test case. It doesn’t cover PhDs.</p>
+</div>
+</section>
+
+<section id="limits" class="lim">
+<div class="wrap never">
+ <div><h2>What it will never do</h2><p class="lead">It reads public pages and writes drafts. Every submission is yours to make.</p></div>
+ <dl>
+ <div><dt>Apply for you</dt><dd>It doesn’t log in, create accounts, submit forms or pay fees.</dd></div>
+ <div><dt>Contact anyone</dt><dd>It doesn’t email professors or admissions offices.</dd></div>
+ <div><dt>Guess</dt><dd>If the official page doesn’t say, the workbook says “Not published” or “Could not verify”.</dd></div>
+ <div><dt>Invent your story</dt><dd>SOP notes use only what’s in your CV and your answers.</dd></div>
+ <div><dt>Hide its sources</dt><dd>Every row has the official link and the date it was checked.</dd></div>
+ </dl>
+</div>
+</section>
+
+<section id="developers" class="dev">
+<div class="wrap split">
+ <div>
+ <h2>Install in Claude Code, Codex and other agents</h2>
+ <p class="lead">It needs web access to read university pages. In Claude Code, several agents work in parallel, usually one per country. Elsewhere, it checks one country after another.</p>
+ </div>
+ <div class="inst">
+ <div class="tabs inst-tabs" role="tablist" aria-label="Where to install">
+  <button type="button" role="tab" id="i-code" aria-controls="p-code" aria-selected="true">Claude Code</button>
+  <button type="button" role="tab" id="i-sh" aria-controls="p-sh" aria-selected="false" tabindex="-1">skills.sh</button>
+  <button type="button" role="tab" id="i-codex" aria-controls="p-codex" aria-selected="false" tabindex="-1">Codex</button>
+  <button type="button" role="tab" id="i-web" aria-controls="p-web" aria-selected="false" tabindex="-1">claude.ai</button>
+ </div>
+ <div class="pane" role="tabpanel" id="p-code" aria-labelledby="i-code">
+  <h3>Claude Code</h3>
+  <p>Inside Claude Code, run these one at a time:</p>
+  <div class="cmd"><pre><code>/plugin marketplace add dsumeet14/ms-abroad-agent</code></pre></div>
+  <div class="cmd"><pre><code>/plugin install ms-abroad-agent@ms-abroad-agent</code></pre></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p-sh" aria-labelledby="i-sh">
+  <h3>skills.sh</h3>
+  <p>For Claude Code, Codex and other Agent Skills hosts:</p>
+  <div class="cmd"><pre><code>npx skills add dsumeet14/ms-abroad-agent</code></pre></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p-codex" aria-labelledby="i-codex">
+  <h3>Codex</h3>
+  <p>Copy the skill folder to <code>~/.agents/skills/</code>:</p>
+  <div class="cmd"><pre><code>git clone --depth 1 https://github.com/dsumeet14/ms-abroad-agent /tmp/msa
+mkdir -p ~/.agents/skills &amp;&amp; cp -r /tmp/msa/skills/ms-abroad-agent ~/.agents/skills/</code></pre></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p-web" aria-labelledby="i-web">
+  <h3>claude.ai</h3>
+  <p>No terminal needed. Download <a href="https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill">ms-abroad-agent.skill</a>, then on claude.ai open Settings, Capabilities, turn on code execution and file creation, and upload the file under Skills. <a href="#install">See the three steps</a>.</p>
+ </div>
+ </div>
+</div>
+</section>
+
+<section id="faq" class="faq">
+<div class="wrap never">
+ <div><h2>Using an AI tool for MS applications: common questions</h2><p class="lead">Something else? <a href="https://github.com/dsumeet14/ms-abroad-agent/issues">Ask on GitHub</a>.</p></div>
+ <div>
+ <details><summary>Can AI shortlist universities for my MS?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes, if it checks its facts. MS Abroad Agent makes Claude open each program’s official page for deadlines, test rules and costs instead of answering from memory. The final choice, and a last check of each date, stay with you.</p></details>
+ <details><summary>Will it tell me my chances of getting in?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>It gives a band, Ambitious, Target or Safer, and explains why. It uses official class profiles where universities publish them. It doesn’t give percentages, because nobody can calculate them reliably.</p></details>
+ <details><summary>Can it convert my CGPA?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>It keeps your CGPA as it is and adds a named conversion where one applies, such as the modified Bavarian formula for Germany. It won’t invent a WES GPA, which needs your full transcript.</p></details>
+ <details><summary>Which countries and subjects does it cover?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>It has checklists for the US, Canada, the UK, Germany, Ireland, the Netherlands, Australia and Singapore, and uses general rules elsewhere. Any master’s subject works; computer science was our test case. It doesn’t cover PhDs.</p></details>
+ <details><summary>Will it apply to universities for me?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>No. It never logs in, fills forms or pays anything. You submit every application yourself.</p></details>
+ <details><summary>Is it free? What happens to my CV?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>It’s free and open source (MIT); running it uses your Claude plan. Your CV stays in your own Claude chat or folder, and MS Abroad Agent doesn’t publish it.</p></details>
+ <details><summary>How current are the deadlines?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>Each one was read on the “Checked on” date in its row. Labels don’t update by themselves, so ask Claude to refresh the workbook, and confirm on the official page before you pay or submit.</p></details>
+ <details><summary>Why do some cells say “Not published”?<svg class="ic" aria-hidden="true"><use href="#plus"/></svg></summary><p>Because the official page doesn’t say. That’s more useful than a guess: it tells you what to ask the admissions office.</p></details>
+ </div>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div class="wrap">
+ <div class="ft-g">
+ <div class="br"><a class="brand" href="#main"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--tile)"/><path d="M9 18a7 7 0 0 1 14 0z" fill="#f0a03c"/><path d="M6 19h20v2H6z" fill="#fff"/><path d="M11 24h10v2H11z" fill="#fff" opacity=".55"/></svg>MS Abroad Agent</a><p>A ranked master’s shortlist, read from the universities’ own pages.</p></div>
+ <div><h2>Product</h2><ul><li><a href="#install">Install</a></li><li><a href="#example">Example</a></li><li><a href="#findings">Findings</a></li><li><a href="#countries">What it checks</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+ <div><h2>Resources</h2><ul><li><a href="https://github.com/dsumeet14/ms-abroad-agent">GitHub</a></li><li><a href="https://github.com/dsumeet14/ms-abroad-agent/tree/main/examples">Example files</a></li><li><a href="https://github.com/dsumeet14/ms-abroad-agent/issues">Report an issue</a></li><li><a href="https://github.com/dsumeet14/ms-abroad-agent/blob/main/LICENSE">License</a></li></ul></div>
+ <div class="mk"><h2>More from this maker</h2><ul><li><a href="https://dsumeet14.github.io/job-hunt-agent/">Job Hunt Agent</a><span>Your CV into 100+ verified, ranked jobs in Excel</span></li><li><a href="https://dsumeet14.github.io/job-apply-agent/">Job Apply Agent</a><span>A tailored resume for each job, with nothing made up</span></li><li><a href="https://dsumeet14.github.io/good-first-pr/">Good First PR</a><span>Open-source issues you can realistically get merged</span></li></ul></div>
+ </div>
+ <p class="legal"><span>Made by <a href="https://github.com/dsumeet14">Sumeet Dube</a></span><span>MIT licensed</span><span>Not affiliated with Anthropic, OpenAI or any university. The example applicant is fictional.</span></p>
+</div>
+</footer>
 <script>
-document.querySelectorAll("pre").forEach(function (pre) {
-  var b = document.createElement("button");
-  b.className = "copy"; b.type = "button"; b.textContent = "Copy";
-  b.addEventListener("click", function () {
-    navigator.clipboard.writeText(pre.querySelector("code").innerText.trim()).then(function () {
-      b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500);
+(function(){
+  var d=document,$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
+  var top=d.querySelector(".top"),onS=function(){top.classList.toggle("on",scrollY>8)};
+  addEventListener("scroll",onS,{passive:true});onS();
+
+  var menu=d.querySelector(".menu"),nav=d.getElementById("nav");
+  function setMenu(o){nav.classList.toggle("open",o);menu.setAttribute("aria-expanded",o)}
+  menu.addEventListener("click",function(){setMenu(menu.getAttribute("aria-expanded")!=="true")});
+  nav.addEventListener("click",function(e){if(e.target.closest("a"))setMenu(false)});
+  d.addEventListener("keydown",function(e){if(e.key!=="Escape")return;
+    if(nav.classList.contains("open")){setMenu(false);menu.focus()}
+    else if(d.activeElement&&d.activeElement.closest(".fl"))d.activeElement.blur()});
+
+  function pick(tab,focus){
+    $("[role=tab]",tab.parentNode).forEach(function(t){
+      var on=t===tab;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;
+      d.getElementById(t.getAttribute("aria-controls")).hidden=!on});
+    if(focus)tab.focus();
+  }
+  $("[role=tablist]").forEach(function(l){
+    var tabs=$("[role=tab]",l);
+    tabs.forEach(function(t,i){
+      t.addEventListener("click",function(){pick(t)});
+      t.addEventListener("keydown",function(e){
+        var n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+        if(n===undefined)return;e.preventDefault();pick(tabs[(n+tabs.length)%tabs.length],true)});
     });
+    pick(tabs[0]);
   });
-  pre.appendChild(b);
-});
+  $("[data-tab]").forEach(function(a){a.addEventListener("click",function(){pick(d.getElementById(a.dataset.tab))})});
+
+  function copy(b,text,label){
+    navigator.clipboard.writeText(text).then(function(){
+      var s=b.querySelector("span"),o=s&&s.textContent;b.classList.add("done");
+      if(s)s.textContent="Copied";else b.setAttribute("aria-label","Copied");
+      setTimeout(function(){b.classList.remove("done");if(s)s.textContent=o;else b.setAttribute("aria-label",label)},1600)});
+  }
+  $("[data-copy]").forEach(function(b){b.hidden=false;b.addEventListener("click",function(){copy(b,d.getElementById(b.dataset.copy).textContent)})});
+  $(".cmd").forEach(function(c){
+    var b=d.createElement("button");b.type="button";b.className="cp";b.setAttribute("aria-label","Copy command");
+    b.innerHTML='<svg class="ic cpy" aria-hidden="true"><use href="#copy"/></svg><svg class="ic ok" aria-hidden="true"><use href="#tick"/></svg>';
+    b.addEventListener("click",function(){copy(b,c.querySelector("code").textContent,"Copy command")});c.appendChild(b)});
+})();
 </script>
 </body>
 </html>

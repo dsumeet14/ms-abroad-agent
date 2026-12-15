@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Social preview source (1280x640)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="brand.css">
+<style>
+/* Day 0 is 20 Nov 2026. Dates are from examples/Example_MS_Shortlist.xlsx, Deadlines tab. */
+body{--lab:272px;--src:0px;--pad:32px;--span:108;--t:25;--r:40px;width:1280px;height:640px;padding:48px 64px 0;background:var(--sky)}
+.brand{display:flex;align-items:center;gap:16px;font:500 32px/48px "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.brand svg{width:48px;height:48px}
+h1{margin:28px 0 0;font:500 88px/1.02 "Bricolage Grotesque",sans-serif;letter-spacing:-.026em}
+.sky{height:88px}
+.now{font-size:26px;bottom:8px}
+.card{border-radius:24px 24px 0 0;height:320px}
+.axis{height:60px;font-size:24px}
+.axis b{font-size:26px}
+.row{height:84px}
+.nm{font-size:28px;white-space:nowrap}
+.fl{top:20px;gap:14px;height:44px;font-size:26px}
+.fl b{height:44px;padding:0 14px 0 16px;line-height:44px;border-radius:0 9px 9px 0}
+.fl.l b{border-radius:9px 0 0 9px;padding:0 16px 0 14px}
+.fl b::before{height:52px;width:3px}
+.back .today{width:4px;margin-left:-2px}
+</style>
+</head>
+<body>
+<div class="brand"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1552c0"/><path d="M9 18a7 7 0 0 1 14 0z" fill="#f0a03c"/><path d="M6 19h20v2H6z" fill="#fff"/><path d="M11 24h10v2H11z" fill="#fff" opacity=".55"/></svg>MS Abroad Agent</div>
+<h1>Your MS shortlist, checked<br>on the official pages</h1>
+<div class="g sky"><span></span><div class="plot"><i class="sun"></i><span class="now">Checked 15 Dec 2026</span></div></div>
+<div class="card">
+  <div class="g back"><span></span><div class="plot"><i class="gone"></i><i style="--d:11"></i><i style="--d:42"></i><i style="--d:73"></i><i style="--d:101"></i><i class="today"></i></div></div>
+  <div class="g axis"><b>Deadlines</b><div class="plot"><span style="--d:11">Dec</span><span style="--d:42">Jan</span><span style="--d:73">Feb</span></div></div>
+    <div class="g row"><b class="nm">British Columbia</b><div class="plot"><div class="fl due l" style="--d:25"><b>15 Dec</b><span>Final</span></div><div class="fl due" style="--d:30"><b>20 Dec</b><span>Final, extended</span></div></div></div>
+    <div class="g row"><b class="nm">Stuttgart</b><div class="plot"><div class="fl" style="--d:56"><b>15 Jan</b><span>Final</span></div></div></div>
+    <div class="g row"><b class="nm">Simon Fraser</b><div class="plot"><div class="fl" style="--d:60"><b>19 Jan</b><span>Final</span></div></div></div>
+</div>
+</body>
+</html>

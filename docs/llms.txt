@@ -1,0 +1,30 @@
+# MS Abroad Agent
+
+> A free, open-source Claude skill that turns a CV, test scores and a budget into a ranked Excel shortlist of master's programs, with deadlines, test rules, costs and funding read from each university's own website.
+
+A skill is a small instruction file that teaches Claude a new job. MS Abroad Agent works on claude.ai, in Claude Code, in Codex and in other agents that support skills. It needs web access.
+
+## Key facts
+
+- Output: an Excel workbook with 6 tabs (Shortlist, Deadlines, Requirements Checklist, Costs & Funding, Not Eligible - Rejected, How to Read), a deadline calendar (`deadlines.ics`) and statement of purpose notes (`SOP_Notes.md`).
+- Every row has the official URL and the date it was checked. Missing facts are marked "Not published" or "Could not verify", never guessed.
+- Admit chances are bands (Ambitious, Target, Safer) with reasons, never percentages.
+- Detailed checklists for the US, Canada, the UK, Germany, Ireland, the Netherlands, Australia and Singapore. Other countries use general rules. Master's programs only, not PhDs.
+- It never applies, logs in, pays fees or emails anyone.
+- Test run on 15 December 2026 for a fictional applicant: 19 programs checked, 9 shortlisted, 10 ruled out. In a separate check of three programs, 22 of 22 facts matched the official pages.
+- Deadlines change. Always confirm on the official page before applying.
+- Free, MIT licensed, made by Sumeet Dube. Not affiliated with Anthropic, OpenAI or any university.
+
+## Install
+
+- claude.ai: download https://github.com/dsumeet14/ms-abroad-agent/raw/main/dist/ms-abroad-agent.skill and upload it under Settings, Capabilities, Skills.
+- Claude Code: `/plugin marketplace add dsumeet14/ms-abroad-agent`, then `/plugin install ms-abroad-agent@ms-abroad-agent`
+- Any agent that supports skills: `npx skills add dsumeet14/ms-abroad-agent`
+
+## Links
+
+- [Website](https://dsumeet14.github.io/ms-abroad-agent/): product tour, example shortlist and FAQ
+- [GitHub repository](https://github.com/dsumeet14/ms-abroad-agent): source, all install options and documentation
+- [Example run](https://github.com/dsumeet14/ms-abroad-agent/tree/main/examples): workbook, calendar, SOP notes and the fact checks
+- [SKILL.md](https://github.com/dsumeet14/ms-abroad-agent/blob/main/skills/ms-abroad-agent/SKILL.md): the instructions Claude follows
+- [Report an issue](https://github.com/dsumeet14/ms-abroad-agent/issues)

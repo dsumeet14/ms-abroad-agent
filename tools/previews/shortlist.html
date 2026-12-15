@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>README shortlist source (1200x646, add ?theme=dark)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="brand.css">
+<script>if(/theme=dark/.test(location.search))document.documentElement.classList.add("dark")</script>
+<style>
+/* Values are from examples/Example_MS_Shortlist.xlsx, Shortlist tab. Key columns only. */
+body{width:1200px;height:646px;font-size:16px;line-height:21px}
+.book{width:1200px;height:646px;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.bar{display:flex;align-items:center;gap:10px;height:52px;padding:0 24px;font-weight:500;font-size:17px}
+.bar svg{width:18px;height:18px;fill:none;stroke:var(--accent);stroke-width:1.5}
+.tabs{display:flex;height:44px;padding:0 12px;background:var(--past);border-block:1px solid var(--line);color:var(--ink-2)}
+.tabs span{padding:0 14px;line-height:42px}
+.tabs .on{background:var(--surface);color:var(--ink);font-weight:500;box-shadow:inset 0 -2px var(--accent)}
+table{width:100%;border-collapse:collapse}
+th,td{height:56px;padding:0 12px;border-bottom:1px solid var(--line);text-align:left;font-weight:400;white-space:nowrap}
+thead th{height:44px;color:var(--ink-3);font-size:15px}
+tr>:first-child{padding-left:26px}
+tr>:last-child{padding-right:20px}
+tbody th{font-weight:500}
+tbody tr:last-child>*{border-bottom:0}
+small{display:block;font-size:15px;font-weight:400;color:var(--ink-3)}
+small.due{color:var(--accent);font-weight:600}
+.n{text-align:right;padding-right:24px}
+</style>
+</head>
+<body>
+<div class="book">
+  <div class="bar"><svg viewBox="0 0 16 16"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="1.5"/><path d="M1.75 6.25h12.5M6 6.25v7"/></svg>Example_MS_Shortlist.xlsx</div>
+  <div class="tabs"><span class=on>Shortlist</span><span>Deadlines</span><span>Requirements Checklist</span><span>Costs &amp; Funding</span><span>Not Eligible - Rejected</span><span>How to Read</span></div>
+  <table>
+    <thead><tr><th scope="col">Rank</th><th scope="col">University and program</th><th scope="col">Country</th><th scope="col">Band</th><th scope="col">Next deadline</th><th scope="col">GRE</th><th scope="col" class="n">Est. total, ₹ lakh</th><th scope="col">Within budget?</th></tr></thead>
+    <tbody>
+    <tr><td>1</td><th scope="row">Simon Fraser University<small>MSc in Big Data</small></th><td>Canada</td><td>Ambitious</td><td>19 Jan 2027<small>Open</small></td><td>Not considered</td><td class="n">62.5</td><td>Yes</td></tr>
+    <tr><td>2</td><th scope="row">University of British Columbia<small>MSc Computer Science</small></th><td>Canada</td><td>Ambitious</td><td>15 Dec 2026<small class=due>Due ≤7 days</small></td><td>Not considered</td><td class="n">44.6</td><td>Yes</td></tr>
+    <tr><td>3</td><th scope="row">University of Texas at Dallas<small>MS Computer Science</small></th><td>US</td><td>Target</td><td>15 Jan 2027<small>Open</small></td><td>Recommended</td><td class="n">80.4</td><td>No: over by ₹10.4 lakh</td></tr>
+    <tr><td>4</td><th scope="row">Concordia University<small>Master of Applied CS</small></th><td>Canada</td><td>Target</td><td>1 Mar 2027<small>Open</small></td><td>Not published</td><td class="n">58.3</td><td>Yes</td></tr>
+    <tr><td>5</td><th scope="row">Saarland University<small>MSc Computer Science</small></th><td>Germany</td><td>Ambitious</td><td>15 May 2027<small>Open</small></td><td>Required</td><td class="n">28.2</td><td>Yes</td></tr>
+    <tr><td>6</td><th scope="row">University of Stuttgart<small>MSc Computer Science</small></th><td>Germany</td><td>Target</td><td>15 Jan 2027<small>Open</small></td><td>Not published</td><td class="n">30.3</td><td>Yes</td></tr>
+    <tr><td>7</td><th scope="row">Dalhousie University<small>Master of Applied CS</small></th><td>Canada</td><td>Target</td><td>1 Apr 2027<small>Open</small></td><td>Not published</td><td class="n">53.6</td><td>Yes</td></tr>
+    <tr><td>8</td><th scope="row">University of Bonn<small>MSc Computer Science</small></th><td>Germany</td><td>Ambitious</td><td>1 May 2027<small>Open</small></td><td>Not considered</td><td class="n">25.3</td><td>Yes</td></tr>
+    <tr><td>9</td><th scope="row">University of Waterloo<small>MMath Computer Science</small></th><td>Canada</td><td>Ambitious</td><td>1 Dec 2026<small>Passed</small></td><td>Not published</td><td class="n">80.5</td><td>No: over by ₹10.5 lakh</td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

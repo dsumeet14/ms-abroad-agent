@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>README hero source (1200x640, add ?theme=dark)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="brand.css">
+<script>if(/theme=dark/.test(location.search))document.documentElement.classList.add("dark")</script>
+<style>
+/* Day 0 is 8 Nov 2026. Dates and sources are from examples/Example_MS_Shortlist.xlsx, Deadlines tab. */
+body{--lab:264px;--src:152px;--pad:24px;--span:206;--t:37;--r:28px;width:1200px;height:640px}
+.panel{width:1200px;height:640px;padding:0 32px;border-radius:24px;background:var(--sky);overflow:hidden}
+.sky{height:80px}
+.now{font-size:18px}
+.card{border-radius:16px}
+.axis{height:48px;font-size:16px}
+.axis b{font-size:17px}
+.row{height:56px}
+.row.tall{height:128px}
+.who{margin:0;line-height:21px}
+.who b{font-size:17px}
+.who span{font-size:15px}
+.fl{top:calc(14px + var(--lane,0)*36px);gap:8px;height:28px;font-size:15px}
+.fl b{height:28px;padding:0 8px 0 10px;line-height:28px;border-radius:0 6px 6px 0}
+.fl.l b{border-radius:6px 0 0 6px;padding:0 10px 0 8px}
+.fl b::before{height:34px}
+.tall .fl b::before{height:28px}
+.win{top:26px}
+.srcs{display:grid;gap:12px;font-size:15px;padding-left:16px}
+</style>
+</head>
+<body>
+<div class="panel">
+  <div class="g sky"><span></span><div class="plot"><i class="sun"></i><span class="now">Checked 15 Dec 2026</span></div></div>
+  <div class="card">
+    <div class="g back"><span></span><div class="plot"><i class="gone"></i><i style="--d:23"></i><i style="--d:54"></i><i style="--d:85"></i><i style="--d:113"></i><i style="--d:144"></i><i style="--d:174"></i><i class="today"></i></div></div>
+    <div class="g axis"><b>Deadlines for Fall 2027</b><div class="plot"><span style="--d:0">Nov</span><span style="--d:23">Dec</span><span style="--d:54">Jan</span><span style="--d:85">Feb</span><span style="--d:113">Mar</span><span style="--d:144">Apr</span><span style="--d:174">May</span></div><span style="padding-left:16px">Checked 15 Dec</span></div>
+    <div class="g row tall"><p class="who"><b>University of British Columbia</b><span>MSc Computer Science, Canada</span></p><div class="plot"><div class="fl due l" style="--d:37"><b>15 Dec</b><span>Final</span></div><div class="fl due" style="--d:42"><b>20 Dec</b><span>Final, extended</span></div><div class="fl due" style="--d:38;--lane:1"><b>16 Dec</b><span>Transcripts due</span></div><div class="fl" style="--d:68;--lane:2"><b>15 Jan</b><span>References due</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>grad.ubc.ca</span><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>cs.ubc.ca</span></div></div>
+    <div class="g row"><p class="who"><b>University of Texas at Dallas</b><span>MS Computer Science, US</span></p><div class="plot"><div class="fl" style="--d:68"><b>15 Jan</b><span>Priority</span></div><div class="fl" style="--d:174"><b>1 May</b><span>Final</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>utdallas.edu</span></div></div>
+    <div class="g row"><p class="who"><b>University of Stuttgart</b><span>MSc Computer Science, Germany</span></p><div class="plot"><div class="win" style="--d:7;--w:61"></div><div class="fl" style="--d:68"><b>15 Jan</b><span>Final</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>uni-stuttgart.de</span></div></div>
+    <div class="g row"><p class="who"><b>Simon Fraser University</b><span>MSc in Big Data, Canada</span></p><div class="plot"><div class="fl" style="--d:72"><b>19 Jan</b><span>Final</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>sfu.ca</span></div></div>
+    <div class="g row"><p class="who"><b>Concordia University</b><span>Master of Applied CS, Canada</span></p><div class="plot"><div class="fl" style="--d:113"><b>1 Mar</b><span>International</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>concordia.ca</span></div></div>
+    <div class="g row"><p class="who"><b>Dalhousie University</b><span>Master of Applied CS, Canada</span></p><div class="plot"><div class="fl" style="--d:144"><b>1 Apr</b><span>International</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>dal.ca</span></div></div>
+    <div class="g row"><p class="who"><b>University of Bonn</b><span>MSc Computer Science, Germany</span></p><div class="plot"><div class="win" style="--d:144;--w:30"></div><div class="fl" style="--d:174"><b>1 May</b><span>Final</span></div></div><div class="srcs"><span class="stamp"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></svg>uni-bonn.de</span></div></div>
+  </div>
+</div>
+</body>
+</html>
